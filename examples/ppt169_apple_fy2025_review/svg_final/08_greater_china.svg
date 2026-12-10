@@ -1,115 +1,207 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Microsoft YaHei" data-pptx-page-role="content">
-  <rect id="page-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
-  <line id="header-rule" data-pptx-role="decoration" x1="64" y1="180" x2="1216" y2="180" stroke="#1E293B" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" data-pptx-page-role="content" font-family="Microsoft YaHei, Segoe UI, sans-serif">
+  <rect id="slide-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
 
-  <g id="page-header" data-pptx-bounds="64 52 1152 116">
-    <text x="64" y="100" font-size="44" font-weight="bold" fill="#1E293B">大中华区连降三个季度,Q4 是八季最低点</text>
-    <text x="64" y="146" font-size="28" fill="#64748B">FY25 逐季环比 −13.6% / −4.0% / −5.7%;同比四个季度中三个为负</text>
+  
+  <g id="china-header" data-pptx-bounds="60 44 800 94">
+    <text font-size="34" fill="#14213D" font-weight="bold" x="60" y="80">大中华区连跌三季至八季新低</text><text font-size="34" fill="#14213D" font-weight="bold" x="60" y="122">承压已成趋势而非噪声</text></g>
+
+  
+  <g id="china-header-alert" data-pptx-bounds="880 44 340 94">
+    <rect x="880" y="46" width="340" height="88" rx="4" fill="#FDF6F5" stroke="#EBCBC8" stroke-width="1" />
+    <rect x="880" y="46" width="4" height="88" fill="#B4342C" />
+    
+  <g transform="translate(898, 58) scale(0.833333)" fill="none" stroke="#B4342C" stroke-width="2">
+    <path d="M12 9v4" />
+    <path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0" />
+    <path d="M12 16h.01" />
+  </g>
+    <text x="926" y="74" font-size="15" font-weight="bold" fill="#B4342C">大中华区 · 八季谷底监测</text>
+    <text x="898" y="114" font-size="15" fill="#1E293B"><tspan font-family="Consolas, monospace" font-size="22" font-weight="bold" fill="#B4342C">-3.85%</tspan> · Q4 <tspan font-family="Consolas, monospace" font-weight="bold" fill="#B4342C">14,493M</tspan> 新低</text>
   </g>
 
-  <g id="greater-china-trend" data-pptx-replace-with="chart" data-pptx-bounds="64 236 832 324" data-pptx-fallback-sha256="302154a58d2e7b7ba996281d39830cb63379bd4da35e4542c96873cfefe91672">
+  
+  <g id="china-ledger-rule" data-pptx-role="decoration" data-pptx-bounds="60 144 1160 6">
+    <rect x="60" y="146" width="1160" height="2" fill="#14213D" />
+  </g>
+
+  
+  <g id="china-chart-header" data-pptx-bounds="60 160 716 40">
+    <text x="60" y="186" font-size="20" font-weight="bold" fill="#14213D">大中华区连续八季净销售额走势</text>
+    <text x="776" y="186" font-size="15" fill="#5B6B7F" text-anchor="end">单位：百万美元（纵轴 12,000–22,000）</text>
+  </g>
+
+  
+  <g id="china-8q-line" data-pptx-bounds="60 206 716 382" data-pptx-replace-with="chart" data-pptx-fallback-sha256="f07797e986806220318f6c4d243627d8bc8c67073ccd325f9453b3cc7ef2dcd6">
     <metadata type="application/json">
-{
-  "schema": "ppt-master.native-chart.v1",
-  "name": "greater-china-trend",
-  "type": "line",
-  "grouping": "standard",
-  "line_style": "lineMarker",
-  "marker_size": 12,
-  "x": 64, "y": 236, "width": 832, "height": 324,
-  "plot_area": {"x": 150, "y": 250, "width": 700, "height": 270},
-  "categories": ["FY24 Q1", "FY24 Q2", "FY24 Q3", "FY24 Q4", "FY25 Q1", "FY25 Q2", "FY25 Q3", "FY25 Q4"],
-  "series": [
-    {"name": "大中华区净销售额", "values": [20819, 16372, 14728, 15033, 18513, 16002, 15369, 14493], "line_width": 3}
-  ],
-  "data_labels": {
-    "show_value": true,
-    "position": "above",
-    "number_format": "#,##0",
-    "font_size": 18,
-    "font_family": "Consolas",
-    "color": "#1E293B"
-  },
-  "axes": {
-    "category": {"kind": "text", "tick_marks": "none", "color": "#64748B", "font_size": 18, "font_family": "Microsoft YaHei"},
-    "value": {"kind": "value", "minimum": 0, "maximum": 24000, "major_unit": 6000, "number_format": "#,##0", "major_gridlines": true, "tick_marks": "none", "color": "#64748B", "font_size": 18, "font_family": "Consolas", "cross_between": "mid_category"}
-  },
-  "style": {
-    "colors": ["#B4342C"],
-    "font_family": "Microsoft YaHei",
-    "axis_font_size": 18,
-    "axis_color": "#1E293B",
-    "grid_color": "#E8EDF2",
-    "text_color": "#64748B"
-  }
-}
+      {
+        "name": "china-8q-line",
+        "x": 60,
+        "y": 206,
+        "width": 716,
+        "height": 382,
+        "type": "line",
+        "line_style": "lineMarker",
+        "marker_size": 9,
+        "plot_area": {"x": 132, "y": 240, "width": 624, "height": 320},
+        "categories": ["24Q1", "24Q2", "24Q3", "24Q4", "25Q1", "25Q2", "25Q3", "25Q4"],
+        "series": [
+          {
+            "name": "大中华区净销售额",
+            "values": [20819, 16372, 14728, 15033, 18513, 16002, 15369, 14493],
+            "point_colors": ["#7AA3CF", "#7AA3CF", "#7AA3CF", "#7AA3CF", "#14213D", "#B4342C", "#B4342C", "#B4342C"]
+          }
+        ],
+        "data_labels": {
+          "show_value": true,
+          "position": "above",
+          "number_format": "#,##0",
+          "font_size": 14,
+          "bold": true
+        },
+        "axes": {
+          "category": {"visible": true, "position": "bottom", "tick_marks": "none"},
+          "value": {
+            "visible": true,
+            "position": "left",
+            "minimum": 12000,
+            "maximum": 22000,
+            "major_unit": 2000,
+            "number_format": "#,##0",
+            "major_gridlines": true,
+            "tick_marks": "none",
+            "cross_between": "between"
+          }
+        },
+        "style": {
+          "colors": ["#14213D"],
+          "chart_area_fill": "none",
+          "plot_area_fill": "none",
+          "axis_color": "#14213D",
+          "grid_color": "#E8EDF3",
+          "text_color": "#5B6B7F",
+          "axis_font_size": 14
+        }
+      }
     </metadata>
-    <g id="greater-china-trend-chartArea">
-      <line id="greater-china-trend-grid-24000" x1="150" y1="250" x2="850" y2="250" stroke="#E8EDF2" stroke-width="1"/>
-      <line id="greater-china-trend-grid-18000" x1="150" y1="317.5" x2="850" y2="317.5" stroke="#E8EDF2" stroke-width="1"/>
-      <line id="greater-china-trend-grid-12000" x1="150" y1="385" x2="850" y2="385" stroke="#E8EDF2" stroke-width="1"/>
-      <line id="greater-china-trend-grid-6000" x1="150" y1="452.5" x2="850" y2="452.5" stroke="#E8EDF2" stroke-width="1"/>
-      <line id="greater-china-trend-axis" x1="150" y1="520" x2="850" y2="520" stroke="#1E293B" stroke-width="2"/>
-      <!-- chart-plot-area: object=greater-china-trend | 150,250,850,520 -->
-      <polyline points="150,285.8 250,335.8 350,354.3 450,350.9 550,311.7 650,340.0 750,347.1 850,357.0" fill="none" stroke="#B4342C" stroke-width="3"/>
-      <circle cx="150" cy="285.8" r="6" fill="#B4342C"/>
-      <circle cx="250" cy="335.8" r="6" fill="#B4342C"/>
-      <circle cx="350" cy="354.3" r="6" fill="#B4342C"/>
-      <circle cx="450" cy="350.9" r="6" fill="#B4342C"/>
-      <circle cx="550" cy="311.7" r="6" fill="#B4342C"/>
-      <circle cx="650" cy="340.0" r="6" fill="#B4342C"/>
-      <circle cx="750" cy="347.1" r="6" fill="#B4342C"/>
-      <circle cx="850" cy="357.0" r="6" fill="#B4342C"/>
+    <g id="china-8q-line-chartArea">
+      
+      <g id="china-8q-line-grid" stroke="#E8EDF3" stroke-width="1">
+        <line x1="132" y1="496" x2="756" y2="496" />
+        <line x1="132" y1="432" x2="756" y2="432" />
+        <line x1="132" y1="368" x2="756" y2="368" />
+        <line x1="132" y1="304" x2="756" y2="304" />
+        <line x1="132" y1="240" x2="756" y2="240" />
+      </g>
+      
+      <line id="china-8q-line-axis" x1="132" y1="560" x2="756" y2="560" stroke="#14213D" stroke-width="1.5" />
+      
+      <g font-size="14" font-family="Consolas, monospace" fill="#5B6B7F" text-anchor="end">
+        <text x="120" y="565">12,000</text>
+        <text x="120" y="501">14,000</text>
+        <text x="120" y="437">16,000</text>
+        <text x="120" y="373">18,000</text>
+        <text x="120" y="309">20,000</text>
+        <text x="120" y="245">22,000</text>
+      </g>
+      
+      <g font-size="14" font-family="Consolas, monospace" fill="#5B6B7F" text-anchor="middle">
+        <text x="171" y="582">24Q1</text>
+        <text x="249" y="582">24Q2</text>
+        <text x="327" y="582">24Q3</text>
+        <text x="405" y="582">24Q4</text>
+        <text x="483" y="582" font-weight="bold" fill="#14213D">25Q1</text>
+        <text x="561" y="582" font-weight="bold" fill="#B4342C">25Q2</text>
+        <text x="639" y="582" font-weight="bold" fill="#B4342C">25Q3</text>
+        <text x="717" y="582" font-weight="bold" fill="#B4342C">25Q4</text>
+      </g>
+      
+      
+      <line x1="444" y1="244" x2="444" y2="558" stroke="#D8DEE6" stroke-width="1" stroke-dasharray="4,4" />
+      
+      <polyline points="171,277.79 249,420.10 327,472.70 405,462.94 483,351.58 561,431.94 639,452.19 717,480.22" fill="none" stroke="#14213D" stroke-width="2.8" />
+      
+      <g stroke="#FFFFFF" stroke-width="1.5">
+        <circle cx="171" cy="277.79" r="5" fill="#7AA3CF" />
+        <circle cx="249" cy="420.10" r="5" fill="#7AA3CF" />
+        <circle cx="327" cy="472.70" r="5" fill="#7AA3CF" />
+        <circle cx="405" cy="462.94" r="5" fill="#7AA3CF" />
+        <circle cx="483" cy="351.58" r="5.5" fill="#14213D" />
+        <circle cx="561" cy="431.94" r="5.5" fill="#B4342C" />
+        <circle cx="639" cy="452.19" r="5.5" fill="#B4342C" />
+        <circle cx="717" cy="480.22" r="6.5" fill="#B4342C" />
+      </g>
+      
+      <g font-size="14" font-weight="bold" font-family="Consolas, monospace" text-anchor="middle">
+        <text x="171" y="264" fill="#5B6B7F">20,819</text>
+        <text x="260" y="412" fill="#5B6B7F" text-anchor="start">16,372</text>
+        <text x="327" y="497" fill="#5B6B7F">14,728</text>
+        <text x="405" y="488" fill="#5B6B7F">15,033</text>
+        <text x="483" y="336" fill="#14213D">18,513</text>
+        <text x="572" y="422" fill="#B4342C" text-anchor="start">16,002</text>
+        <text x="639" y="435" fill="#B4342C">15,369</text>
+        <text x="717" y="463" fill="#B4342C">14,493</text>
+      </g>
     </g>
-    <text x="150" y="271.8" font-size="18" font-family="Consolas" fill="#1E293B" text-anchor="middle">20,819</text>
-    <text x="250" y="321.8" font-size="18" font-family="Consolas" fill="#1E293B" text-anchor="middle">16,372</text>
-    <text x="350" y="340.3" font-size="18" font-family="Consolas" fill="#1E293B" text-anchor="middle">14,728</text>
-    <text x="450" y="336.9" font-size="18" font-family="Consolas" fill="#1E293B" text-anchor="middle">15,033</text>
-    <text x="550" y="297.7" font-size="18" font-family="Consolas" fill="#1E293B" text-anchor="middle">18,513</text>
-    <text x="650" y="326.0" font-size="18" font-family="Consolas" fill="#1E293B" text-anchor="middle">16,002</text>
-    <text x="750" y="333.1" font-size="18" font-family="Consolas" fill="#1E293B" text-anchor="middle">15,369</text>
-    <text x="850" y="343.0" font-size="18" font-family="Consolas" fill="#1E293B" text-anchor="middle">14,493</text>
-    <text x="140" y="256" font-size="18" font-family="Consolas" fill="#64748B" text-anchor="end">24,000</text>
-    <text x="140" y="323.5" font-size="18" font-family="Consolas" fill="#64748B" text-anchor="end">18,000</text>
-    <text x="140" y="391" font-size="18" font-family="Consolas" fill="#64748B" text-anchor="end">12,000</text>
-    <text x="140" y="458.5" font-size="18" font-family="Consolas" fill="#64748B" text-anchor="end">6,000</text>
-    <text x="140" y="526" font-size="18" font-family="Consolas" fill="#64748B" text-anchor="end">0</text>
-    <text x="150" y="548" font-size="18" fill="#64748B" text-anchor="middle">FY24 Q1</text>
-    <text x="250" y="548" font-size="18" fill="#64748B" text-anchor="middle">FY24 Q2</text>
-    <text x="350" y="548" font-size="18" fill="#64748B" text-anchor="middle">FY24 Q3</text>
-    <text x="450" y="548" font-size="18" fill="#64748B" text-anchor="middle">FY24 Q4</text>
-    <text x="550" y="548" font-size="18" fill="#64748B" text-anchor="middle">FY25 Q1</text>
-    <text x="650" y="548" font-size="18" fill="#64748B" text-anchor="middle">FY25 Q2</text>
-    <text x="750" y="548" font-size="18" fill="#64748B" text-anchor="middle">FY25 Q3</text>
-    <text x="850" y="548" font-size="18" fill="#64748B" text-anchor="middle">FY25 Q4</text>
   </g>
 
-  <g id="metric-greater-china" data-pptx-bounds="908 236 308 200">
-    <text x="908" y="258" font-size="18" fill="#64748B">大中华区 FY2025 同比</text>
-    <text x="908" y="332" font-size="64" font-weight="bold" font-family="Consolas" fill="#B4342C">−3.85%</text>
-    <text x="908" y="372" font-size="24" fill="#1E293B">▼ 唯一下滑的地区</text>
-    <text x="908" y="408" font-size="18" fill="#64748B">占收入比 17.12% → 15.47%</text>
+  
+  <g id="china-qoq-strip" data-pptx-bounds="60 594 716 34">
+    <line x1="132" y1="596" x2="756" y2="596" stroke="#E8EDF3" stroke-width="1" />
+    <text x="132" y="619" font-size="15" font-weight="bold" fill="#B4342C">FY25 环比三连跌</text>
+    <text x="561" y="619" font-size="15" font-weight="bold" font-family="Consolas, monospace" fill="#B4342C" text-anchor="middle">-13.6%</text>
+    <text x="639" y="619" font-size="15" font-weight="bold" font-family="Consolas, monospace" fill="#B4342C" text-anchor="middle">-4.0%</text>
+    <text x="717" y="619" font-size="15" font-weight="bold" fill="#B4342C" text-anchor="middle">-5.7% 谷底</text>
   </g>
 
-  <g id="china-low-point" data-pptx-bounds="908 452 308 186">
-    <line x1="908" y1="458" x2="1216" y2="458" stroke="#D8DEE6" stroke-width="1"/>
-    <text x="908" y="490" font-size="18" fill="#64748B">FY25 Q4 是八个季度最低点</text>
-    <text x="908" y="562" font-size="64" font-weight="bold" font-family="Consolas" fill="#B4342C">14,493</text>
-    <text x="908" y="602" font-size="24" fill="#1E293B">环比 <tspan font-family="Consolas">−5.7%</tspan></text>
-    <text x="908" y="632" font-size="18" fill="#64748B">前值 15,369(FY25 Q3)</text>
-  </g>
+  
+  <g id="china-dual-ruler" data-pptx-bounds="800 160 420 242">
+    <circle cx="811" cy="175" r="11" fill="#14213D" />
+    <text x="811" y="180" font-size="13" font-weight="bold" font-family="Consolas, monospace" fill="#FFFFFF" text-anchor="middle">A</text>
+    <text x="830" y="181" font-size="20" font-weight="bold" fill="#14213D">同比与环比双标尺检验</text>
+    <line x1="800" y1="198" x2="1220" y2="198" stroke="#14213D" stroke-width="1.2" />
+    
+    <text x="800" y="224" font-size="15" font-weight="bold" fill="#14213D">1. 同比标尺（FY25 四季有三季为负）</text>
+    <g font-size="15" font-family="Consolas, monospace" text-anchor="middle">
+      <rect x="800" y="236" width="96" height="46" rx="4" fill="#FDF6F5" />
+      <text x="848" y="254" font-size="13" fill="#5B6B7F">Q1</text>
+      <text x="848" y="274" font-weight="bold" fill="#B4342C">-11.1%</text>
 
-  <g id="china-qoq" data-pptx-bounds="64 578 820 60">
-    <line x1="64" y1="584" x2="884" y2="584" stroke="#D8DEE6" stroke-width="1"/>
-    <text x="64" y="616" font-size="24" fill="#1E293B">FY25 连续三个季度环比下降</text>
-    <text x="650" y="616" font-size="24" font-family="Consolas" font-weight="bold" fill="#B4342C" text-anchor="middle">−13.6%</text>
-    <text x="750" y="616" font-size="24" font-family="Consolas" font-weight="bold" fill="#B4342C" text-anchor="middle">−4.0%</text>
-    <text x="850" y="616" font-size="24" font-family="Consolas" font-weight="bold" fill="#B4342C" text-anchor="middle">−5.7%</text>
-  </g>
+      <rect x="908" y="236" width="96" height="46" rx="4" fill="#FDF6F5" />
+      <text x="956" y="254" font-size="13" fill="#5B6B7F">Q2</text>
+      <text x="956" y="274" font-weight="bold" fill="#B4342C">-2.3%</text>
 
-  <g id="page-footer" data-pptx-bounds="64 644 1152 50">
-    <line x1="64" y1="652" x2="1216" y2="652" stroke="#D8DEE6" stroke-width="1"/>
-    <text x="64" y="684" font-size="16" fill="#64748B">来源:「地区分部」sheet 大中华区行;源表无地区 × 品类交叉,下滑归因于哪一类产品——现有口径无法判定</text>
-    <text x="1216" y="684" font-size="16" fill="#64748B" text-anchor="end">08</text>
+      <rect x="1016" y="236" width="96" height="46" rx="4" fill="#F4F8F6" />
+      <text x="1064" y="254" font-size="13" font-family="Microsoft YaHei, Segoe UI, sans-serif" fill="#5B6B7F">Q3 低基数</text>
+      <text x="1064" y="274" font-weight="bold" fill="#1E7E53">+4.4%</text>
+
+      <rect x="1124" y="236" width="96" height="46" rx="4" fill="#FDF6F5" />
+      <text x="1172" y="254" font-size="13" fill="#5B6B7F">Q4</text>
+      <text x="1172" y="274" font-weight="bold" fill="#B4342C">-3.6%</text>
+    </g>
+    
+    <text x="800" y="314" font-size="15" font-weight="bold" fill="#14213D">2. 环比标尺（旺季后三连滑落）</text>
+    <text font-size="15" fill="#1E293B" x="800" y="342">FY25 Q1 旺季后连续三季下行，最终 Q4 的</text><text font-size="15" fill="#1E293B" x="800" y="367"><tspan><tspan font-family="Consolas, monospace" font-weight="bold" fill="#B4342C">14,493M</tspan> 刷新八季最低谷，既低于上年同期</tspan></text><text font-size="15" fill="#1E293B" x="800" y="392">也低于上一季度，确认承压为持续趋势。</text></g>
+
+  
+  <g id="china-scope-boundary" data-pptx-bounds="800 416 420 210">
+    <g id="china-scope-paper" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="foldedCorner" data-pptx-frame="800 416 420 210" data-pptx-av-adj="val 12000" fill="#FBF9F4" stroke="#D6B46C" stroke-width="1.2">
+      <path d="M 800 416 L 1220 416 L 1220 600.8 L 1194.8 626 L 800 626 Z" stroke="none" />
+      <path d="M 1194.8 626 L 1199.84 605.84 L 1220 600.8 Z" fill="#CECCC8" stroke="none" />
+      <path d="M 1194.8 626 L 1199.84 605.84 L 1220 600.8 L 1194.8 626 L 800 626 L 800 416 L 1220 416 L 1220 600.8" fill="none" />
+    </g>
+    <rect x="800" y="416" width="4" height="210" fill="#9A6700" />
+    
+  <g transform="translate(820, 434) scale(0.916667)" fill="none" stroke="#9A6700" stroke-width="2">
+    <path d="M11.46 20.846a12 12 0 0 1 -7.96 -14.846a12 12 0 0 0 8.5 -3a12 12 0 0 0 8.5 3a12 12 0 0 1 -.09 7.06" />
+    <path d="M15 19l2 2l4 -4" />
+  </g>
+    <text x="850" y="451" font-size="17" font-weight="bold" fill="#9A6700">严守财报口径边界（不臆测归因）</text>
+    <text font-size="15" fill="#1E293B" x="820" y="486">公开合并报表仅披露地区营收总计，缺乏</text><text font-size="15" fill="#1E293B" x="820" y="512"><tspan>「<tspan font-weight="bold" fill="#9A6700">地区 × 品类</tspan>」交叉口径数据。</tspan></text><text font-size="15" fill="#1E293B" x="820" y="540">下滑究竟由 iPhone、可穿戴抑或区域整体</text><text font-size="15" fill="#1E293B" x="820" y="566"><tspan>需求引发，现有口径无法判定 → <tspan font-family="Consolas, monospace" font-weight="bold" fill="#9A6700">P11</tspan> 第一问。</tspan></text></g>
+
+  
+  <g id="china-footer" data-pptx-role="footer" data-pptx-bounds="60 648 1160 44">
+    <line x1="60" y1="654" x2="1220" y2="654" stroke="#D8DEE6" stroke-width="1" />
+    <text x="60" y="678" font-size="13" fill="#5B6B7F">来源：「地区分部」sheet 大中华区八季原值；同比与环比变动均由原值直接计算</text>
+    <text x="1220" y="678" font-size="13" font-family="Consolas, monospace" fill="#5B6B7F" text-anchor="end">08 / 12</text>
   </g>
 </svg>

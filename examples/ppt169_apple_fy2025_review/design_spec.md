@@ -5,77 +5,67 @@
 
 | Item | Value |
 | --- | --- |
-| Project Name | apple_fy2025_review |
-| Canvas Format | ppt169 (1280×720) |
-| Page Count | 14 |
+| Project Name | apple_fy2025_review_v3_ppt169_20261210 |
+| Canvas Format | PPT 16:9 (1280×720) |
+| Page Count | 12 |
 | Primary Language | zh-CN |
-| Target Audience | 苹果管理层与机构投资者;已经熟悉业务与分部口径,不需要重新介绍公司 |
-| Communication Intent | 先给出 FY2025 的整体结论,再逐项解释每一处重大变化的来源;把两处结构性收缩放在与增长同等的位置上暴露出来;最后交出三个必须由管理层回答的问题。报告与暴露风险优先,决策请求排在最后 |
-| Desired Audience Outcome | 读完能说出 FY2025 增长的真实来源(服务贡献了 51.7% 的收入增量、77.6% 的毛利增量)、能指出净利润 +19.5% 中的基数效应、能定位大中华区与可穿戴两处收缩,并对三个未决问题各自有判断 |
-| Core Message / Ask / Action | FY2025 总量健康(收入 416,161 百万美元,+6.43%),质量确有提升(毛利率 46.91%),但增长与毛利同时向服务集中,而风险集中在大中华区与可穿戴两个可定位的地方;净利润 +19.5% 中相当部分是 FY24 一次性税项造成的基数效应,剔除后为 +7.72% |
-| Delivery Context | 管理层经营复盘会,主讲人带读为主;会后作为可离线阅读的留存文档分发 |
-| Artifact Afterlife | 审阅、存档,并作为后续季度复盘沿用同一页面形状的基线 |
-| Reading Mode | balanced |
-| Content Strategy | 忠实于两个源文件,不引入外部事实;所有比率、增速、占比均由源表数字两三步算出并在 notes 中写明公式;源表未覆盖的因果一律标注"现有口径无法判定" |
-| Design Style | 账页式数据复盘:中性纸白场、发丝细线栅格、等宽表格数字、状态色只编码状态 |
+| Target Audience | 苹果公司经营管理层、董事会审计与战略复盘委员、机构投资分析团队（熟悉基础财务报表口径，聚焦增量结构、品类/区域风险、毛利杠杆与真实盈利质量） |
+| Communication Intent | 先以九项年度核心指标与四季节奏核清 FY2025 经营全貌，再逐层拆解服务单引擎贡献、五大品类与五大地区分化及大中华区八季走势，进而剖析综合毛利率与费用纪律并还原欧盟一次性税项导致的净利润基数失真，最终沉淀三条须由管理层补充口径方能收口的待决战略问题并附四季度官方财报 PDF 溯源。 |
+| Desired Audience Outcome | 听众形成四项共识：总量健康（$416,161M，+6.43%）、增长与毛利增量高度系于服务（51.7% 收入增量 / 77.6% 毛利增量）、风险聚焦大中华区（-3.85%）与可穿戴（-3.56%）、剔除欧盟 $10,246M 税项后可比净利润真实增速为 +7.72%（非报告口径 +19.50%）；并在下期复盘带回三项缺失交叉口径数据。 |
+| Core Message / Ask / Action | FY2025 苹果净销售额创 $416,161M 新高（+6.43%），服务以 26.23% 收入权重扛起 51.7% 收入增量与 77.6% 毛利增量；可比净利润真实增长 +7.72%；风险高度集中于大中华区与可穿戴两处收缩序列，需补充三项细分口径收口。 |
+| Delivery Context | 线下/混合高层经营复盘主讲汇报，兼作会后董事会及机构分析团队可精读审计与原件溯源的归档复盘报告（全原生可编辑图表/表格、讲稿与 PowerPoint 原生演示动效完备）。 |
+| Artifact Afterlife | 董事会及管理层会后复核、财报口径审计、四季度 Apple Newsroom 官方 PDF 原件直达与下期复盘问题跟踪基准。 |
+| Reading Mode | text |
+| Content Strategy | 严格忠于导入财报原值与会计口径边界，零残差核平；绝不虚构内部预算、交叉归因、责任人或整改到期日；在结构上以「总账→增量→节奏→引擎→分化→质量→校准→待决→裁决」的财经长文逻辑呈现。 |
+| Design Style | 纸白财务总账编辑风（Paper-White Financial Ledger Editorial）：融合数据新闻出版网格与瑞士极简秩序，纯白/浅灰纸面、深海岩灰主墨、精细横纵分隔线、克制的机构钴蓝/松绿/砖红语义数据编码，零 AI 生图，100% 原生矢量图表、语义表格与结构图解。 |
 | AI Image Acquisition Path | not applicable |
 | Generation Mode | continuous |
 | Spec Refinement | disabled |
-| Speaker Notes | enabled — 工作流默认(final Stage-2 proactive policy 保持默认 true) |
-| Custom Animations | enabled — 用户明确要求 animations.json 必写、Morph ≥2 对 |
-| Narration Audio | disabled — 工作流默认;用户未要求配音 |
-| Created Date | 2026-09-05 |
-
-- **Template Application**: 挂用 operating-review Style 方法模板,只取其 Direction / method 段:采用"结果 → 偏差 → 原因 → 承诺"的复盘骨架、按位置阅读的固定区域(状态区 / 数字区 / 说明区)、变化量优先于原值的页面纪律、以及"漏项与达成同等醒目、口径不可追溯就写明未定"的措辞纪律;表格采用固定列契约(本期 / 上期 / 变化 / 变化率),图表在变化是重点处画出比较基线。身份层(色彩、字体、图标)由本项目自行决定,模板的 Fallback 配色仅作为状态映射的起点并按 WCAG AA 收紧。本项目没有"计划值",一律以上年同期为比较基准并在每页标明;模板要求的责任人与日期在源数据中不存在,因此"纠正行动"页降级为"待回答问题"页,不虚构 owner 与 date。
+| Speaker Notes | enabled — explicit user instruction |
+| Custom Animations | enabled — explicit user instruction (full-spectrum native page transitions, deterministic Morph pairs, reading-path entrances/emphasis, physically safe motion paths, tax-distortion exit reveal, interactive click-to-reveal board triggers) |
+| Narration Audio | disabled — workflow default |
+| Created Date | 2026-12-10 |
 
 ## II. Canvas Specification
 
 | Property | Value |
 | --- | --- |
-| Format | ppt169 |
+| Format | PPT 16:9 |
 | Dimensions | 1280 × 720 |
 | viewBox | `0 0 1280 720` |
-| Margins | 上下左右 64px |
-| Content Area | x 64–1216,y 64–656(1152 × 592) |
+| Margins | Left 60px, Right 60px, Top 44px, Bottom 38px |
+| Content Area | `x: 60..1220` (1160px wide), `y: 44..682` (638px tall); footer line at `y=658` |
 
 ## III. Visual Theme
 
 ### Theme Style
 
 - **Mode**: custom
-- **Mode References**: briefing, pyramid
-- **Mode Behavior**: 用简报的方式开场——直接给出本期结果,不复述受众已有的背景;随后对每一处重大变化用金字塔方式收口:偏差是什么、哪一个原因解释了它的大部分、证据在哪、还剩什么没定论。深度跟随重要性而非版面对称:平稳的指标一行带过,移动了的指标给完整链条。页面形状跨期保持稳定,让返场受众直接比较而不是重新认路。
+- **Mode References**: pyramid
+- **Mode Behavior**: Adopt conclusion-first pyramid argumentation across every slide: state the verified financial finding directly in each assertion headline, open with the consolidated annual ledger and zero-residual bridge, drill down through quarterly cadence, Services growth engine, category/region divergences, and margin/OpEx discipline, resolve the headline-vs-comparable net-income distortion with explicit mathematical evidence, and close with three open board questions and three-verdict provenance without fabricating missing disclosures.
 - **Visual style**: custom
 - **Visual Style References**: data-journalism, swiss-minimal
-- **Visual Style Behavior**: 账页式栅格。纸白场上用发丝细线(而非卡片与阴影)划分区域,分栏与基线严格对齐,页面像一张可以逐格审计的账页;每页固定三个区域——顶部断言句、中部数字/图表主体、底部来源与口径行——位置跨页不变。装饰为零:没有渐变、发光、圆角 KPI 卡与仪表盘外壳,状态只由色 + 形/标签双重编码。数字全部走等宽字族并右对齐,列与列之间靠对齐而不是容器分组。留白用于把"结果"与"解释"分开,而不是用于稀释密度。
-- **Theme**: 一份可审计的年度账页——每一个数字都能指回源表的某一行某一列
-- **Tone**: 克制、直述、不软化坏数字
+- **Visual Style Behavior**: Paper-White Financial Ledger Editorial — crisp archival white paper canvas paired with subtle cool-alabaster tonal washes, deep slate-navy display typography, razor-sharp single-weight horizontal and vertical hairline rules instead of heavy dark boxed cards, circular lettered/numbered editorial section indices (`A`/`B`/`C`, `01`/`02`/`03`), vertical left accent strips for primary callouts, rigorous Swiss modular column alignment with generous negative space, flat publication-grade elevation free of decorative shadows or sci-fi chrome, and meaning-coded institutional data colors where every hue encodes a specific financial comparison or polarity.
+- **Theme**: Institutional Annual Financial Ledger — recurring top deep-slate ledger rule (`#14213D` 2px) bridging header and analytical field, circular index medallions, left accent takeaway bar, and uniform bottom hairline provenance footer with tabular slide number.
+- **Tone**: Authoritative, forensic, restrained, calm institutional clarity — reads like an audited annual report and Financial Times / Economist data briefing.
 
 ### Color Scheme
 
 | Role | HEX | Purpose |
 | --- | --- | --- |
-| Background | #FFFFFF | 全部页面的中性纸白场 |
-| Secondary background | #F4F6F8 | 表格分组带、记分卡单元格、区域底衬 |
-| Primary | #1E293B | 主文字、标题、发丝线与主数字 |
-| Accent | #2B6CB0 | 当前讨论中的指标或驱动因子(焦点色) |
-| Secondary accent | #2E7D5B | 达成/改善状态(on plan) |
-| Body text | #1E293B | 正文 |
-| Secondary text | #64748B | 注释、脚注、来源行、坐标轴标签 |
-| Divider | #D8DEE6 | 区域分隔发丝线与表格横线 |
-
-补充的复用语义角色(与上表同为 deck 级锚点,投影进 spec_lock):
-
-| Role | HEX | Purpose |
-| --- | --- | --- |
-| Surface | #F4F6F8 | 与 Secondary background 同值,用作面板抬升 |
-| Grid | #E8EDF2 | 图表网格线,比 Divider 更浅 |
-| Positive | #2E7D5B | 改善/增长(与 Secondary accent 同值) |
-| Warning | #8A5A12 | 观察项;由模板 Fallback 的 #B7791F 压暗到白底 5.76:1 以满足 AA |
-| Negative | #B4342C | 收缩/下滑;固定映射到大中华区与可穿戴两条收缩序列 |
-| Series alt | #7BA7D4 | 分类编码用的第二蓝,由 Accent 派生,仅用于多序列图表 |
-
-状态映射全卷固定:改善 = Positive + 向上三角 + `+` 号;观察 = Warning + 空心方块;收缩 = Negative + 向下三角 + `−` 号。色永远与形状或符号成对出现,灰度打印仍可读。
+| Background | #FFFFFF | Pure archival paper-white primary canvas |
+| Secondary background | #F7F9FC | Subtle cool-alabaster tonal wash for callout strips, alternating table rows, and editorial sidebars |
+| Primary | #14213D | Deep institutional navy-slate for display headlines, primary ledger rule, table headers, and circular index badges |
+| Accent | #1D569C | Refined institutional cobalt for FY25 active series, Services emphasis, and editorial accent bars |
+| Secondary accent | #7AA3CF | Muted steel-blue for FY24 prior-year baseline series and secondary proportional segments |
+| Body text | #1E293B | High-contrast charcoal-slate ink for body copy, assertions, and table labels |
+| Secondary text | #5B6B7F | Restrained editorial slate for kickers, subtitles, chart axis ticks, and source footnotes |
+| Divider | #D8DEE6 | Crisp hairline structural dividers, column hairlines, and footer rule |
+| Positive | #1E7E53 | Pine emerald for positive YoY growth deltas and margin expansion indicators |
+| Negative | #B4342C | Brick crimson for negative category/region contractions, tax distortion spike, and risk alerts |
+| Warning | #9A6700 | Muted institutional amber for accounting-scope boundaries and open management questions |
+| Surface | #F1F5F9 | Subtle paper-gray surface for compact provenance link chips and secondary structural tags |
+| Grid | #E8EDF3 | Ultra-fine chart gridlines lighter than structural dividers |
 
 ## IV. Typography System
 
@@ -83,318 +73,291 @@
 
 | Role | Character (Reference) | Primary | English if non-English | Fallback tail |
 | --- | --- | --- | --- | --- |
-| Title | 紧凑中性无衬线,靠字重与对齐拉层级 | Microsoft YaHei | Microsoft YaHei | 无 |
-| Body | 同族,正文中性 | Microsoft YaHei | Microsoft YaHei | 无 |
-| Data | 真等宽,表格数字等宽等高,列可逐位对齐 | Consolas | Consolas | 无 |
-| KPI hero | 大号数字,与 Data 同族以保证与表内数字一致 | Consolas | Consolas | 无 |
+| Title | Clean authoritative editorial sans (bold) | Microsoft YaHei | Segoe UI | sans-serif |
+| Body | Crisp readable institutional sans | Microsoft YaHei | Segoe UI | sans-serif |
+| Cover title | Architectural display sans (bold) | Microsoft YaHei | Segoe UI | sans-serif |
+| Hero number | Monumental tabular lining monospace (pure ASCII digits/symbols only) | Consolas | Consolas | monospace |
+| Data | Tabular lining monospace for pure ASCII figures, deltas, and quarter tags | Consolas | Consolas | monospace |
 
-- **Title stack**: `Microsoft YaHei`
-- **Body stack**: `Microsoft YaHei`
-- **Data stack**: `Consolas`
-- **KPI hero stack**: `Consolas`
-- **Role rationale**: 标题与正文同族是 operating-review §V Typography Character 的明确要求(用一套紧凑中性无衬线,层级由字重和对齐产生而非容器);第二个族 `Data` 单独存在,是因为本卷有 9 个原生数据对象、上百个需要逐位对齐的数字,`Consolas` 提供真正的等宽表格数字。中文标签一律走 Body 族,`Data` 族只承载数字、百分号、货币符号与拉丁缩写。两个族均写单一具体名,不写逗号栈。
+- **Title stack**: Microsoft YaHei, Segoe UI, sans-serif
+- **Body stack**: Microsoft YaHei, Segoe UI, sans-serif
+- **Cover title stack**: Microsoft YaHei, Segoe UI, sans-serif
+- **Hero number stack**: Consolas, monospace
+- **Data stack**: Consolas, monospace
+- **Role rationale**: `Hero number` and `Data` (`Consolas, monospace`) provide exact tabular alignment across monumental KPI figures, financial tables, axis ticks, and percentage badges; both are restricted strictly to pure ASCII digits, symbols, and quarter codes — Chinese glyphs always remain on `Microsoft YaHei, Segoe UI, sans-serif`.
 
 ### Font Size Hierarchy
 
 | Purpose | Anchor Size (px) |
 | --- | ---: |
-| Body | 24 |
-| Title | 44 |
-| Subtitle | 30 |
-| Annotation | 18 |
-| Cover title | 72 |
-| Lead | 28 |
-| KPI hero | 64 |
-| Data | 24 |
-| Footnote | 16 |
+| Cover title | 54 |
+| Hero number | 48 |
+| Title | 34 |
+| KPI value | 28 |
+| Subtitle | 22 |
+| Body | 20 |
+| Table cell | 17 |
+| Annotation | 15 |
+| Footnote | 13 |
 
 ## V. Layout Principles
 
 ### Deck-wide Direction
 
-- **Hierarchy direction**: 自上而下——顶部断言句先落地结论,中部把支撑它的那个数字放到最大,底部给口径与来源;横向上把"变化量"放在比"原值"更靠左或更大的位置。
-- **Composition tendency**: 每页一个主导事实 + 一组可审计的支撑数字;图表占据中部主区并自带比较基线,说明文字沿右侧或下方成窄栏。
-- **Cross-page continuity**: 顶部断言句带、底部来源行、状态色映射三者跨页不变;大中华区色块与"416,161"这两个承接物在相邻页之间保持同一形状与颜色。
-- **Spacing posture**: variable by page rhythm——记分卡与问题页 breathing,图表与明细页 dense,封面与结论页 anchor。
-- **Spacing anchors**: 页边距 64px;区块间距 32px;分栏栏距 24px;圆角半径 0px;正文行高 1.55。
+- **Hierarchy direction**: Top-down editorial ledger scan — assertion headline + concise subtitle anchored above a 2px deep-slate ledger rule, flowing into a dominant data carrier (native chart, semantic ledger table, or custom structural diagram) paired with an asymmetric right/bottom analytical reading rail, closing on a uniform hairline source footer.
+- **Composition tendency**: Open borderless paper-white modules separated by crisp horizontal and vertical hairlines rather than closed rounded card grids; reserve subtle tonal washes (`#F7F9FC`, `#FDF6F5`, `#FBF9F4`) and 3–4px left vertical accent bars exclusively for high-priority takeaways, risk alerts, and accounting boundaries.
+- **Cross-page continuity**: Consistent `x=60..1220` editorial measure, top deep-slate ledger rule (`#14213D`), circular lettered/numbered section indices, uniform `y=658` hairline provenance footer with right-aligned two-digit tabular page numbers, and deliberate Morph continuity across adjacent narrative beats (P01→P02 hero revenue figure & ledger rule; P07→P08 Greater China risk alert).
+- **Spacing posture**: Variable by page rhythm — open architectural breathing space on `anchor` (P01, P12) and `breathing` (P11) pages; rigorous publication-grade multi-column density on `dense` analytical pages (P02–P10) with strict right-margin clearance (`x <= 1220`).
+- **Spacing anchors**: Page margin 60px, block gap 24px, column gutter 28px, corner radius 4px, body leading 28px.
 
 ## VI. Icon Usage Specification
 
 - **Primary bundled library**: tabler-outline
 - **Stroke Width**: 2
-- **Brand-logo library**: simple-icons(仅用于 Apple 自身的品牌标记)
+- **Brand-logo library**: simple-icons
 
 | Icon Path | Suitable Scenarios |
 | --- | --- |
-| tabler-outline/trending-up | 改善方向标记 |
-| tabler-outline/trending-down | 收缩方向标记 |
-| tabler-outline/chart-bar | 数据/图表区域的类目提示 |
-| tabler-outline/world | 地区分部相关页 |
-| tabler-outline/device-mobile | 硬件品类相关页 |
-| tabler-outline/cloud | 服务业务相关页 |
-| tabler-outline/coin | 盈利与税项相关页 |
-| tabler-outline/alert-triangle | 观察项与待回答问题 |
-| tabler-outline/target | 结论与行动含义 |
-| tabler-outline/file-text | 来源与口径 |
-| tabler-outline/link | 外部链接标记 |
-| tabler-outline/calendar-stats | 季度节奏与季节性 |
-| simple-icons/apple | 封面与页脚的公司标记 |
+| simple-icons/apple | Official Apple Inc. corporate mark on Cover and Closing provenance header |
+| tabler-outline/trending-up | Positive growth momentum, Services engine, margin expansion callouts |
+| tabler-outline/trending-down | Negative contraction indicators (Greater China, Wearables) |
+| tabler-outline/alert-triangle | Structural risk alert and tax distortion / scope boundary cues |
+| tabler-outline/file-text | Quarterly financial statement PDF cards and ledger provenance markers |
+| tabler-outline/external-link | Clickable external Apple Newsroom official PDF hyperlink cue |
+| tabler-outline/scale | Tax reconciliation / gross margin fulcrum balance cue |
+| tabler-outline/world | Global regional mix & Greater China strategic question |
+| tabler-outline/device-watch | Wearables, Home & Accessories category question cue |
+| tabler-outline/layers-subtract | Services revenue/margin concentration & mix decomposition cue |
+| tabler-outline/search | Missing disclosure lens / board audit drill-down indicator |
+| tabler-outline/shield-check | Audited reconciliation, accounting discipline, and verified verdict cue |
 
 ## VII. Visualization Reference List
 
 | Page | Family | Template | Usage |
 | --- | --- | --- | --- |
-| P02 | table | metric_table | 用固定列契约(FY2025 / FY2024 / 变化 / 变化率)一次给出全年九项核心指标的本期standing |
-| P03 | chart | waterfall_chart | 把收入总增量分解为产品与服务两项贡献,并让首尾值合拢到源表合计 |
-| P04 | chart | column_chart | 展示八个季度净销售额的绝对水平与 Q1 峰值节奏 |
-| P05 | chart | column_chart | 服务净销售额八个季度柱序列,FY25 柱标同比,证明增长连续而非一次性 |
-| P05 | chart | line_chart | 服务与产品季度毛利率双线,量级差距一眼可见 |
-| P05 | chart | stacked_bar_chart | 收入增量与毛利增量两条 100% 条,给出服务在增量中的占比 |
-| P06 | chart | grouped_bar_chart | 五个品类 FY2025 与 FY2024 并置比较,暴露唯一收缩项 |
-| P07 | chart | stacked_bar_chart | 八个季度五地区的构成与总量同时可读 |
-| P08 | chart | line_chart | 大中华区八个季度的走向,判断是方向还是波动 |
-| P09 | table | comparison_matrix | 指标 × 八个季度的损益摘要,让率值跨期逐列对比 |
-| P11 | chart | line_chart | 研发与销管两条费率线跨八个季度的相对走向 |
+| P02 | table | metric_table | Nine-KPI FY2025 vs FY2024 annual financial ledger scorecard with absolute delta and YoY percentage |
+| P03 | chart | waterfall_chart | Zero-baseline revenue bridge from FY2024 ($391,035M) via Products (+$12,137M) and Services (+$12,989M) to FY2025 ($416,161M) |
+| P04 | chart | grouped_bar_chart | Four-quarter FY2024 vs FY2025 total net sales side-by-side comparison proving 4/4 positive YoY rhythm |
+| P05 | chart | column_chart | Eight-quarter consecutive Services revenue ascent ($23,117M to $28,750M) without a single pullback |
+| P06 | chart | horizontal_bar_chart | Zero-axis diverging horizontal bar comparison of FY2025 YoY growth rates across five product categories |
+| P07 | chart | column_chart | Zero-axis diverging column comparison of FY2025 YoY growth rates across five geographic segments |
+| P08 | chart | line_chart | Eight-quarter Greater China revenue trajectory exposing three consecutive FY2025 sequential drops to the $14,493M trough |
+| P09 | chart | line_chart | Eight-quarter dual-series R&D vs SG&A expense ratio curves demonstrating active R&D investment alongside SG&A discipline |
 
 ## VIII. Image Resource List
 
 | Filename | Dimensions | Ratio | Purpose | Type | Image pattern | Crop Policy | Acquire Via | Status | Reference | text_policy | page_role |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 
-本卷 `image_usage: none`。用户明确要求不做 AI 生图、不搜网图;证据全部是数字,没有任何页面把一个真实主体、场地、产品或现场状态当作证据来呈现,因此没有一行图像资源需要准备。装饰性题字候选同样为零——用户的"不做 AI 生图"是显式禁止,该规则不激活。
-
 ## IX. Content Outline
 
-### Part 1: 结论
+### Part 1: 年度总账与增长结构
 
-#### Slide 01 - 封面
+#### Slide 01 - Cover: FY2025 经营复盘总纲
 
-- **Audience move**: 打开文件 → 立刻知道这份复盘的中心结论是"增长的一半来自服务",并准备好按结构而非按总量来读
-- **Relationships**: 三个单元——全年收入总量、收入增量、增量中的服务份额;后两者是前者的分解(parent),服务份额与产品份额构成 contrast
-- **Cover impact**: hook 是"25,126 百万美元的收入增量里,服务拿走 51.7%"这一个数字对比;构图为 Reference——超大主数字压左、副标题与期间口径成窄栏靠下
-- **Composition**: 单焦点。主数字占左侧三分之二,右侧留白只放公司标记与期间标签;底部一条发丝线与来源行
-- **Title**: FY2025:收入创新高,增长的一半来自服务
-- **Core message**: 全年收入 416,161 百万美元、同比 +6.43%,而 25,126 百万美元的增量中服务贡献 51.7%,超过全部产品之和
+- **Audience move**: 进入复盘语境 → 瞬间把握「收入创新高且增量过半由服务驱动，但盈利口径与两处局部风险须深拆」的总纲判断
+- **Relationships**: Top identity header (`Apple Inc. / 财年截止 2025-09-27`) frames the assertion headline, which anchors three parallel headline KPIs (`净销售额 416,161` · `年度增量 +25,126` · `服务增量占比 51.7%`) and a three-part executive summary strip (`毛利率 / 可比净利 / 两大风险`).
+- **Composition**: Paper-white architectural editorial cover — top kicker & Apple corporate mark, monumental two-line assertion title, full-measure 2.5px deep-slate ledger rule, borderless three-column KPI strip separated by vertical hairlines, calm alabaster bottom executive preview band with cobalt left bar, and clean provenance footer.
+- **Cover impact**: Binding hook — `FY2025：收入创新高，增长的一半来自服务` paired with the monumental `416,161` / `+25,126` / `51.7%` ledger triad on pure white paper; composition is an adaptable editorial Reference.
+- **Title**: FY2025：收入创新高，增长的一半来自服务
+- **Core message**: 苹果 FY2025 净销售额达 416,161 百万美元（+6.43%，+$25,126M），服务单一业务贡献 51.7% 收入增量，超越全部硬件产品之和。
 - **Content**:
-  - 主数字块:416,161 百万美元 · 同比 +6.43%
-  - 副行:服务贡献增量 12,989 / 25,126 = 51.7%
-  - 期间口径:苹果财年,FY2025 截止 2025-09-27
-  - 页脚:数据来自 Apple 各季度 Condensed Consolidated Financial Statements
-- **Motion suggestion**: 主数字先落位,增量分解的两段随后从主数字下方展开——顺序即"总量 → 分解"
+  - 顶部标识：APPLE INC. · 财年 2025 经营复盘（左） / Apple 品牌标识 + 财年截止 2025-09-27（右）
+  - 三栏核心总账：净销售额合计 416,161 百万美元（▲ 同比 +6.43%） · 年度收入增量 +25,126 百万美元（FY2024 为 391,035） · 服务占增量比重 51.7%（高于全部产品增量之和 48.3%）
+  - 底部执行摘要带：综合毛利率 46.91%（+70 bps） · 可比净利润 +7.72%（剔除欧盟 $10,246M 税项） · 风险高度聚焦：大中华区 -3.85% / 可穿戴 -3.56%
+  - 底部出处：数据来源：Apple Inc. 各季度 Condensed Consolidated Financial Statements (Unaudited)，Apple Newsroom 公开 PDF
+- **Motion suggestion**: Calm institutional entrance of header, sweeping ledger rule, sequential KPI triad reveal; prepare the `416,161` hero KPI block and top ledger rule as deterministic Morph counterparts continuing onto Slide 02.
 
-#### Slide 02 - 全年记分卡
+#### Slide 02 - 九项核心指标记分卡
 
-- **Audience move**: 知道有一个中心结论 → 看到全部九项核心指标的本期 standing,确认"总量没有问题"
-- **Relationships**: 九个指标行是并列的 membership;每行内部 FY2025 与 FY2024 构成 contrast,变化与变化率是该 contrast 的派生
-- **Composition**: 单一主表占据中部主区,顶部断言句,右侧窄栏放三条读法提示
-- **Title**: 全年九项核心指标全部改善,问题不在总量而在结构
-- **Core message**: FY2025 相对 FY2024,收入、毛利、营业利润、净利润、每股收益等九项全部为正;需要解释的是这些改善的构成,不是它们的方向
+- **Audience move**: 认同总量创新高 → 核验全表九项核心指标均改善，同时锁定后续十页要解开的三道结构路标
+- **Relationships**: Top-right summary KPI (`416,161 / +6.43%`) anchors the left 9-row × 5-column annual financial ledger (`table/metric_table`), which links directly to three right-hand structural signposts (`01 服务增速超两倍`, `02 净利基数失真`, `03 研发加码 vs SG&A 纪律`).
+- **Composition**: Editorial 2-zone split — header with right-aligned `416,161` KPI callout strictly inside `x=1220` margin; left 68% holds the razor-sharp 9-KPI native ledger table; right 28% separated by a vertical hairline holds three numbered structural reading signposts.
+- **Title**: 九项核心指标全部改善，问题不在总量而在结构
+- **Core message**: 较 FY2024 上年同期基准，全表九项核心损益指标悉数正增长，但服务增速、报告净利背离与研发投入节奏决定了本轮复盘的三条主线。
 - **Content**:
-  - 固定列契约:项目 / FY2025 / FY2024 / 变化 / 变化率(本项目无计划值,比较基准统一为上年同期)
-  - 九行:净销售额合计 · 产品净销售额 · 服务净销售额 · 毛利 · 研发费用 · 销售及管理费用 · 营业利润 · 净利润 · 稀释每股收益
-  - 读法提示:服务增速是收入增速的两倍多 / 净利润增速远高于营业利润增速,原因在 P10 / 研发增速快于收入,原因在 P11
-  - 单位行:百万美元;每股收益为美元
-- **Visualization**: `annual-scorecard` = 九项指标 × 四列的固定契约表(table/metric_table)
-- **Native-ready**: annual-scorecard=yes
-- **Motion suggestion**: 表格整体入场后,净销售额一行的 FY2025 值单独抬升——它是下一页的承接物
+  - 顶部右角总账延续：净销售额合计（百万美元）416,161，▲ 同比 +6.43%（严格右对齐留白，无裁切）
+  - 九项指标记分卡（项目 / FY2025 / FY2024 / 变化 / 变化率）：净销售额合计 416,161 / 391,035 / +25,126 / +6.43%；产品净销售额 307,003 / 294,866 / +12,137 / +4.12%；服务净销售额 109,158 / 96,169 / +12,989 / +13.51%；毛利 195,201 / 180,683 / +14,518 / +8.04%；研发费用 34,550 / 31,370 / +3,180 / +10.14%；销售及管理费用 27,601 / 26,097 / +1,504 / +5.76%；营业利润 133,050 / 123,216 / +9,834 / +7.98%；净利润 112,010 / 93,736 / +18,274 / +19.50%；稀释每股收益(美元) 7.46 / 6.08 / +1.38 / +22.70%
+  - 右侧三道结构路标：01 服务 +13.51% 为总增速两倍以上（见 P03/P05）；02 报告净利 +19.50% 远超营业利润 +7.98%，源自 FY24 Q4 欧盟税项（见 P10）；03 研发 +10.14% 主动加码，SG&A +5.76% 严守纪律（见 P09）
+  - 底部出处：来源：「年度汇总」sheet；比较基准为上年同期，本项目无计划值
+- **Visualization**: `scorecard-table` (`table/metric_table`) — 9 KPIs × 5 columns (`FY2025`, `FY2024`, `同比变化`, `变化率`).
+- **Native-ready**: `scorecard-table=yes`
+- **Motion suggestion**: Deterministic Morph transition from Slide 01 carrying the headline `416,161` hero KPI and ledger divider rule into Slide 02's header (never Morph-pair the native table); then reveal the ledger table and sequentially highlight the three right-rail signposts.
 
-#### Slide 03 - 增量归因
+#### Slide 03 - 收入增量零残差拆解
 
-- **Audience move**: 知道总量改善 → 知道这 25,126 百万美元增量是谁带来的,并接受"服务已经是主要引擎"
-- **Relationships**: FY2024 收入 → 产品贡献 → 服务贡献 → FY2025 收入 是一条 order;两项贡献对总增量是 parent-分解关系,彼此 contrast
-- **Composition**: 瀑布占中部主区并横贯全宽,首尾柱与源表合计对齐;右下角一句结论行
-- **Title**: 25,126 百万美元增量里,服务贡献 51.7%,超过全部产品之和
-- **Core message**: 收入增量的过半来自服务,产品四个品类合计只贡献 48.3%
+- **Audience move**: 看到 25,126M 净增总额 → 看清服务以 26.23% 收入基盘贡献 51.7% 增量的结构反转，并埋下产品内部分化伏笔
+- **Relationships**: Left sequential bridge (`FY24 391,035 → +12,137 产品 → +12,989 服务 → FY25 416,161`) links directly to right proportional decomposition (`服务 51.7% vs 产品 48.3%`) and a zero-residual reconciliation note foreshadowing P06.
+- **Composition**: Dominant left zero-baseline waterfall chart (~62% width) paired with a crisp right analytical column separated by a hairline rule: section `A` proportional 100% increment split bar + section `B` zero-residual audit box and hardware divergence cue.
+- **Title**: 全年净增 25,126 百万美元，服务单业务扛起过半增量
+- **Core message**: 从 FY2024 的 391,035 百万美元增至 FY2025 的 416,161 百万美元，服务增量（+12,989M）首次压过全部硬件产品增量之和（+12,137M），零残差合拢。
 - **Content**:
-  - 桥式分解:391,035 → +12,137(产品)→ +12,989(服务)→ 416,161
-  - 份额行:服务 51.7% / 产品 48.3%
-  - 一句限定:产品内部并非齐涨,细节见 P06
-- **Visualization**: `revenue-bridge` = 四段收入桥(chart/waterfall_chart),数值标签带千分位
-- **Native-ready**: revenue-bridge=yes
-- **Motion suggestion**: 起点柱由上一页的净销售额数字承接,两段贡献依次生长,终点柱最后合拢
+  - 左侧零基线收入桥（百万美元）：FY2024 净销售额 391,035 → 产品净增 +12,137（+4.12%，294,866→307,003）→ 服务净增 +12,989（+13.51%，96,169→109,158）→ FY2025 净销售额 416,161（零残差）
+  - 右侧模块 A（增量 100% 构成条）：服务贡献 51.7%（12,989 ÷ 25,126）vs 全部产品 48.3%（12,137 ÷ 25,126）；服务仅占总收入 26.23%（FY24 为 24.59%），增长杠杆显著高于硬件
+  - 右侧模块 B（核平校验与伏笔）：12,137 + 12,989 = 25,126 无凑平项；产品端 +12,137M 并非四品类普涨，可穿戴单品类逆势下滑 -3.56%（见 P06）
+  - 底部出处：来源：「年度汇总」sheet；产品 + 服务增量精确等于净销售额净增 25,126 百万美元
+- **Visualization**: `revenue-waterfall` (`chart/waterfall_chart`) — zero-baseline 4-bar waterfall bridge; plus right-side custom proportional increment strip (incidental microvisual).
+- **Native-ready**: `revenue-waterfall=yes`
+- **Motion suggestion**: Directional advance transition (`push` from right); reveal waterfall bridge, then sweep/emphasize the 51.7% Services proportional increment callout and zero-residual note.
 
-### Part 2: 节奏与结构
+#### Slide 04 - 季度增长节奏与季节性验证
 
-#### Slide 04 - 季度节奏
-
-- **Audience move**: 只看到年度合计 → 看到八个季度的实际节奏,知道 Q1 峰值是常态而不是异常
-- **Relationships**: 八个季度是时间 order;FY25 每个季度与 FY24 同季构成 contrast
-- **Composition**: 柱列横贯中部,FY24 与 FY25 用同一基线;同比标签贴在 FY25 四根柱顶
-- **Title**: FY25 四个季度收入同比全部为正,Q1 峰值节奏保持不变
-- **Core message**: 增长不是靠某一个季度拉起来的,四个季度同比在 +3.95% 到 +9.63% 之间,而 Q1 仍占全年近三成
+- **Audience move**: 担心全年增长仅靠 Q1 假日季拉动 → 确认四季同比全正、下半财年提速贡献 62.9% 增量且 Q1 旺季结构稳定
+- **Relationships**: Upper 4-quarter paired comparison (`FY24 vs FY25 Q1–Q4`) supports three bottom parallel takeaways (`下半财年提速 62.9%` · `Q1 占比稳定 29.87%` · `Q3 增速峰值 +9.63%`).
+- **Composition**: Wide upper grouped column chart (~62% height) with floating YoY % & absolute delta annotations above each quarter pair, separated by a crisp hairline rule from a balanced 3-column bottom insight ledger.
+- **Title**: 四个季度同比全部为正，下半财年贡献 62.9% 增量
+- **Core message**: FY2025 每一季度均跑赢上年同期，其中 Q3（+9.63%）与 Q4（+7.94%）合计贡献 15,795 百万美元增量，占全年增量 62.9%，同时 Q1 旺季占比维持 29.87% 未现漂移。
 - **Content**:
-  - 八根柱:119,575 / 90,753 / 85,777 / 94,930 / 124,300 / 95,359 / 94,036 / 102,466
-  - 同比标签:Q1 +3.95% · Q2 +5.08% · Q3 +9.63% · Q4 +7.94%
-  - 季节性一行:FY25 Q1 占全年 29.87%,FY24 Q1 占 30.58%
-- **Visualization**: `quarterly-revenue` = 八季度净销售额柱列(chart/column_chart),y 轴自零起,不截断
-- **Native-ready**: quarterly-revenue=yes
+  - 上方四季同比分组柱图（百万美元）：Q1 119,575 vs 124,300（+4,725 / +3.95%）；Q2 90,753 vs 95,359（+4,606 / +5.08%）；Q3 85,777 vs 94,036（+8,259 / +9.63% 峰值）；Q4 94,930 vs 102,466（+7,536 / +7.94%）
+  - 下方三栏节奏校验：01 下半财年显著提速：Q3+Q4 净增 15,795M，占全年 25,126M 增量的 62.9%（上半财年占 37.1%）；02 Q1 旺季节奏未漂移：FY25 Q1 占全年 29.87%（vs FY24 Q1 30.58%，仅差 -0.71 pct）；03 淡季弹性最强：Q3 录得全年最高同比增速 +9.63% 与最高单季增量 +8,259M
+  - 底部出处：来源：「季度损益」sheet 净销售额合计行；同比口径为 FY25 各季对比 FY24 同季
+- **Visualization**: `quarterly-grouped` (`chart/grouped_bar_chart`) — Q1–Q4 FY24 vs FY25 grouped vertical columns.
+- **Native-ready**: `quarterly-grouped=yes`
+- **Motion suggestion**: Smooth `reveal` transition; draw grouped chart first, then step through the Q1–Q4 YoY delta strip and three bottom insight columns with a spotlight emphasis on H2 `62.9%`.
 
-#### Slide 05 - 服务
+### Part 2: 服务单引擎与品类/地区分化
 
-- **Audience move**: 知道服务贡献大 → 知道服务的增长是连续的而非一次性,并知道它的毛利率量级
-- **Relationships**: 八个季度服务收入是 order 且单调递增;服务毛利率与产品毛利率构成 contrast
-- **Composition**: 三个编号面板:左侧 A 八季柱图(FY25 柱下标同比),右上 B 服务/产品季度毛利率双线,右下 C 收入增量与毛利增量的 100% 条;底部一句结论行
-- **Title**: 服务是唯一八个季度连续增长的业务,毛利率 75.41%
-- **Core message**: 服务净销售额八个季度逐季走高、无一次回落,且其毛利率是产品的两倍以上——它同时解释了收入增量和毛利增量
+#### Slide 05 - 服务业务增长与毛利引擎
+
+- **Audience move**: 知道服务贡献过半收入增量 → 彻底看透服务连续八季无回落攀升与 75.41% 毛利率鸿沟，理解其为何独揽 77.6% 毛利增量
+- **Relationships**: Left 8-quarter monotonic ascent (`A 服务净销售额`) pairs with upper-right structural margin chasm (`B 服务 75.41% vs 产品 36.77%`) and lower-right dual increment bars (`C 收入增量 51.7% / 毛利增量 77.6%`), converging into the full-width bottom verdict strip.
+- **Composition**: Direct elevation of the classic editorial three-module ledger (`A` left 56% 8-quarter column chart + aligned YoY strip; `B` upper-right 40% dual-series 8-quarter margin line chart; `C` lower-right 40% twin 100% stacked increment bars; full-width bottom takeaway with cobalt vertical rule).
+- **Title**: 服务是唯一八个季度连续增长的业务，独揽 77.6% 毛利增量
+- **Core message**: 服务营收连续八季单边走高（23,117 → 28,750M），凭 75.41% 超高毛利率（产品 36.77% 的两倍以上），以 26.23% 收入份额拿下全年 77.6% 毛利增量与 42.17% 总毛利。
 - **Content**:
-  - 八季序列:23,117 → 23,867 → 24,213 → 24,972 → 26,340 → 26,645 → 27,423 → 28,750
-  - 全年:109,158,同比 +13.51%
-  - 毛利率对照:服务 75.41% vs 产品 36.77%(FY25 四季合计口径)
-  - FY25 各季同比:+13.9% / +11.6% / +13.3% / +15.1%
-  - 季度毛利率:服务 72.8%→75.3%,产品 39.4%→36.2%
-  - 增量占比:收入增量 25,126 中服务 51.7%;毛利增量 14,518 中服务 77.6%
-  - 一句结论:服务已占全年收入 26.23%(FY24 为 24.59%)
-- **Visualization**: `services-trend` = 服务八季度净销售额柱序列(chart/column_chart);`services-margin-lines` = 服务与产品季度毛利率双线(chart/line_chart);`increment-share` = 服务在收入/毛利增量中的占比(chart/stacked_bar_chart)
-- **Native-ready**: services-trend=yes; services-margin-lines=yes; increment-share=yes
+  - 模块 A（服务八季营收柱图，百万美元）：FY24 Q1–Q4 为 23,117 / 23,867 / 24,213 / 24,972；FY25 Q1–Q4 为 26,340（+13.9%）/ 26,645（+11.6%）/ 27,423（+13.3%）/ 28,750（+15.1%），无一季回落，无一季同比低于 11%
+  - 模块 B（八季毛利率双线对比，%）：服务毛利率 72.8%→75.3%（FY25 全年 75.41%，毛利 82,314M）；产品毛利率 39.4%→36.2%（FY25 全年 36.77%，毛利 112,887M），毛利率剪刀差达 38.64 个百分点
+  - 模块 C（增量占比双条）：收入增量中服务占 51.7%（+12,989M）vs 产品 48.3%；毛利增量中服务占 77.6%（+11,264M / +14,518M）vs 产品 22.4%（+3,254M）
+  - 底部总结带：服务占全年收入 26.23%（FY24 为 24.59%），却贡献了收入增量的 51.7% 与毛利增量的 77.6%，目前已占公司全部毛利的 42.17%
+  - 底部出处：来源：「季度损益」sheet 产品/服务净销售额与销售成本四行，「年度汇总」sheet
+- **Visualization**: `services-8q-column` (`chart/column_chart`) for 8-quarter Services revenue; `margin-gap-lines` (`chart/line_chart`) for 8-quarter Services vs Products gross margin; plus twin 100% stacked increment bars in Module C (incidental microvisual).
+- **Native-ready**: `services-8q-column=yes; margin-gap-lines=yes`
+- **Motion suggestion**: Crisp `uncover` transition; reveal Module A 8-quarter ascent + YoY strip, then Module B margin chasm, then Module C 77.6% dominance with emphasis pulse, closing on the bottom cobalt-barred takeaway.
 
-#### Slide 06 - 产品结构
+#### Slide 06 - 五大产品品类分化与可穿戴追踪
 
-- **Audience move**: 把产品当成一个整体 → 看到产品内部分化,并锁定唯一收缩的品类
-- **Relationships**: 五个品类是 membership;每个品类 FY2025 与 FY2024 构成 contrast;可穿戴与其余四项构成方向上的 contrast
-- **Composition**: 成对横条占中部,按 FY2025 规模降序;唯一收缩项用 Negative 色 + 向下三角单独标出
-- **Title**: iPhone 依赖度降至 50.36%,可穿戴是唯一收缩的品类
-- **Core message**: iPhone 仍是半壁江山但依赖度较 FY24 下降 1.09 个百分点;真正需要解释的是可穿戴的 -3.56%
+- **Audience move**: 承接 P03 产品分化伏笔 → 看清 Mac 领涨硬件、iPhone 仍占半壁江山，而可穿戴是唯一负增长品类且呈「先深跌后急收窄」走势
+- **Relationships**: Left zero-axis diverging YoY ranking (`服务 / Mac / iPad / iPhone vs 可穿戴 -3.56%`) pairs with upper-right scale & share ledger (`iPhone 50.36%`) and lower-right Wearables 4-quarter trajectory (`Q1 -1.72% → Q3 -8.56% → Q4 -0.32%`), planting Management Question #2.
+- **Composition**: Left 56% zero-axis diverging horizontal bar chart sorted descending by FY25 YoY % (cobalt/steel positive bars right, crimson Wearables bar left); right 40% stacked editorial sidebar — top compact 5-category scale ledger, bottom rose-tinted Wearables 4-quarter YoY trajectory micro-diagram with crimson left accent bar.
+- **Title**: iPhone 稳守半壁江山，可穿戴是唯一负增长品类
+- **Core message**: 服务（+13.51%）与 Mac（+12.42%）领涨，iPhone 占总收入 50.36%（-1.09 pct）仍居压舱石地位；可穿戴、家居及配件同比收缩 3.56%（-1,319M）为唯一负轴品类，Q3 探底 -8.56% 后 Q4 收窄至 -0.32%。
 - **Content**:
-  - 五品类 FY2025 / FY2024:iPhone 209,586 / 201,183 · Mac 33,708 / 29,984 · iPad 28,023 / 26,694 · 可穿戴、家居及配件 35,686 / 37,005 · 服务 109,158 / 96,169
-  - 同比:+4.18% · +12.42% · +4.98% · −3.56% · +13.51%
-  - iPhone 占收入:FY25 50.36%,FY24 51.45%
-  - 可穿戴逐季同比:−1.72% / −4.94% / −8.56% / −0.32%
-- **Visualization**: `category-compare` = 五品类两期并置横条(chart/grouped_bar_chart)
-- **Native-ready**: category-compare=yes
+  - 左侧零轴分化横条（FY25 同比增速排序）：服务 +13.51%（+12,989M）；Mac +12.42%（+3,724M，硬件弹性第一）；iPad +4.98%（+1,329M）；iPhone +4.18%（+8,403M）；可穿戴、家居及配件 -3.56%（-1,319M，唯一负轴）
+  - 右上品类规模与占比台账（FY25 百万美元 / 占比）：iPhone 209,586（50.36%，较 FY24 51.45% 微降 1.09 pct）；服务 109,158（26.23%）；可穿戴 35,686（8.58%）；Mac 33,708（8.10%）；iPad 28,023（6.73%）；合计 416,161
+  - 右下可穿戴四季同比走势图解：FY25 Q1 -1.72% → Q2 -4.94% → Q3 -8.56%（年内探底）→ Q4 -0.32%（急剧收窄几乎持平）；属换代周期还是需求见顶，公开口径无单品拆解，留待 P11 追问
+  - 底部出处：来源：apple_fy2025_product_categories.csv 与「年度汇总」sheet 逐季核平
+- **Visualization**: `category-yoy-bar` (`chart/horizontal_bar_chart`) — zero-axis diverging 5-category YoY bars; plus right-lower custom Wearables 4Q YoY diverging trajectory micro-diagram.
+- **Native-ready**: `category-yoy-bar=yes`
+- **Motion suggestion**: Horizontal `pan` transition; reveal diverging category ranking, then scale ledger, then spotlight the crimson Wearables 4Q dip-and-rebound card.
 
-#### Slide 07 - 地区结构
+#### Slide 07 - 全球五大地区增长分化
 
-- **Audience move**: 认为增长是全面的 → 看到四个地区在长、一个地区在缩
-- **Relationships**: 五个地区是 membership 且合计等于净销售额合计;大中华区与其余四个地区构成方向 contrast;八个季度是 order
-- **Composition**: 堆叠柱横贯中部,总量与构成同时可读;右侧窄栏列出五个地区的全年同比
-- **Title**: 四个地区增长,大中华区是唯一下滑地区
-- **Core message**: 日本 +14.57%、欧洲 +9.58%、亚太其他 +9.91%、美洲 +6.77%,只有大中华区 −3.85%,并把该区占收入比重从 17.12% 拉到 15.47%
+- **Audience move**: 完成品类解剖后切换地理维度 → 识别大中华区是全球五大分部中唯一收缩市场（-3.85%），且与日本/亚太其他地区的高增形成鲜明对照
+- **Relationships**: Left zero-axis diverging regional YoY chart (`日本 +14.57%` / `亚太其他 +9.91%` / `欧洲 +9.58%` / `美洲 +6.77%` vs `大中华区 -3.85%`) contrasts directly with upper-right regional scale table and culminates in the lower-right Greater China risk alert card leading into Slide 08.
+- **Composition**: Left 56% zero-axis diverging column chart across the 5 regions (cobalt positive columns rising above zero baseline, crimson Greater China column dropping below zero); right 40% editorial rail with upper 5-region revenue/share ledger and lower crimson-accented Greater China Alert card designed as the Morph bridge into Slide 08.
+- **Title**: 全球四大区域稳健增长，大中华区是唯一收缩市场
+- **Core message**: 日本（+14.57%）、亚太其他（+9.91%）、欧洲（+9.58%）与美洲（+6.77%）全面向上，唯独大中华区下滑 3.85%（-2,575M），份额缩水 1.65 个百分点至 15.47%，说明压力高度聚焦大中华而非全亚太。
 - **Content**:
-  - 五地区全年 FY2025 / FY2024:美洲 178,353 / 167,045 · 欧洲 111,032 / 101,328 · 大中华区 64,377 / 66,952 · 日本 28,703 / 25,052 · 亚太其他 33,696 / 30,658
-  - 同比:+6.77% · +9.58% · −3.85% · +14.57% · +9.91%
-  - 占比迁移:大中华区 17.12% → 15.47%
-  - 校验行:五地区合计 = 净销售额合计
-- **Visualization**: `region-stack` = 八季度五地区堆叠柱(chart/stacked_bar_chart),大中华区固定用 Negative 色
-- **Native-ready**: region-stack=yes
-- **Motion suggestion**: 大中华区色块最后落位并短暂高亮——它是下一页的承接物
+  - 左侧五大地区零轴分化柱图（FY25 同比增速）：日本 +14.57%（+3,651M，全球第一）；亚太其他地区 +9.91%（+3,038M）；欧洲 +9.58%（+9,704M）；美洲 +6.77%（+11,308M）；大中华区 -3.85%（-2,575M，唯一负增长）
+  - 右上地区规模与占比明细（FY25 百万美元 / 占比 / 同比变化）：美洲 178,353（42.86%）；欧洲 111,032（26.68%）；大中华区 64,377（15.47%，较 FY24 17.12% 降 1.65 pct）；亚太其他 33,696（8.10%）；日本 28,703（6.90%）；合计 416,161
+  - 右下大中华区警示卡（跨页 Morph 锚点）：非全亚太疲软——日本与亚太其他地区均逼近或突破两位数增长，增长压力高度聚焦大中华区（-2,575M），下页逐季检验其为噪声还是趋势
+  - 底部出处：来源：「地区分部」与「年度汇总」sheet；五区逐季合计精确等于 416,161 百万美元
+- **Visualization**: `region-yoy-column` (`chart/column_chart`) — zero-axis diverging 5-region YoY column chart.
+- **Native-ready**: `region-yoy-column=yes`
+- **Motion suggestion**: Crisp `push` transition; draw diverging regional columns, reveal regional scale ledger, and spotlight the crimson Greater China alert card — prepare the Greater China alert card as a deterministic Morph endpoint transitioning onto Slide 08.
 
-#### Slide 08 - 大中华区
+#### Slide 08 - 大中华区八季深度诊断
 
-- **Audience move**: 知道大中华区在缩 → 知道它是趋势不是噪声,并知道现有口径解释不了原因
-- **Relationships**: 八个季度是 order;FY25 三个连续下降的环比构成一条子 order;与其余四个地区的走向构成 contrast
-- **Composition**: 折线占中部主区并压满宽度,最低点单独标注;下方一句"原因未定"的口径声明
-- **Title**: 大中华区在 FY25 连降三个季度,Q4 是八个季度最低点
-- **Core message**: FY25 Q1 之后连续三个季度环比走低(−13.6% / −4.0% / −5.7%),14,493 百万美元是八个季度中的最低值;同比口径下四个季度中有三个为负
+- **Audience move**: 承接 P07 大中华区警示 → 用同比与环比双标尺确认承压为持续趋势（Q4 创八季新低），同时恪守公开报表无交叉口径的归因边界
+- **Relationships**: Top-right Morph continuation alert (`-3.85% / Q4 $14,493M 八季谷底`) frames the left 8-quarter revenue curve (`20,819 → 14,493`), which is audited by two right-column lenses: dual-ruler YoY/QoQ evidence (`三季同比为负 + 三连环比下跌`) and the amber accounting-scope boundary callout.
+- **Composition**: Header with top-right compact Greater China Morph alert badge; left 62% calibrated 8-quarter native line chart annotating the three consecutive FY25 sequential drops and the Q4 `$14,493M` trough; right 34% vertical reading rail with dual-ruler YoY/QoQ ledger above and amber-accented accounting-scope boundary box below.
+- **Title**: 大中华区连跌三季至八季新低，承压已成趋势而非噪声
+- **Core message**: FY25 四个季度中大中华区三季同比为负、且 Q1 旺季后连续三个季度环比走低至 Q4 的 14,493 百万美元八季谷底；但公开报表缺乏「地区 × 品类」交叉口径，归因严守边界绝不臆测。
 - **Content**:
-  - 八季序列:20,819 / 16,372 / 14,728 / 15,033 / 18,513 / 16,002 / 15,369 / 14,493
-  - FY25 逐季同比:−11.1% / −2.3% / +4.4% / −3.6%
-  - FY25 逐季环比:Q1→Q2 −13.6% · Q2→Q3 −4.0% · Q3→Q4 −5.7%
-  - 口径声明:源表只到地区合计,没有地区 × 品类交叉,因此下滑归因于哪一类产品——现有口径无法判定
-- **Visualization**: `greater-china-trend` = 大中华区八季度折线(chart/line_chart),标注最低点
-- **Native-ready**: greater-china-trend=yes
+  - 顶部警示延展（Morph 承接）：大中华区全年 64,377M（-3.85% / -2,575M），Q4 14,493M 创八季最低谷
+  - 左侧八季走势折线图（百万美元）：FY24 Q1–Q4 为 20,819 / 16,372 / 14,728 / 15,033；FY25 Q1–Q4 为 18,513 / 16,002 / 15,369 / 14,493；标注 FY25 Q1 后三连环比下跌（-13.6% → -4.0% → -5.7%）与 Q4 八季新低
+  - 右上同比 vs 环比双标尺检验：同比四季为 Q1 -11.1%、Q2 -2.3%、Q3 +4.4%（仅因 FY24 Q3 基数 14,728 偏低短暂转正）、Q4 -3.6%；环比三连跌至 14,493M，同时低于上年同期与上一季度
+  - 右下财报口径边界警示（琥珀竖线）：公开合并财务报表仅披露地区总计，未拆分「地区 × 品类」交叉营收；下滑究竟源自 iPhone、可穿戴抑或区域整体需求，现有口径无法判定，留待 P11 列为第一管理层问题
+  - 底部出处：来源：「地区分部」sheet 大中华区八季原值；同比与环比均由原值直接计算
+- **Visualization**: `china-8q-line` (`chart/line_chart`) — 8-quarter Greater China revenue line chart with FY25 sequential drop annotations.
+- **Native-ready**: `china-8q-line=yes`
+- **Motion suggestion**: Deterministic Morph transition from Slide 07 transforming the Greater China alert card into Slide 08's header alert badge (chart stays unpaired); then reveal the 8-quarter line chart, step through YoY/QoQ dual-ruler proof, and conclude on the amber scope-boundary callout.
 
-### Part 3: 盈利质量与费用
+### Part 3: 盈利质量、费用纪律与税项校准
 
-#### Slide 09 - 盈利质量
+#### Slide 09 - 毛利结构杠杆与费用纪律
 
-- **Audience move**: 认为毛利率上升是普遍改善 → 知道产品毛利率其实在降,毛利率的提升全部来自服务占比
-- **Relationships**: 五个损益指标行 × 八个季度是 membership × order 的网格;产品毛利率与服务毛利率构成 contrast
-- **Composition**: 矩阵表占中部主区,率值行与金额行用发丝线分隔;顶部断言句下方一行三个关键率值
-- **Title**: 毛利率升至 46.91%,提升全部来自服务占比而非产品本身
-- **Core message**: FY25 产品毛利率反而由 37.18% 降到 36.77%,毛利率仍上升,是因为高毛利的服务从 24.59% 的收入占比升到 26.23%;毛利增量的 77.6% 来自服务
+- **Audience move**: 看到综合毛利率与营业利润率双双提升 → 看清毛利率扩张 100% 源自服务权重抬升（而非产品改善），同时分辨研发主动加码与 SG&A 纪律，并引出 P10 净利润悬念
+- **Relationships**: Two balanced analytical columns (`A 毛利结构杠杆` contrast of Products `-41 bps` vs Services weight `+164 bps` lifting blended GM `+70 bps` → OPM `+46 bps`; `B 费用纪律八季双线` contrasting R&D `+28 bps` vs SG&A `-4 bps`), bridged at the bottom to Slide 10's net-income puzzle.
+- **Composition**: Crisp two-column data-journalism split divided by a central vertical hairline — left `A` houses a custom publication-grade structural Margin-Lever fulcrum diagram (`产品 -41 bps` vs `服务 75.41% × 权重 +164 bps` → `综合 +70 bps` → `营业利润率 +46 bps`); right `B` houses the calibrated 8-quarter dual-series OpEx ratio native line chart with seasonal Q1 denominator note; slim bottom bridge cue pointing to P10.
+- **Title**: 综合毛利率升 70 bps 全凭服务拉动，研发主动加码而 SG&A 严守纪律
+- **Core message**: 产品毛利率实际回落 41 bps 至 36.77%，综合毛利率仍升至 46.91%（+70 bps）完全归功于服务占比升至 26.23%（贡献 77.6% 毛利增量）；总费用率仅升 23 bps，推动营业利润率扩张 46 bps 至 31.97%。
 - **Content**:
-  - 表:净销售额 / 毛利 / 毛利率 / 营业利润 / 营业利润率,五行 × 八个季度
-  - 年度率值:毛利率 46.91%(FY24 46.21%)· 营业利润率 31.97%(FY24 31.51%)· 净利率 26.92%(FY24 23.97%)
-  - 结构证据:服务毛利 82,314(FY24 71,050),占全部毛利 42.17%(FY24 39.32%)
-  - 增量归因:毛利增量 14,518 中服务贡献 11,264,占 77.6%
-- **Visualization**: `quarterly-pl-matrix` = 五项指标 × 八季度的损益摘要矩阵(table/comparison_matrix)
-- **Native-ready**: quarterly-pl-matrix=yes
+  - 左栏模块 A（毛利结构杠杆图解）：产品毛利率 37.18% → 36.77%（-41 bps，产品毛利仅增 +3,254M，占增量 22.4%）；服务权重 24.59% → 26.23%（+164 bps）且毛利率升至 75.41%（+153 bps，服务毛利增 +11,264M，占增量 77.6%、总毛利 42.17%）；结构合力抬升综合毛利率 46.21% → 46.91%（+70 bps）及营业利润率 31.51% → 31.97%（+46 bps）
+  - 右栏模块 B（八季营业费用率双线图，%）：研发费用率 FY24 Q1–FY25 Q4 为 6.44 / 8.71 / 9.33 / 8.18 / 6.65 / 8.97 / 9.43 / 8.65（全年 8.02% → 8.30%，+28 bps，研发额 +10.14% 至 34,550M，主动技术加码）；SG&A 费用率 5.68 / 7.13 / 7.37 / 6.87 / 5.77 / 7.06 / 7.07 / 6.88（全年 6.67% → 6.63%，-4 bps，额 +5.76% 至 27,601M，严守费用纪律）；注：Q1 费率下探源自旺季收入分母放大，应跨年同季比较
+  - 底部悬念桥接：营业利润仅增 +7.98%（+9,834M），为何报告口径净利润暴涨 +19.50%？→ 见 P10 一次性税项还原
+  - 底部出处：来源：「季度损益」与「年度汇总」sheet；产品/服务全年毛利率按四季合计口径计算
+- **Visualization**: `opex-ratio-lines` (`chart/line_chart`) — 8-quarter R&D % vs SG&A % dual-series line chart in right column B; left column A uses a custom precision vector structural Margin-Lever diagram (non-chart qualitative/structural composition).
+- **Native-ready**: `opex-ratio-lines=yes`
+- **Motion suggestion**: Crisp `cover` transition; build left Margin-Lever structural fulcrum in causal sequence (Products slip → Services weight lift → +70 bps blended GM / +46 bps OPM), then reveal right 8-quarter OpEx lines and the bottom P10 curiosity bridge.
 
-#### Slide 10 - 一次性税项
+#### Slide 10 - 欧盟一次性税项还原与真实净利
 
-- **Audience move**: 把净利润 +19.5% 当作经营改善 → 知道其中相当部分是 FY24 基数造成的,并知道可比口径下的真实数字
-- **Relationships**: 报告口径与还原口径构成 contrast;一次性税项是 FY24 Q4 所得税的 parent-分解项
-- **Composition**: 左右两栏对照——左栏报告口径、右栏剔除一次性事项后的可比口径,中间一条竖发丝线;下方一行给出该事项的源表出处
-- **Title**: 净利润 +19.50% 里有基数效应,剔除 FY24 一次性税项后为 +7.72%
-- **Core message**: FY24 Q4 所得税费用 14,874 中含欧盟 State Aid 一次性税项 10,246,把当季净利润压到 14,736;以可比口径重算,FY2025 净利润同比是 +7.72% 而非 +19.50%
+- **Audience move**: 带着「营业利润 +7.98% vs 净利润 +19.50%」的悬念进入 → 彻底看清 FY24 Q4 欧盟 10,246M 一次性税项造成的 50.23% 有效税率尖峰，确认 +7.72% 才是唯一可比经营净利增速
+- **Relationships**: Upper reconciliation contrasts the distorted headline (`+19.50%`, slated for exit/dim distortion reveal) against the add-back adjustment (`+10,246M → FY24 可比 103,982M`) and restored comparable reality (`+7.72%`, aligned with Operating Income `+7.98%`); lower 8-quarter ETR spike diagram proves the single-quarter `50.23%` outlier against the `14.69%–16.40%` normal tax corridor.
+- **Composition**: Two-tier forensic ledger — upper tier stages the three-part reconciliation (`报告口径 +19.50%` distortion frame → central add-back mathematical bridge → `可比口径 +7.72%` verified emerald-cobalt frame with `+7.98%` operating-income closure badge); lower tier spans the full measure with a custom structural 8-quarter ETR bar-and-corridor decomposition diagram spotlighting the towering crimson `FY24 Q4 50.23%` spike split into normal `15.63%` ($4,628M) + EU one-off `34.60 pct` ($10,246M).
+- **Title**: 剔除欧盟一次性税项后，真实可比净利润增速为 +7.72%
+- **Core message**: FY24 Q4 所得税含 10,246 百万美元欧盟 State Aid 一次性税项，推高当季有效税率至 50.23% 并人为压低 FY24 净利基数；加回后可比净利增速为 +7.72%（+8,028M），与营业利润 +7.98% 严丝合缝闭环。
 - **Content**:
-  - 报告口径:FY2025 净利润 112,010 vs FY2024 93,736,+19.50%
-  - 可比口径:FY2024 还原为 103,982(93,736 + 10,246),FY2025 同比 +7.72%
-  - 季度证据:FY24 Q4 有效税率 50.23%,剔除后 15.63%;同期其余七个季度均在 14.7%–16.4%
-  - 出处:该事项写在源表「来源与口径」sheet 的"特殊事项"行
-- **Visualization**: 无原生对象;用两栏数字与一条桥接标注构成的页面几何承载对照
-- **Motion suggestion**: 报告口径先出,可比口径随后从其右侧推出——顺序即"看到的 → 可比的"
+  - 上区口径校正对比：报告口径（失真）FY24 93,736 → FY25 112,010（+18,274 / +19.50%）；校正调节：加回 FY24 Q4 欧盟 State Aid 一次性税项 +10,246M → FY24 可比净利润 103,982M；真实可比口径：103,982 → 112,010（+8,028 / +7.72%），与营业利润增速 +7.98% 高度吻合
+  - 下区八季有效税率（ETR = 所得税 ÷ 税前利润）尖峰拆解图：其余七季稳定落于 14.69%–16.40% 正常走廊（FY24 Q1–Q3: 15.89% / 15.76% / 15.87%；FY25 Q1–Q4: 14.69% / 15.46% / 16.40% / 16.27%）；唯 FY24 Q4 飙升至 50.23%（14,874 ÷ 29,610），其中正常税项 4,628M（15.63%）+ 欧盟一次性税项 10,246M（+34.60 pct 尖峰）
+  - 底部口径结论与出处：内外沟通应统一以 +7.72% 作为经营实绩可比增速；来源：「季度损益」与「来源与口径」sheet 特殊事项（Q4 非 GAAP 调节表）
+- **Mathematical content**: \mathrm{NI}_{\text{adj,FY24}} = 93{,}736 + 10{,}246 = 103{,}982 \;\Rightarrow\; \Delta\%_{\text{LFL}} = \frac{112{,}010 - 103{,}982}{103{,}982} = +7.72\%
+- **Motion suggestion**: Authoritative `reveal` transition; stage the headline `+19.50%` distortion badge first, then perform an authentic `exit_*` retirement/strike of the distortion overlay while sweeping in the `+$10,246M` bridge and revealing/emphasizing the `+7.72%` comparable truth alongside the 8-quarter ETR `50.23%` spike proof.
 
-#### Slide 11 - 费用纪律
+### Part 4: 管理层待决问题与三项裁决
 
-- **Audience move**: 担心费用随收入膨胀 → 知道研发在主动加码而销管在被动收敛
-- **Relationships**: 研发费率与销管费率是两条并列 order;两者与收入增速构成 contrast
-- **Composition**: 双线占中部,两条线同轴同刻度;右侧窄栏放两组年度费率与一句判断
-- **Title**: 研发增速快于收入,销管占比反而下降:费用纪律仍在
-- **Core message**: 研发 +10.14% 快于收入 +6.43%,费率升 0.28 个百分点;销管 +5.76% 慢于收入,费率降 0.04 个百分点;营业费用合计仅升 0.23 个百分点,营业利润率仍从 31.51% 升到 31.97%
+#### Slide 11 - 三条管理层待决战略问题
+
+- **Audience move**: 完成所有财报可证事实的核验 → 聚焦现有公开口径无法自行收口的三条战略追问，并明确下期需补充的三项交叉数据与严守不虚构责任人的纪律
+- **Relationships**: Three parallel board-level open questions (`01 大中华区结构归因` · `02 可穿戴周期 vs 趋势` · `03 服务高集中度敞口`), each pairing an upper clickable question card with a lower non-overlapping missing-disclosure review lens drawer, grounded by a bottom governance discipline line.
+- **Composition**: Calm breathing three-column editorial layout on pure white paper — three equal-width columns separated by generous gutters, each split vertically into a crisp hairline-ruled upper interactive question trigger card (`01` / `02` / `03`, free of hyperlinks) and a distinct non-overlapping lower tinted reveal drawer exposing the exact missing data disclosure and board review lens; bottom hairline governance boundary rule.
+- **Title**: 三条须由管理层作答的战略问题（点击展开审视透镜）
+- **Core message**: 现有公开财报已核清全部表内事实，但大中华区归因、可穿戴拐点性质与服务毛利高集中度敞口三大问题均受限于披露口径，须在董事会补充细分数据收口。
 - **Content**:
-  - 研发费率八季:6.4% / 8.7% / 9.3% / 8.2% / 6.7% / 9.0% / 9.4% / 8.7%
-  - 销管费率八季:5.7% / 7.1% / 7.4% / 6.9% / 5.8% / 7.1% / 7.1% / 6.9%
-  - 年度:研发 34,550(8.30%,FY24 8.02%)· 销管 27,601(6.63%,FY24 6.67%)
-  - 判断:费率的季度波动主要跟随收入的季节性,而不是费用本身的跳动
-- **Visualization**: `opex-ratio-lines` = 研发与销管费率八季度双线(chart/line_chart),y 轴百分比
-- **Native-ready**: opex-ratio-lines=yes
+  - 问题 01（大中华区 · 区域需求 vs 产品组合）：上卡——连续三季环比下滑且 Q4 14,493M 创八季新低，同期日本 +14.57%、亚太其他 +9.91%；下抽屉（点击揭示）——缺失口径：「地区 × 品类」交叉营收数据；审视透镜：区分区域宏观需求走弱与 iPhone/可穿戴单品竞争力变化
+  - 问题 02（可穿戴 · 换代周期 vs 趋势见顶）：上卡——全年唯一收缩品类（-3.56% / -1,319M），Q3 探底 -8.56% 后 Q4 急收窄至 -0.32%；下抽屉（点击揭示）——缺失口径：品类内部单品销量与出货口径；审视透镜：判断 Q4 收窄源自新品换代拉动还是需求中枢下移
+  - 问题 03（服务引擎 · 集中度与监管敞口）：上卡——服务以 26.23% 收入权重独揽 77.6% 毛利增量与 42.17% 总毛利，而产品毛利率下滑 41 bps；下抽屉（点击揭示）——缺失口径：服务收入细分构成拆分（订阅/授权/应用商店等）；审视透镜：评估高毛利盈利支柱面临的监管、续费与单一渠道集中风险
+  - 底部治理边界：口径纪律——公开财报不包含内部责任人与整改到期日，本页严格不虚构，留待董事会现场指派
+- **Motion suggestion**: Calm `fade` transition; enter the three upper clickable question control cards in reading order; bind each lower missing-disclosure drawer as a clean interactive `trigger_shape` click-to-reveal target triggered by its matching upper card (non-overlapping bounds, zero hyperlinks on trigger controls).
 
-### Part 4: 未决与收口
+#### Slide 12 - 三项总裁决与官方财报溯源
 
-#### Slide 12 - 三个待回答的问题
-
-- **Audience move**: 已经看完全部证据 → 拿到三个必须由管理层回答、且每一个都指明了现有口径缺什么的问题
-- **Relationships**: 三个问题是并列 membership;每个问题与前面某一页的证据构成 link
-- **Composition**: 三行等宽横条,每行左侧问题、中部支撑数字、右侧"现有口径缺什么";行间发丝线分隔
-- **Title**: 三个必须回答的问题:大中华、可穿戴、毛利对服务的依赖
-- **Core message**: 三个问题都由本卷数字推出,且都在现有口径下无法自行收口——需要补的数据在每一行右侧写明
+- **Audience move**: 从待决追问收束全篇 → 带走「总量健康 / 结构校准 / 风险聚焦」三项可执行裁决、下期必带三项口径清单，以及直达四季度官方 PDF 原件的可点击溯源入口
+- **Relationships**: Three equal verdict pillars (`01 总量健康` · `02 结构与口径校准` · `03 风险高度聚焦`) lead into a next-review data checklist strip and four parallel clickable official Apple Newsroom Q1–Q4 PDF provenance links.
+- **Composition**: Architectural closing anchor — top editorial header with Apple corporate mark, three generous borderless verdict columns with crisp top color rules (emerald / cobalt / crimson) separated by vertical hairlines, a calm alabaster next-review data checklist strip, and a bottom row of four clickable hairline-framed official PDF link chips plus unit/audit sign-off footer.
+- **Closing impact**: Binding takeaway — three concise audited verdicts (`总量健康 +6.43%` · `结构由服务驱动且可比净利 +7.72%` · `风险聚焦大中华与可穿戴`) + three exact data items required for next quarter's board review + four clickable official Apple Newsroom PDF hyperlinks; composition is an adaptable Reference.
+- **Title**: 经营复盘三项裁决与官方财报原件溯源
+- **Core message**: FY2025 苹果总量稳健、盈利改善高度依赖服务权重且真实净利增长 +7.72%，风险集中于大中华区与可穿戴两处；下期须携带三项交叉口径回到会议室，全部表内数字可一键直达官方 PDF 复核。
 - **Content**:
-  - 问题一(承接 P08):大中华区连降三季、Q4 为八季最低,而同期日本 +14.57%、亚太其他 +9.91%——这是区域需求问题还是产品组合问题?缺:地区 × 品类交叉数据
-  - 问题二(承接 P06):可穿戴全年 −3.56%,降幅在 FY25 Q3 最深(−8.56%)而 Q4 几乎持平(−0.32%)——是产品周期还是趋势性下行?缺:品类内部的单品与出货口径
-  - 问题三(承接 P09):毛利增量的 77.6% 来自服务,服务毛利已占全部毛利 42.17%——这一集中度的敞口有多大?缺:服务收入的构成拆分
-  - 措辞纪律:三条都不给责任人与日期,源数据不含 owner 与 due date,不虚构
-- **Motion suggestion**: 三行依次出现,每行的支撑数字由其来源页的对应元素承接
-
-#### Slide 13 - 结论
-
-- **Audience move**: 手里有零散结论 → 能用三句话向别人复述这份复盘
-- **Relationships**: 三条收口结论是并列 membership,分别 link 回总量、质量、风险三条主线
-- **Closing impact**: 绑定的收口是"总量健康、质量提升、风险集中在两个可定位的地方";构图为 Reference——三段等重横排,每段一个数字加一行判断
-- **Composition**: 三段等重横排,每段顶部一个数字、下方一行判断;底部一行给出下一期复盘应带的三项数据
-- **Title**: 总量健康,质量提升,风险集中在两个可定位的地方
-- **Core message**: FY2025 可以用三个数字复述:收入 +6.43%、毛利率 46.91%、可比口径净利润 +7.72%;而下一期需要带来的是三项目前缺失的交叉数据
-- **Content**:
-  - 总量:416,161,+6.43%,四个季度同比全为正
-  - 质量:毛利率 46.91%,但产品毛利率下降,提升全部来自服务占比
-  - 风险:大中华区 −3.85%、可穿戴 −3.56%,是仅有的两条收缩序列
-  - 下一期带来:地区 × 品类交叉 / 可穿戴单品口径 / 服务收入构成
-- **Motion suggestion**: 三段依次落位,风险段最后并保持 Negative 色
-
-#### Slide 14 - 数据来源与口径
-
-- **Audience move**: 想核对任意一个数字 → 知道每个数字出自哪一份公开报表,并能直接点开
-- **Relationships**: 四份季度报表与四个季度是 link;口径说明与全部数字是 parent 关系
-- **Composition**: 上半部四行链接列表,下半部三行口径说明;整页低密度
-- **Title**: 数据来源与口径
-- **Core message**: 全部数字取自 Apple Newsroom 公开的四份季度合并财务报表,FY24 各季取自对应 FY25 季度报表的上年同期列
-- **Content**:
-  - 四条原生超链接:FY25 Q1(季度截止 2024-12-28)/ FY25 Q2(2025-03-29)/ FY25 Q3(2025-06-28)/ FY25 Q4(2025-09-27,含 FY2025 与 FY2024 十二个月合计)
-  - 口径:单位百万美元,每股收益为美元;财年为苹果财年,9 月底截止
-  - 口径:FY24 各季度取自对应 FY25 季度报表的上年同期列
-  - 特殊事项:FY24 Q4 所得税费用 14,874 含欧盟 State Aid 一次性税项 10,246
-  - 整理:2026-09-05 由 PPT Master 维护者从上述 PDF 逐项抄录并校验各分部/品类合计等于净销售额合计
+  - 裁决 01（总量健康 · 松绿顶线）：净销售额 416,161M（+6.43%，+25,126M），四季同比全正，Q1 旺季占 29.87% 节奏稳健
+  - 裁决 02（结构与口径校准 · 钴蓝顶线）：综合毛利率升至 46.91%（+70 bps）全凭服务驱动（77.6% 毛利增量）；内外口径锚定可比净利 +7.72%（剔除欧盟 $10,246M 税项）
+  - 裁决 03（风险高度聚焦 · 砖红顶线）：全表仅大中华区（-3.85%）与可穿戴（-3.56%）两条收缩序列；非弥散失速，高度可定位
+  - 下期复盘必带三项口径：1) 地区 × 品类交叉营收 · 2) 可穿戴单品出货口径 · 3) 服务收入细分构成拆分
+  - 官方财报原件直达（4 枚原生可点击超链接）：FY25 Q1（2024-12-28）· FY25 Q2（2025-03-29）· FY25 Q3（2025-06-28）· FY25 Q4（2025-09-27，含十二个月年度合计）
+  - 底部口径与校验声明：单位统一为百万美元（每股收益为美元）；FY24 各季取自对应 FY25 报表上年同期列；全部分部与品类逐季核平无残差
 - **Hyperlinks**:
-  - "FY25 Q1 合并财务报表" → https://www.apple.com/newsroom/pdfs/fy2025-q1/FY25_Q1_Consolidated_Financial_Statements.pdf
-  - "FY25 Q2 合并财务报表" → https://www.apple.com/newsroom/pdfs/fy2025-q2/FY25_Q2_Consolidated_Financial_Statements.pdf
-  - "FY25 Q3 合并财务报表" → https://www.apple.com/newsroom/pdfs/fy2025-q3/FY25_Q3_Consolidated_Financial_Statements.pdf
-  - "FY25 Q4 合并财务报表" → https://www.apple.com/newsroom/pdfs/fy2025-q4/FY25_Q4_Consolidated_Financial_Statements.pdf
+  - `FY25 Q1 官方 PDF` -> `https://www.apple.com/newsroom/pdfs/fy2025-q1/FY25_Q1_Consolidated_Financial_Statements.pdf`
+  - `FY25 Q2 官方 PDF` -> `https://www.apple.com/newsroom/pdfs/fy2025-q2/FY25_Q2_Consolidated_Financial_Statements.pdf`
+  - `FY25 Q3 官方 PDF` -> `https://www.apple.com/newsroom/pdfs/fy2025-q3/FY25_Q3_Consolidated_Financial_Statements.pdf`
+  - `FY25 Q4 官方 PDF` -> `https://www.apple.com/newsroom/pdfs/fy2025-q4/FY25_Q4_Consolidated_Financial_Statements.pdf`
+- **Motion suggestion**: Dignified `uncover` transition; sequentially present the three verdict columns, reveal the next-review checklist band with a clean subtle emphasis, and gently settle the four official PDF provenance links.
 
 ## X. Speaker Notes Requirements
 
 - **Generation**: enabled
-- **Filename**: match each SVG filename under `notes/`
-- **Content**: 每页 notes 交代三件事——这一页确立了什么、页面上每个计算值的公式与中间数(例如"服务占增量 = 12,989 ÷ 25,126 = 51.7%")、以及这一页的数字取自哪个 sheet 的哪一行。凡是源表无法支撑的因果,notes 里明确写"现有口径无法判定"。不复述页面文字。
-- **Total duration**: 约 18–22 分钟(14 页,平均每页 80–95 秒)
-- **Notes style**: formal
-- **Presentation purpose**: 先给出 FY2025 的整体结论,再逐项解释每一处重大变化的来源;把两处结构性收缩暴露出来;最后交出三个必须由管理层回答的问题
+- **Filename**: match each SVG filename under `notes/` (generated via `notes/total.md` and split by `total_md_split.py`)
+- **Content**: Grounded strictly in each final slide's visible numbers, charts, tables, and diagrams; include explicit derivation expressions and sheet provenance for every headline ratio, preserving complete accounting-scope honesty (never fabricating internal targets, cross-segment causes, owners, or due dates).
+- **Total duration**: 15–18 minutes (approx. 75–95 seconds per analytical slide, 50–60 seconds on cover/closing)
+- **Notes style**: Authoritative, conclusion-first board-briefing prose — open each slide with its central verdict, unpack the verified arithmetic smoothly in spoken Chinese, and plant clear narrative transitions to the next slide.
+- **Presentation purpose**: 先以九项年度核心指标与四季节奏核清 FY2025 经营全貌，再逐层拆解服务单引擎贡献、五大品类与五大地区分化及大中华区八季走势，进而剖析综合毛利率与费用纪律并还原欧盟一次性税项导致的净利润基数失真，最终沉淀三条须由管理层补充口径方能收口的待决战略问题并附四季度官方财报 PDF 溯源。

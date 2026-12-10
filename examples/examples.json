@@ -1,12 +1,1279 @@
 {
   "version": 1,
-  "updated": "2026-10-24",
+  "updated": "2026-12-10",
   "stats": {
-    "examples": 72,
-    "pages": 1012,
-    "templates": 72
+    "examples": 67,
+    "pages": 886,
+    "templates": 67
   },
   "projects": [
+    {
+      "id": "ppt169_pritzker_2026_masters",
+      "title": "2026“普利兹克奖大师季”：8座新作，8种深耕",
+      "description": "建筑艺术专刊画册 15 页（Agent：Antigravity，Gemini 4 Neon XHigh；默认三阶段流程、全 AI 默认推荐；零 AI 生图，100% 真实建筑摄影 + image_treat 语义底版）— 完整转译公众号长文《2026“普利兹克奖大师季”：8座新作，8种深耕》（https://mp.weixin.qq.com/s/_ahpUeyo-L7tc9fSpT9-qw），以三幕策展结构呈现跨越 37 年（1989–2023）九位普利兹克奖得主的 8 座 2026 落成新作：安藤忠雄苏州 H+ 美术馆、诺曼·福斯特上海嘉艺术、奇普菲尔德米兰圣朱利亚冰球馆、扎哈遗作淡江大桥（920m）、OMA × SANAA 纽约新美术馆扩建、卒姆托洛杉矶 LACMA 大卫·格芬画廊、盖里阿布扎比古根海姆博物馆与凯雷塞内加尔歌德学院；暖雪花石膏纸底交替深画廊炭黑与赤陶砖红建筑专刊美学（衬线大标题 + 建筑原型几何裁切视口 + 5 张语义处理底版含古罗马剧场暖棕单色与纽约新美术馆扩建前去饱和度 Before/After 对照），含 1 组 0.0 px 精校 37 年代际跨度原生条形图、1 组 8 座新作 6 维全景原生对照表、27 枚 Office 预设形状、19 处细线图标、克制画册动效（fade/morph/reveal + 5 组跨页确定性 Morph + 920m 微强调）、全 15 页建筑导赏讲稿及标准/原生图表表格双版 PPTX",
+      "icon": "🏛️",
+      "color": "#B55436",
+      "style": "design",
+      "styleName": "Architectural Monograph Gallery",
+      "desc": "A fifteen-page Simplified Chinese architectural monograph gallery translating the feature article \"2026 Pritzker Laureates Season: 8 New Works, 8 Forms of Devotion\" (https://mp.weixin.qq.com/s/_ahpUeyo-L7tc9fSpT9-qw) — authored by Agent: Antigravity (Gemini 4 Neon XHigh) on the Default 3-stage route using AI-recommended defaults with zero AI image generation (100% authentic architectural photography plus five image_treat.py tonal/monochrome/mist plates). Structured as a three-act curatorial exhibition spanning 37 years of laureates (1989–2023) across eight 2026 openings: Tadao Ando's Suzhou H+ Museum, Norman Foster's Shanghai Jia Art, David Chipperfield's Milan Santa Giulia Arena, Zaha Hadid's 920 m Danjiang Bridge, OMA × SANAA's New Museum expansion, Peter Zumthor's LACMA David Geffen Galleries, Frank Gehry's Guggenheim Abu Dhabi, and Francis Kéré's Goethe-Institut Dakar. Styled in warm alabaster paper alternating with gallery charcoal dark anchors, terracotta and blueprint-slate accents, serif display typography, and architectural clipPath viewports (including warm monochrome Roman-amphitheater heritage pairing and desaturated Before/After New Museum streetscapes). Includes 1 native PowerPoint horizontal bar chart verified at 0.0 px error, 1 native 6-column panoramic archive semantic table, 27 Office preset shapes, 19 tabler-outline icon placements, restrained monograph motion (fade/morph/reveal transitions, 5 deterministic cross-slide Morph pairs, and subtle 920 m emphasis), 15 pages of Chinese gallery-docent speaker notes, and dual standard and native-chart/table PPTX exports.",
+      "tags": [
+        "Design",
+        "Architecture",
+        "Chinese",
+        "Antigravity",
+        "Gemini 4 Neon",
+        "Default Route",
+        "Source Document",
+        "Real Photography",
+        "Native Charts",
+        "Native Tables",
+        "Morph"
+      ],
+      "isNew": true,
+      "folder": "ppt169_pritzker_2026_masters/svg_final",
+      "generatedAt": "2026-12-10",
+      "cover": "01_cover.svg",
+      "pptx": "examples/ppt169_pritzker_2026_masters/exports/ppt169_pritzker_2026_masters.pptx",
+      "pptxNative": "examples/ppt169_pritzker_2026_masters/exports/ppt169_pritzker_2026_masters_native_charts_tables.pptx",
+      "sourceUrl": "https://mp.weixin.qq.com/s/_ahpUeyo-L7tc9fSpT9-qw",
+      "sourceTitle": "2026 Pritzker Laureates Season: 8 New Works (Phoenix Space)",
+      "sourceTitleZh": "2026“普利兹克奖大师季”：8座新作，8种深耕（凤凰空间）",
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "cover",
+          "desc": "2026“普利兹克奖大师季”：8座新作，8种深耕（1989–2023 九位得主跨五大区域）"
+        },
+        {
+          "file": "02_overview.svg",
+          "title": "panoramic index",
+          "desc": "跨越 37 年代际同框：九位普利兹克得主获奖至 2026 落成跨度原生条形图与三幕导览"
+        },
+        {
+          "file": "03_act1_water_memory.svg",
+          "title": "act I divider",
+          "desc": "第一幕：水岸与历史的现代转译（苏州H+、上海嘉艺术、米兰圣朱利亚冰球馆）"
+        },
+        {
+          "file": "04_ando_suzhou_hplus.svg",
+          "title": "suzhou h+ museum",
+          "desc": "安藤忠雄 · 苏州 H+ 美术馆：在江南园林里写一首清水混凝土诗"
+        },
+        {
+          "file": "05_foster_shanghai_jia.svg",
+          "title": "shanghai jia art",
+          "desc": "诺曼·福斯特 · 上海嘉艺术：苏州河畔的钢铁花瓣（观展 / 观景 / 观城）"
+        },
+        {
+          "file": "06_chipperfield_milan_arena.svg",
+          "title": "milan santa giulia arena",
+          "desc": "戴卫·奇普菲尔德 · 米兰圣朱利亚冰球馆：千年罗马竞技场的现代回响（16,000 座）"
+        },
+        {
+          "file": "07_act2_structure_symbiosis.svg",
+          "title": "act II divider",
+          "desc": "第二幕：突破边界的结构与共生（淡江大桥、纽约新美术馆扩建）"
+        },
+        {
+          "file": "08_zaha_danjiang_bridge.svg",
+          "title": "danjiang bridge",
+          "desc": "扎哈·哈迪德遗作 · 淡江大桥：920m 全球同类型跨度最长单塔不对称斜拉桥"
+        },
+        {
+          "file": "09_oma_sanaa_new_museum.svg",
+          "title": "new museum expansion",
+          "desc": "OMA × SANAA · 纽约新美术馆扩建：去饱和度前后对比与 $8,200 万双强共生"
+        },
+        {
+          "file": "10_act3_time_earth.svg",
+          "title": "act III divider",
+          "desc": "第三幕：二十年深耕与土地的回响（LACMA 画廊、阿布扎比古根海姆、塞内加尔歌德学院）"
+        },
+        {
+          "file": "11_zumthor_lacma_geffen.svg",
+          "title": "lacma geffen galleries",
+          "desc": "彼得·卒姆托 · 洛杉矶 LACMA 大卫·格芬画廊：20 年打磨、$7.24 亿的诗意艺术方舟"
+        },
+        {
+          "file": "12_gehry_abudhabi_guggenheim.svg",
+          "title": "guggenheim abu dhabi",
+          "desc": "弗兰克·盖里 · 阿布扎比古根海姆博物馆：近 20 年心血、沙漠中的解构主义绝唱"
+        },
+        {
+          "file": "13_kere_senegal_goethe.svg",
+          "title": "goethe-institut dakar",
+          "desc": "弗朗西斯·凯雷 · 塞内加尔歌德学院：猴面包树院落与零空调本土夯土砖屏风"
+        },
+        {
+          "file": "14_panoramic_archive_table.svg",
+          "title": "panoramic archive",
+          "desc": "2026 普利兹克大师季全景档案：8 座新作 × 6 维核心参数原生语义对照表"
+        },
+        {
+          "file": "15_epilogue_closing.svg",
+          "title": "epilogue",
+          "desc": "结语：所有传世的经典，皆源于日复一日的坚守（时间的耐心 / 土地的温度 / 边界的勇气）"
+        }
+      ]
+    },
+    {
+      "id": "ppt169_cloudflare_outage_postmortem",
+      "title": "Cloudflare Outage Postmortem, 18 November 2025",
+      "description": "Cloudflare 2025 年 11 月 18 日全球故障英文复盘 12 页（Agent：Antigravity，Gemini 4 Neon XHigh；默认三阶段流程；零 AI 生图，100% 纯原生矢量、图表与全谱系原生动效）— 严格取材于 Cloudflare 官方博客两份原刊复盘（2025-11-18 与 2019-07-02 对照记录），完整还原 5h 38m（11:28–17:06 UTC）故障时间窗、6 大受损产品面（4 Critical + 2 Degraded）、FL2 Rust 代理显式 panic 与 FL1 静默 bot_score=0 双代分裂、ClickHouse 5 分钟分片轮询震荡伪装 DDoS 陷阱、3 分钟检测 vs 2h 53m 诊断落差、缺失 database=\"default\" 条件引发的 200 上限击穿机制、四重瑞士奶酪防御失效、2019 vs 2025 系统性复现对比，以及 4 项公开发布但显式标明 NO DATA 的整改责任追踪与 5 项未决开放问题；忠实延续并拔高原版瑞士极简无责事故档案美学（纯白纸面 × 首尾呼应 104px 深炭灰左侧建筑书脊 × 四态严重度色条 × 0–2px 锐利直角结构框，零暗黑看板味，Arial + Consolas），含 4 组 0.0 px 精校原生 PowerPoint 图表、2 组原生语义表、18 枚 Office 预设形状、38 处矢量与真实品牌图标、3 处原始出处超链接，以及全谱系原生动效（8 种页面转场、6 对确定性 Morph、8 种入场、5 类强调、3 条零碰撞因果路径、2 处状态退场替换、1 处暗退与 P07 三组点击触发器揭晓真相）、全 12 页英文讲稿及双版 PPTX",
+      "icon": "🟠",
+      "color": "#B4342C",
+      "style": "business",
+      "styleName": "Swiss-Minimal Blameless Postmortem",
+      "desc": "A twelve-page English forensic incident postmortem of the 18 November 2025 Cloudflare global edge outage, grounded strictly in Matthew Prince's published postmortem (18 Nov 2025) and John Graham-Cumming's 2 July 2019 comparison record — authored by Agent: Antigravity (Gemini 4 Neon XHigh) on the Default 3-stage route with zero AI image generation (100% pure native DrawingML vectors, charts, and tables). It reconstructs the 5h 38m (11:28–17:06 UTC) impact window, all 6 affected product surfaces (4 Critical, 2 Degraded), the FL2 Rust unwrap() panic versus FL1 silent bot_score=0 dual-proxy split, the 5-minute ClickHouse shard rollout oscillation that mimicked a DDoS attack, the 3-minute detection versus 2h 53m diagnosis gap, the missing SQL database predicate that doubled the ML feature file past its hardcoded 200-item preallocation cap, four-layer Swiss-Cheese defense alignment, a 2019 versus 2025 systemic blast-radius comparison, three controls that held alongside four corrective actions explicitly marking Owner/Due Date/Verification as NO DATA, and five open questions with live primary-source hyperlinks. Elevates the authentic bright Swiss-Minimal Blameless Postmortem visual system (crisp white paper field, 104 px deep charcoal-slate architectural left spine bookending Cover and Closing, disciplined four-state severity bars, sharp flat structural frames, zero dark-dashboard clutter, Arial + Consolas), featuring 4 native PowerPoint charts verified at 0.0 px error, 2 native semantic tables, 18 Office preset shapes, 38 synced icons, full-spectrum native PowerPoint animations (8 transitions, 6 deterministic Morph pairs, 8 entrances, 5 emphasis families, 3 zero-collision causal path_right flows, 2 exit-replacement state transitions, 1 contrast dim, and 3 interactive trigger_shape click-to-reveal forensic panels), English speaker notes, and dual standard and native-chart/table PPTX exports.",
+      "tags": [
+        "Incident Review",
+        "English",
+        "SRE",
+        "Antigravity",
+        "Gemini 4 Neon",
+        "Default Route",
+        "Source Document",
+        "Pure Vector & Data",
+        "Native Charts",
+        "Native Tables",
+        "Morph",
+        "Full Motion"
+      ],
+      "isNew": true,
+      "folder": "ppt169_cloudflare_outage_postmortem/svg_final",
+      "generatedAt": "2026-12-10",
+      "cover": "01_cover.svg",
+      "pptx": "examples/ppt169_cloudflare_outage_postmortem/exports/ppt169_cloudflare_outage_postmortem.pptx",
+      "pptxNative": "examples/ppt169_cloudflare_outage_postmortem/exports/ppt169_cloudflare_outage_postmortem_native_charts_tables.pptx",
+      "sourceUrl": "https://blog.cloudflare.com/18-november-2025-outage/",
+      "sourceTitle": "Cloudflare Outage on November 18, 2025",
+      "sourceTitleZh": "Cloudflare 2025 年 11 月 18 日故障官方复盘",
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "cover",
+          "desc": "Cloudflare Outage Postmortem · 18 Nov 2025 (11:28–17:06 UTC, 5h 38m, verbatim non-attack verdict)"
+        },
+        {
+          "file": "02_incident_summary.svg",
+          "title": "incident summary",
+          "desc": "One doubled feature file breached a 200-limit for 5h 38m (4-chevron causal chain + elapsed milestones bar chart)"
+        },
+        {
+          "file": "03_impact_by_surface.svg",
+          "title": "impact by surface",
+          "desc": "Six surfaces: 4 failed, 2 degraded (native semantic impact matrix + secondary observability CPU latency effect)"
+        },
+        {
+          "file": "04_dual_proxy_split.svg",
+          "title": "dual proxy split",
+          "desc": "One bad file split customers into loud FL2 HTTP 5xx panics and silent FL1 bot_score=0 false positives"
+        },
+        {
+          "file": "05_five_minute_oscillation.svg",
+          "title": "five-minute oscillation",
+          "desc": "A 5-minute ClickHouse shard rollout mimicked a live attack (explicitly tagged schematic oscillation chart)"
+        },
+        {
+          "file": "06_forensic_timeline.svg",
+          "title": "forensic timeline",
+          "desc": "Chronology: 97 min wrong-layer triage, 6 min global fix (all 9 published UTC timestamps across two acts)"
+        },
+        {
+          "file": "07_detection_vs_diagnosis.svg",
+          "title": "detection vs diagnosis",
+          "desc": "3 min to detect, 2h 53m to diagnose: 338-min phase breakdown chart + 3 interactive click-to-reveal symptom truths"
+        },
+        {
+          "file": "08_root_cause_mechanism.svg",
+          "title": "root cause mechanism",
+          "desc": "Missing SQL database filter doubled features past the hardcoded 200-item cap into an unhandled Rust panic"
+        },
+        {
+          "file": "09_contributing_factors.svg",
+          "title": "contributing factors",
+          "desc": "Four defenses failed together: Swiss-Cheese alignment across 2 code assumptions and 2 process gaps"
+        },
+        {
+          "file": "10_systemic_2019_vs_2025.svg",
+          "title": "systemic 2019 vs 2025",
+          "desc": "2019 vs 2025: same unstaged global push mechanism, 6 years on (11.5x diagnosis, 6.7x main fix without kill switch)"
+        },
+        {
+          "file": "11_controls_and_actions.svg",
+          "title": "controls and actions",
+          "desc": "3 controls held; 4 published corrective actions lack owners, due dates, and verification (explicit NO DATA audit)"
+        },
+        {
+          "file": "12_open_questions_sources.svg",
+          "title": "open questions & sources",
+          "desc": "Five questions stay open — every figure traces to clickable primary Cloudflare records"
+        }
+      ]
+    },
+    {
+      "id": "ppt169_uv_launch",
+      "title": "uv：一个 Rust 二进制，终结 Python 工具碎片化",
+      "description": "Astral uv 开源开发者发布会旗舰演示 12 页（Agent：Antigravity，Gemini 4 Neon XHigh；默认三阶段流程；零 AI 生图，100% 纯原生矢量、图表与全谱系原生动效）— 严格取材于 Astral 官方文档、发布博文、CHANGELOG（至 0.12.10）与 BENCHMARKS.md，完整覆盖 7 大旧工具碎片化胶水痛点、单个 Rust 静态二进制 + PubGrub 求解器 + 跨平台 uv.lock 收编架构、init/add/lock/sync 四步项目全生命周期、官方原样五命令毫秒级终端实录、PEP 723 单文件内联脚本与 uvx/tool 隔离工具、Managed Python 解释器接管与 pip 平滑迁移、Trio 真实依赖集热缓存解析/安装与 .venv 毫秒级基准竞技场（全程严谨标注 Astral macOS 实测条件，零本机虚构数据）、6 大模块 38 条命令全景图谱、0.12.0 稳定与 --preview-features 试验边界矩阵及三平台零依赖安装闭环；Astral 开发者大会暗黑紫青双极视觉美学（4 页星际靛黑暗场锚点交替 8 页工程浅色展开页，Microsoft YaHei + Consolas），含 5 组 0.0 px 精校原生 PowerPoint 图表、2 组原生语义表、36 枚 Office 预设形状、60 处矢量与真实品牌图标、13 处官方可点击超链接，以及全谱系原生动效（7 种页面转场、7 对跨页确定性 Morph 含三页链式终端 Morph、9 种入场、5 类强调与差速竞速编排、3 条专属轨道路径脉冲、P03 六大旧工具退场替换与 P07 三组点击揭示迁移收益）、全 12 页中文讲稿及双版 PPTX",
+      "icon": "⚡",
+      "color": "#7C3AED",
+      "style": "technology",
+      "styleName": "Astral Developer Keynote",
+      "desc": "A twelve-page Simplified Chinese developer launch keynote for uv — Astral's single-binary Rust Python package and project manager — built strictly from the official documentation, launch blog, CHANGELOG (through 0.12.10), and BENCHMARKS.md, authored by Agent: Antigravity (Gemini 4 Neon XHigh) on the Default 3-stage route with zero AI image generation (100% pure native DrawingML vectors, charts, and tables). It covers the 7-tool glue-layer fragmentation diagnosis, single Rust binary consolidation with pubgrub-rs and cross-platform uv.lock, the init/add/lock/sync project lifecycle, the verbatim millisecond-level official demo session, PEP 723 inline-metadata scripts and uvx/uv tool isolation, Managed Python runtime and drop-in pip migration, Trio warm-cache resolution/installation and .venv creation benchmarks (consistently citing Astral macOS test conditions with zero fabricated local measurements), the 6-module 38-subcommand CLI landscape, the 0.12.0 stabilized versus --preview-features governance boundary, and zero-dependency three-platform installation. Styled in an Astral Developer Keynote dual-polarity visual system (4 deep obsidian-indigo anchors alternating with 8 studio-light engineering spreads, electric violet/cyan/emerald accents, Microsoft YaHei + Consolas), featuring 5 native PowerPoint charts verified at 0.0 px error, 2 native semantic tables, 36 Office preset shapes, 60 synced icons, 13 clickable official hyperlinks, full-spectrum native PowerPoint animations (7 transitions including doors/pan/fly_through/uncover, 7 deterministic Morph pairs with a 3-slide chained terminal Morph, 9 entrances, 5 emphasis families with differential-speed benchmark racing, 3 dedicated-runway path_* pulses, 3 exit animations retiring 6 legacy tools on Slide 03, and 3 interactive trigger_shape migration reveals on Slide 07), Chinese speaker notes, and dual standard and native-chart/table PPTX exports.",
+      "tags": [
+        "Developer Tools",
+        "Product Launch",
+        "Python",
+        "Rust",
+        "Antigravity",
+        "Gemini 4 Neon",
+        "Default Route",
+        "Source Document",
+        "Pure Vector & Data",
+        "Native Charts",
+        "Native Tables",
+        "Morph",
+        "Full Motion"
+      ],
+      "isNew": true,
+      "folder": "ppt169_uv_launch/svg_final",
+      "generatedAt": "2026-12-10",
+      "cover": "01_cover.svg",
+      "pptx": "examples/ppt169_uv_launch/exports/ppt169_uv_launch.pptx",
+      "pptxNative": "examples/ppt169_uv_launch/exports/ppt169_uv_launch_native_charts_tables.pptx",
+      "sourceUrl": "https://docs.astral.sh/uv/",
+      "sourceTitle": "Astral uv Documentation & Launch Blog",
+      "sourceTitleZh": "Astral uv 官方文档与发布博文",
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "cover",
+          "desc": "一个 Rust 二进制，终结 Python 工具碎片化（7→1、10–100×、0 前置依赖）"
+        },
+        {
+          "file": "02_toolchain_fissures.svg",
+          "title": "toolchain fissures",
+          "desc": "你每天在修的不是包，是 7 件工具之间的脆弱胶水缝"
+        },
+        {
+          "file": "03_single_binary.svg",
+          "title": "single binary",
+          "desc": "单个 Rust 静态二进制收编全链路入口（6 大旧工具退场 + uv 核心接管）"
+        },
+        {
+          "file": "04_project_lifecycle.svg",
+          "title": "project lifecycle",
+          "desc": "从零到锁版本：uv init / add / lock / sync 四条命令与三元产物树"
+        },
+        {
+          "file": "05_live_demo.svg",
+          "title": "live demo",
+          "desc": "官方实录：五条命令的毫秒级完整会话（170ms / 1ms / 0.33ms / 0.02ms）"
+        },
+        {
+          "file": "06_scripts_and_tools.svg",
+          "title": "scripts & tools",
+          "desc": "PEP 723 单文件脚本内联依赖与 uvx / uv tool install 隔离执行"
+        },
+        {
+          "file": "07_python_and_pip_migration.svg",
+          "title": "python & pip migration",
+          "desc": "Managed Python 接管解释器、原生迁移对照表与 3 组交互点击收益卡片"
+        },
+        {
+          "file": "08_benchmark_arena.svg",
+          "title": "benchmark arena",
+          "desc": "速度竞技场：Trio 真实依赖集热缓存解析与安装双原生柱图实测"
+        },
+        {
+          "file": "09_venv_and_caveats.svg",
+          "title": "venv & caveats",
+          "desc": "毫秒级重建 .venv（含/不含 Seed 双原生柱图）与冷缓存/文件系统边界"
+        },
+        {
+          "file": "10_capability_landscape.svg",
+          "title": "capability landscape",
+          "desc": "6 大解耦模块 38 条子命令全景分布：可单项切入，亦可整套合用"
+        },
+        {
+          "file": "11_stability_and_sources.svg",
+          "title": "stability & sources",
+          "desc": "生产边界：0.12.0 转正稳定项与 --preview-features 试验项对照及官方出处"
+        },
+        {
+          "file": "12_install_and_next_step.svg",
+          "title": "install & next step",
+          "desc": "跨平台零依赖安装闭环：今天先换一条命令，零迁移锁定"
+        }
+      ]
+    },
+    {
+      "id": "ppt169_apple_fy2025_review",
+      "title": "Apple FY2025 经营复盘：收入创新高，增量过半来自服务",
+      "description": "Apple FY2025 经营复盘旗舰财经演示 12 页（Agent：Antigravity，Gemini 4 Neon XHigh；默认三阶段流程；零 AI 生图，100% 纯原生矢量、图表、表格与公式）— 以整理自 Apple Newsroom 官方四季合并财务报表的 XLSX + CSV 为唯一数据源，100% 核平 $416,161M（+6.43%）全年总盘、+$25,126M 增量中服务独揽 51.7%（+$12,989M）的零残差瀑布桥接、四季同比全正与 Q1 29.87% 稳态占比、服务八季零回落单边走高与 75.41% vs 36.77% 毛利率双线对比、iPhone 50.36% 与可穿戴 -3.56% 唯一品类收缩、五地区分化与大中华区 -3.85% 环比三连跌及 Q4 $14,493M 八季新低、毛利率 46.91%（+70bps）结构杠杆与研发 +10.14% / 销管 +5.76% 费用纪律、剔除 FY24 Q4 欧盟 $10,246M 一次性税项（ETR 50.23% 孤立尖峰）还原可比净利 +7.72%（含原生 OMML 公式）、三大未决战略追问（严守不虚构责任人/到期日纪律）与四份官方 PDF 原始溯源超链接；忠实延续并拔高原版纸白账页式财经年报美学（纯白出版级纸面 × 发丝横线分栏 × 克制冷灰/暖米浅色调区 × 机构钴蓝/松绿/砖红语义色，零暗黑看板与科幻倒角，Microsoft YaHei + Consolas 齐线数字），含 8 组 0.0 px 精校原生 PowerPoint 图表（含 ChartEx 瀑布图与双线毛利图）、1 组九项指标原生语义总账表、1 组原生 OMML 净利调节公式、6 枚 Office 预设形状、27 处矢量图标、全谱系原生动效（7 种页面转场、3 对确定性 Morph、8 种入场、5 类财务焦点强调、3 条零碰撞方向扫描路径、P10 +19.50% 失真口径退场替换为 +7.72% 可比真值与 P11 三组董事会点击透镜）、全 12 页中文讲稿及双版 PPTX",
+      "icon": "🍎",
+      "color": "#1D569C",
+      "style": "business",
+      "styleName": "Paper-White Financial Ledger",
+      "desc": "A twelve-page Simplified Chinese executive operating review of Apple's fiscal 2025, grounded strictly in an XLSX workbook and CSV compiled from Apple Newsroom's four quarterly Condensed Consolidated Financial Statements — authored by Agent: Antigravity (Gemini 4 Neon XHigh) on the Default 3-stage route with zero AI image generation (100% pure native DrawingML vectors, charts, table, and OMML equation). It reconciles the $416,161M (+6.43% YoY) annual scorecard, the zero-residual +$25,126M revenue bridge crediting Services with 51.7% (+$12,989M), four-quarter positive growth and Q1's 29.87% holiday-share stability, Services' monotonic 8-quarter climb alongside its 75.41% vs 36.77% gross-margin dual line, iPhone's 50.36% share and Wearables' sole -3.56% category contraction, geographic divergence and Greater China's -3.85% decline to an 8-quarter trough of $14,493M in Q4, the 46.91% (+70 bps) gross-margin mix lever alongside R&D (+10.14%) vs SG&A (+5.76%) discipline, removal of the FY24 Q4 $10,246M EU State Aid one-off tax spike (50.23% ETR) with a native OMML formula restoring like-for-like net income growth to +7.72% rather than headline +19.50%, three board-level open questions without fabricated owners or due dates, and four direct Apple Newsroom PDF hyperlinks. Elevates the authentic Paper-White Financial Ledger Editorial visual system (crisp publication-white field, razor-sharp horizontal hairline rules, restrained tonal bands, institutional cobalt/pine/crimson state encoding, zero dark-dashboard or sci-fi bevel clutter, Microsoft YaHei + Consolas tabular figures), featuring 8 native PowerPoint charts verified at 0.0 px error (including a native ChartEx waterfall), 1 native 9-KPI semantic ledger table, 1 native OMML equation, 6 Office preset shapes, 27 synced icons, full-spectrum native PowerPoint animations (7 transitions, 3 deterministic Morph pairs, 8 entrances, 5 emphasis types, 3 zero-collision path_right sweeps, an exit-replacement distortion reveal on Slide 10, and 3 interactive trigger_shape board-lens drawers on Slide 11), Chinese speaker notes, and dual standard and native-chart/table PPTX exports.",
+      "tags": [
+        "Finance",
+        "Operating Review",
+        "XLSX Source",
+        "Antigravity",
+        "Gemini 4 Neon",
+        "Default Route",
+        "Source Document",
+        "Pure Vector & Data",
+        "Native Charts",
+        "Native Tables",
+        "Morph",
+        "Full Motion",
+        "Native Formula"
+      ],
+      "isNew": true,
+      "folder": "ppt169_apple_fy2025_review/svg_final",
+      "generatedAt": "2026-12-10",
+      "cover": "01_cover.svg",
+      "pptx": "examples/ppt169_apple_fy2025_review/exports/ppt169_apple_fy2025_review.pptx",
+      "pptxNative": "examples/ppt169_apple_fy2025_review/exports/ppt169_apple_fy2025_review_native_charts_tables.pptx",
+      "sourceUrl": "https://www.apple.com/newsroom/pdfs/fy2025-q4/FY25_Q4_Consolidated_Financial_Statements.pdf",
+      "sourceTitle": "Apple FY2025 Condensed Consolidated Financial Statements (Q1–Q4)",
+      "sourceTitleZh": "Apple FY2025 Q1–Q4 官方合并财务报表",
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "cover",
+          "desc": "Apple FY2025 经营复盘：收入 $416,161M 创新高，增量 51.7% 来自服务"
+        },
+        {
+          "file": "02_scorecard.svg",
+          "title": "scorecard",
+          "desc": "全年九项核心指标全面改善，议题不在总量而在结构（原生语义表）"
+        },
+        {
+          "file": "03_revenue_bridge.svg",
+          "title": "revenue bridge",
+          "desc": "$25,126M 增量拆解：服务以 26.23% 收入体量独揽 51.7% 增量（ChartEx 瀑布图）"
+        },
+        {
+          "file": "04_quarterly_rhythm.svg",
+          "title": "quarterly rhythm",
+          "desc": "FY25 四季收入同比全正，Q1 假日峰值占比 29.87% 高度稳定"
+        },
+        {
+          "file": "05_services_engine.svg",
+          "title": "services engine",
+          "desc": "服务八季零回落单边走高，以 75.41% 毛利率贡献 77.6% 毛利增量"
+        },
+        {
+          "file": "06_category_mix.svg",
+          "title": "category mix",
+          "desc": "iPhone 依赖度降至 50.36%，可穿戴 -3.56% 成唯一收缩品类"
+        },
+        {
+          "file": "07_region_mix.svg",
+          "title": "region mix",
+          "desc": "全球四大区域稳健扩张，大中华区 -3.85% 唯一下滑"
+        },
+        {
+          "file": "08_greater_china.svg",
+          "title": "greater china",
+          "desc": "大中华区环比三连跌，Q4 $14,493M 创八季新低与严谨口径边界"
+        },
+        {
+          "file": "09_margin_leverage.svg",
+          "title": "margin leverage",
+          "desc": "毛利率 46.91% 全靠服务结构拉动，研发 +10.14% 主动加码而销管收敛"
+        },
+        {
+          "file": "10_one_off_tax.svg",
+          "title": "one-off tax",
+          "desc": "剔除欧盟 $10,246M 税项（ETR 50.23% 尖峰），可比净利增速为 +7.72%"
+        },
+        {
+          "file": "11_open_questions.svg",
+          "title": "open questions",
+          "desc": "三大未决战略追问与交互点击展开缺失数据口径透镜"
+        },
+        {
+          "file": "12_verdict_sources.svg",
+          "title": "verdict & sources",
+          "desc": "终局裁决（总量健康、质量抬升、风险聚焦两处）与四份官方财报 PDF 溯源"
+        }
+      ]
+    },
+    {
+      "id": "ppt169_stripe_annual_letter_2025",
+      "title": "Stripe 2025 Annual Letter — The Sorting Machine",
+      "description": "Stripe 2025 年度致信《The Sorting Machine》全英文商业数据简报 10 页（Agent：Antigravity，Gemini 4 Neon XHigh；默认三阶段流程；零 AI 生图，100% 纯原生矢量与数据图表）— 严格取材于官方原始报告《Stripe 2025 Annual Letter》（https://stripe.com/annual-updates/2025）并核验原刊 PDF 全部图表数据，系统呈现 1.9 万亿美元交易规模（同比 +34%，约占全球 GDP 1.6%）与 10 亿美元营收套件 ARR、60 年新高利润集中度与算力拉动 46% 美国潜在 GDP 增长、2025 创企新世代加速信号与 10 万+ AI 沙盒流水线、横跨实体/金融科技/Web2 的 8 组全球化时滞压缩至 Day-1、4000 亿美元稳定币支付爆发与 Tempo 支付专用链三层技术架构、Stripe Capital 两年随机对照实验 10 十分位精确增速分布（-30 至 +211 pp，均值 +27 pp）、支付 AI 优化 ROI 实证矩阵、代理式商业五级自主权光谱与开放协议高速路，以及诺奖得主 Joel Mokyr“许可共和国”与“事件视界”政策终章；现代金融科技刊物美学（冰雾白×3 页深海军蓝架构锚点×Stripe 靛蓝×青绿信号色，无衬线+等宽数据排版），含 5 组 0.0 px 精校原生 PowerPoint 图表（4 组水平条形图 + 1 组正负双向 10 十分位柱状图）、1 组原生语义对比表、3 组手绘架构与光谱信息图、37 枚 Office 预设形状、53 处矢量与真实品牌图标、全谱系原生动效（5 种页面转场、7 组跨页确定性 Morph、9 种入场、5 类强调、3 处安全路径、2 处对比暗退与 10 组交互点击聚光）、10 页英文讲稿及标准/原生图表表格双版 PPTX",
+      "icon": "💳",
+      "color": "#635BFF",
+      "style": "business",
+      "styleName": "Modern Fintech Data Editorial",
+      "desc": "A ten-page English executive data briefing grounded strictly in Stripe's 2025 Annual Letter (https://stripe.com/annual-updates/2025) and its verified PDF chart figures — authored by Agent: Antigravity (Gemini 4 Neon XHigh) on the Default 3-stage route with zero AI image generation (100% pure native DrawingML vectors, charts, and tables). It traces Stripe's $1.9T volume (+34% YoY, ~1.6% of global GDP) and $1B Revenue suite ARR, 60-year-high profit concentration with AI/software driving 46% of 2025 US potential GDP growth, the 2025 AI-native startup acceleration cohort and 100,000+ claimable sandboxes pipeline, an 8-benchmark multi-era international expansion compression chart down to Day-1 Financial Accounts, ~$400B stablecoin payment volume and the 3-tier Tempo/Bridge/Privy technical architecture, the exact 10-decile Stripe Capital 2-year RCT growth lift (-30 to +211 pp, +27 pp average), an enterprise payments-AI ROI evidence matrix, the five-level Agentic Commerce autonomy spectrum with verbatim prompts and open protocol highways, and Nobel laureate Joel Mokyr's closing Republic of Permissions and Event Horizon thesis. Styled in modern fintech data-journalism aesthetics (cool ice-mist spreads alternating with 3 deep midnight-navy architectural anchors, Stripe indigo, cyan, and emerald signals, clean sans/monospace typography), featuring 5 native PowerPoint charts verified at 0.0 px error, 1 native semantic comparison table, 3 custom vector architectural diagrams, 37 Office preset shapes, 53 vector & real brand icon placements, full-spectrum native animations (5 page transitions, 7 deterministic cross-slide Morph pairs, 9 entrances, 5 emphasis types, 3 in-bounds motion paths, 2 contrast dims, and 10 interactive click-to-spotlight triggers), English speaker notes, and dual standard and native-chart/table PPTX exports.",
+      "tags": [
+        "Business",
+        "English",
+        "Fintech",
+        "Antigravity",
+        "Gemini 4 Neon",
+        "Default Route",
+        "Source Document",
+        "Pure Vector & Data",
+        "Native Charts",
+        "Native Tables",
+        "Morph",
+        "Full Motion"
+      ],
+      "isNew": true,
+      "folder": "ppt169_stripe_annual_letter_2025/svg_final",
+      "generatedAt": "2026-12-10",
+      "cover": "01_cover.svg",
+      "pptx": "examples/ppt169_stripe_annual_letter_2025/exports/ppt169_stripe_annual_letter_2025.pptx",
+      "pptxNative": "examples/ppt169_stripe_annual_letter_2025/exports/ppt169_stripe_annual_letter_2025_native_charts_tables.pptx",
+      "sourceUrl": "https://stripe.com/annual-updates/2025",
+      "sourceTitle": "Stripe 2025 Annual Letter",
+      "sourceTitleZh": "Stripe 2025 年度致信（官方原文）",
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "cover",
+          "desc": "The Sorting Machine Went Into High Gear ($1.9T volume, +34% YoY, ~1.6% global GDP, 5M+ businesses, $1B Revenue suite)"
+        },
+        {
+          "file": "02_economic_footprint.svg",
+          "title": "economic footprint",
+          "desc": "Stripe scales to $1.9T volume and $1B Revenue suite ARR (90% DJIA, 80% Nasdaq 100, 25% New DE Corps; 350+ updates, Metronome & Privy)"
+        },
+        {
+          "file": "03_sorting_machine.svg",
+          "title": "sorting machine",
+          "desc": "Profit concentration hits a 60-year peak as AI drives 46% of US growth (2/3 market cap, 59% S&P 500 profits, 3-sector bifurcation)"
+        },
+        {
+          "file": "04_startup_velocity.svg",
+          "title": "startup velocity",
+          "desc": "The 2025 startup cohort scales 50% faster as AI coding flows to revenue (+60% iOS apps, +41% GitHub/Atlas, 8%→20% 30-day revenue, 100k+ sandboxes)"
+        },
+        {
+          "file": "05_global_by_default.svg",
+          "title": "global by default",
+          "desc": "Global-by-default rails compress expansion from decades to day one (8-benchmark lag chart from 27 yrs down to Day-1 Financial Accounts in 100+ countries)"
+        },
+        {
+          "file": "06_stablecoin_tempo.svg",
+          "title": "stablecoin & tempo",
+          "desc": "Stablecoin payments doubled to ~$400B, driving Stripe's Tempo stack (3-tier Tempo/Bridge/Privy architecture, KlarnaUSD, Visa/Nubank/Shopify pilots)"
+        },
+        {
+          "file": "07_stripe_capital_rct.svg",
+          "title": "stripe capital rct",
+          "desc": "Bank rules starved SMEs; Stripe Capital lifts growth +27 pp in RCT (exact 10-decile chart from -30 to +211 pp, 81,000+ firms, +45% volume)"
+        },
+        {
+          "file": "08_payments_ai_roi.svg",
+          "title": "payments ai roi",
+          "desc": "Payments AI delivers measurable lift where award-winning ads stall (Cannes Lions contrast, 6-row native ROI table, Payments Foundation Model AI stack)"
+        },
+        {
+          "file": "09_agentic_commerce.svg",
+          "title": "agentic commerce",
+          "desc": "Agentic commerce sits at the edge of Levels 1–2 as open rails form (5-level autonomy spectrum with verbatim prompts + ACP/SPT/Suite/Machine Payments)"
+        },
+        {
+          "file": "10_closing_event_horizon.svg",
+          "title": "event horizon",
+          "desc": "From a Republic of Permissions to a Beneficent Singularity (Joel Mokyr thesis, 4 policy frontiers & trailblazers, closing Event Horizon resonance)"
+        }
+      ]
+    },
+    {
+      "id": "ppt169_sagrada_familia_2026",
+      "title": "圣家族大教堂 1882–2026：高迪百年与 172.5 米主塔的石构奇迹",
+      "description": "圣家族大教堂 1882–2026 高迪百年博物馆级建筑专著 10 页（Agent：Antigravity，Gemini 4 Neon XHigh；默认三阶段流程；零 AI 生图，100% 真实 Wikimedia Commons 建筑摄影）— 严格取材于维基百科《Sagrada Família》（https://en.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia）与圣家堂 2026 百年纪念官网（https://sagradafamilia2026.org/）权威公开资料，纵览 144 年五代建造接力、1:10 倒挂悬链线反重力力学、7.5 米模数双旋石构森林树柱、东西向彩窗光影剧场、诞辰/受难/荣耀三座立面神学与雕塑对照、18 座尖塔高度与 172.5 米主塔封顶里程碑、当代参数化直纹曲面与预应力石材建造及 Any Gaudí 百年庆典与城市治理博弈；温润加泰罗尼亚石灰岩羊皮纸×深炭墨×琥珀金×地中海钴蓝编排，精选 7 幅高清实景建筑摄影，含 1 组 0.0 px 精校原生 PowerPoint 柱状图、1 组原生语义对比表、哥特式与悬链拱力学矢量剖解图、23 枚 Office 预设形状、18 枚线性图标、全谱系原生动效（6 种建筑空间转场、5 组跨页确定性 Morph、10 种入场、6 类强调、2 处悬链/彩窗安全路径、2 处历史对比暗退与 12 组交互点击聚光）、10 页中文讲稿及标准/原生图表表格双版 PPTX",
+      "icon": "⛪",
+      "color": "#C87D28",
+      "style": "design",
+      "styleName": "Architectural Monograph Editorial",
+      "desc": "A ten-page Simplified Chinese museum architectural monograph celebrating the 2026 Gaudí Centenary and the topping-out of the 172.5 m Tower of Jesus Christ — authored by Agent: Antigravity (Gemini 4 Neon XHigh) on the Default 3-stage route with zero AI image generation and 100% authentic Wikimedia Commons architectural photography. Grounded strictly in the Wikipedia Sagrada Família article (https://en.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia) and the official Sagrada Família 2026 Centenary portal (https://sagradafamilia2026.org/), it chronicles 144 years of construction, Gaudí's 1:10 inverted hanging-chain catenary mechanics, the branching double-helix stone forest and hyperboloid vaults, chromatic stained-glass light choreography, a three-facade theological and sculptural comparison, the 18-tower elevation hierarchy stopping humbly below Montjuïc (177.7 m), contemporary CAD/CNC post-tensioned stone masonry, and the 2026 centenary civic dialogue. Styled in warm Catalan limestone parchment, charcoal ink, stained-glass amber-gold, and Mediterranean cobalt across 7 compressed high-res architectural photographs, featuring 1 native PowerPoint column chart (0.0 px verified), 1 native semantic comparison table, a custom vector structural mechanics diagram, 23 Office preset shapes, 18 tabler-outline icons, full-spectrum native animations (6 architectural transitions, 5 deterministic cross-slide Morph pairs, 10 entrances, 6 emphasis types, 2 catenary/stained-glass motion paths, 2 contrast dims, and 12 interactive click-to-spotlight triggers), Chinese speaker notes, and dual standard and native-chart/table PPTX exports.",
+      "tags": [
+        "Design",
+        "Architecture",
+        "Chinese",
+        "Antigravity",
+        "Gemini 4 Neon",
+        "Default Route",
+        "Source Document",
+        "Real Photography",
+        "Native Charts",
+        "Native Tables",
+        "Morph",
+        "Full Motion"
+      ],
+      "isNew": true,
+      "folder": "ppt169_sagrada_familia_2026/svg_final",
+      "generatedAt": "2026-12-10",
+      "cover": "01_cover.svg",
+      "pptx": "examples/ppt169_sagrada_familia_2026/exports/ppt169_sagrada_familia_2026.pptx",
+      "pptxNative": "examples/ppt169_sagrada_familia_2026/exports/ppt169_sagrada_familia_2026_native_charts_tables.pptx",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia",
+      "sourceLabel": "Source: Wikipedia",
+      "sourceLabelZh": "原始资料：维基百科",
+      "sourceTitle": "Sagrada Família — Wikipedia",
+      "sourceTitleZh": "圣家族大教堂 — 维基百科",
+      "sourceLinks": [
+        {
+          "url": "https://sagradafamilia2026.org/",
+          "label": "Centenary 2026",
+          "labelZh": "2026 百年纪念官网",
+          "title": "Sagrada Família 2026 Centenary Official Portal",
+          "titleZh": "圣家族大教堂 2026 百年纪念官方网站"
+        }
+      ],
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "cover",
+          "desc": "封面：圣家族大教堂 1882–2026，高迪百年与 172.5 米主塔的石构奇迹"
+        },
+        {
+          "file": "02_chronology_144_years.svg",
+          "title": "chronology",
+          "desc": "144 年接力：从 1882 奠基、1936 战火焚毁复建到 2026 主塔 172.5 米封顶与百年祝圣"
+        },
+        {
+          "file": "03_catenary_mechanics.svg",
+          "title": "catenary mechanics",
+          "desc": "反重力悬链线：1:10 绳链铅袋实验将重力受拉曲线 180° 翻转成摆脱飞扶壁的纯受压拱"
+        },
+        {
+          "file": "04_stone_forest_interior.svg",
+          "title": "stone forest",
+          "desc": "石构森林：7.5 米模数柱网与双旋螺旋分叉树柱，承托 30 至 75 米四级递增穹顶"
+        },
+        {
+          "file": "05_stained_glass_light.svg",
+          "title": "stained glass",
+          "desc": "以光为材：东侧诞辰蓝绿晨光、顶层自然天光与西侧受难炽红晚霞构筑昼夜光影剧场"
+        },
+        {
+          "file": "06_three_facades_matrix.svg",
+          "title": "three facades",
+          "desc": "三座立面的神学对话：诞辰、受难与荣耀立面方位、年代、雕塑风格与象征符号对照矩阵"
+        },
+        {
+          "file": "07_eighteen_towers_chart.svg",
+          "title": "eighteen towers",
+          "desc": "18 座尖塔的礼赞：172.5 米耶稣主塔超越乌尔姆大教堂，却谦卑止步于 177.7 米蒙特惠奇山之下"
+        },
+        {
+          "file": "08_tower_of_jesus_2026.svg",
+          "title": "modern masonry",
+          "desc": "2026 百年加冕：CAD 参数化直纹曲面、金刚石 CNC 铣石与后张拉预应力石材板吊装"
+        },
+        {
+          "file": "09_centenary_city_tension.svg",
+          "title": "centenary & city",
+          "desc": "百年庆典与城市博弈：Any Gaudí 四幕官方庆典与补办建筑许可、高铁减振隧道、荣耀大台阶协商"
+        },
+        {
+          "file": "10_legacy_epilogue.svg",
+          "title": "epilogue",
+          "desc": "尾声：独创性就是回归本源——高迪以开放自然几何留给未来世纪的活态圣殿"
+        }
+      ]
+    },
+    {
+      "id": "ppt169_chinese_mortise_tenon_architecture_quick",
+      "title": "中国古建筑榫卯结构与木构美学图鉴",
+      "description": "中国古建筑结构设计与东方木构美学专题 8 页（Agent：Antigravity；生图模型：Google Gemini gemini-nano-banana-3）— 涵盖“以柔克刚”柱—梁—斗拱—础力学剖解、四大透明 3D 榫卯爆炸分解标本（燕尾榫 / 穿带榫 / 抱肩榫 / 斗拱铺作）、宋式多跳斗拱传力引线与《营造法式》材分制模数、古建木构与现代钢混框架抗震阻尼比原生分组水平柱状图、五大传统木构体系 6 列原生对比表、大木作五步古代装配式预制链路及当代参数化木构新生；温润杉木宣纸×墨炭×故宫朱漆×楠木金，gemini-nano-banana-3（MINIMAL 思考）2K 应县木塔剖视锚点 + 2 路 reference_image 锁链 + 原生 RGBA 3×1 胡桃木嵌金中文立体字（「榫卯营造 / 斗拱承力 / 千年木构」）+ 原生 RGBA 2×2 榫卯爆炸切图，全谱系原生动效（4 种木构转场、6 组跨页 Morph 配对、10 种入场、5 类强调、3 处榫卯滑移安全路径、2 处力学对比暗退与 10 组交互点击聚光），含标准与原生图表/表格双版 PPTX 及 8 页中文讲稿",
+      "icon": "🏯",
+      "color": "#B63B2E",
+      "style": "design",
+      "styleName": "Architectural Drafting Editorial",
+      "desc": "An eight-page Chinese architectural-design monograph on traditional Chinese mortise-and-tenon joinery and timber framing aesthetics (authored with Antigravity; images generated with Google Gemini gemini-nano-banana-3, MINIMAL thinking). It spans the 'yielding-over-rigidity' seismic mechanics of plinth-isolated columns, four native-transparent 3D exploded joinery specimens (dovetail, sliding batten, mitered leg, and Song dougong bracket set), an engineering-annotated cutaway of cantilevered dougong load transfer paired with Yingzao Fashi cai-fen modular proportions, a native grouped horizontal bar chart comparing seismic damping ratios against modern steel/concrete frames, a six-column native comparison table of five timber systems, a five-step prefabrication chevron pipeline, and contemporary CNC parametric timber design takeaways. Styled on warm cedar drafting paper with ink charcoal, cinnabar lacquer, and nanmu gold accents, featuring a 2K Yingxian Timber Pagoda cutaway anchor, two style-chained architectural scenes, a 3x1 native-transparent carved walnut-and-gold Chinese lettering sheet, and a 2x2 exploded joinery sheet. Includes full-spectrum native animations (4 joinery transitions, 6 deterministic Morph pairs, 10 entrances, 5 emphasis types, 3 safe motion paths, 2 contrast dims, and 10 interactive click-to-spotlight triggers), speaker notes, and both standard and native-chart/table PPTX exports on the Quick runtime.",
+      "tags": [
+        "Design",
+        "Architecture",
+        "Chinese",
+        "Antigravity",
+        "Gemini Nano Banana 3",
+        "Decorative Lettering",
+        "Native Transparency",
+        "Native Charts",
+        "Native Tables",
+        "Morph",
+        "Full Motion"
+      ],
+      "isNew": true,
+      "folder": "ppt169_chinese_mortise_tenon_architecture_quick/svg_final",
+      "generatedAt": "2026-12-09",
+      "cover": "01_cover.svg",
+      "pptx": "examples/ppt169_chinese_mortise_tenon_architecture_quick/exports/ppt169_chinese_mortise_tenon_architecture_quick.pptx",
+      "pptxNative": "examples/ppt169_chinese_mortise_tenon_architecture_quick/exports/ppt169_chinese_mortise_tenon_architecture_quick_native_charts_tables.pptx",
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "封面：榫卯营造 · 中国古建筑榫卯结构与木构美学图鉴",
+          "desc": "以应县木塔三维剖视模型与胡桃木嵌金立体字“榫卯营造”开篇，凝练零金属铁钉柔性骨架、67.31 m 千年木塔与《营造法式》材分八等三大核心锚点。"
+        },
+        {
+          "file": "02_structural_philosophy.svg",
+          "title": "以柔克刚：中国木构建筑的底层力学哲学",
+          "desc": "对比西方刚性砖石与东方柔性木构体系的力学分野，以柱—梁—斗拱—础剖面受力示意图解析平摆浮搁隔震、半刚性榫卯耗能与大屋顶重力自复位机制。"
+        },
+        {
+          "file": "03_four_classic_joints.svg",
+          "title": "四大经典榫卯：三维爆炸分解与力学锁紧机理",
+          "desc": "以博物展台图版并置燕尾榫、穿带榫、抱肩榫与单朵斗拱铺作四枚透明三维爆炸标本，逐一标明锁紧自由度、受力方向与典型构件部位。"
+        },
+        {
+          "file": "04_dougong_load_transfer.svg",
+          "title": "斗拱力学：深挑屋檐与弹性阻尼器",
+          "desc": "叠加透明立体字“斗拱承力”与宋式铺作剖面模型及工程标注引线，剖析梁柱荷载过渡、杠杆深挑护墙与叠层摩擦阻尼三大功能，并解码《营造法式》材分制模数。"
+        },
+        {
+          "file": "05_seismic_damping_chart.svg",
+          "title": "千年不倒的量化秘密：古建木构抗震阻尼对比",
+          "desc": "以原生分组水平柱状图量化对比现代钢/混凝土框架、传统榫卯节点与多跳斗拱木构的常态与强震等效黏滞阻尼比，结合大木作殿堂剖视解析三级耗能路径。"
+        },
+        {
+          "file": "06_timber_systems_matrix.svg",
+          "title": "中国五大传统木构体系全景对照",
+          "desc": "以原生六列语义总表系统对照抬梁式、穿斗式、井干式、干阑式与苏作攒边体系在传力路径、空间跨度、用材特征、气候适配及代表遗存上的差异。"
+        },
+        {
+          "file": "07_modulus_and_craft_workflow.svg",
+          "title": "《营造法式》模数标准与大木作五步预制链路",
+          "desc": "结合立体字“千年木构”、材分八等 3:2 断面模数比例尺与原生箭头流程形状，呈现定材分、放样画墨、砍榫凿卯、试装拼架至举折起翘的古代装配式建造链路。"
+        },
+        {
+          "file": "08_modern_design_renaissance.svg",
+          "title": "从古建榫卯到当代参数化木构新生",
+          "desc": "以原生切角柱体与定向桥接形状提炼可逆拆装循环建筑、无胶低碳固碳装配与五轴 CNC 参数化融合三大当代设计启示，并以东方结构美学结语收束全篇。"
+        }
+      ]
+    },
+    {
+      "id": "ppt169_quantum_error_correction_quick",
+      "title": "Quantum Error Correction — From Physical Qubits to Fault-Tolerant Computing",
+      "description": "量子纠错与容错量子计算全英文硬核科技简报 8 页（Agent：Antigravity；生图模型：Google Gemini gemini-nano-banana-3）— 覆盖物理比特 10⁻³ 到容错 10⁻¹² 的九个数量级可靠性鸿沟与不可克隆定理、旋转平面表面码与原生 OMML 阈值指数压制方程、Willow 处理器跨码距逻辑错误率压制原生柱状图（Λ=2.14）、四大透明 3D 量子硬件标本（稀释制冷机 / 超导 Transmon 芯片 / 离子阱 Paul Trap / 中性原子光镊真空腔）、微秒级实时解码链路与高编码率 qLDPC 降开销分析、四大硬件路线 6 列原生对比表及 2024–2033 容错演进路线图；黑曜石暗实验室×稀释制冷金铜×相干青编排，gemini-nano-banana-3（MINIMAL 思考）2K 金铜稀释制冷机锚点 + 2 路 reference_image 锁链 + 原生 RGBA 2×2 硬件切图，全谱系原生动效（5 种量子精密转场、4 处确定性 Morph、12 种入场、5 类强调、3 处安全路径、退相干退场重显与 14 组交互点击聚光），含标准与原生图表/表格/公式双版 PPTX 及 8 页英文讲稿",
+      "icon": "⚛️",
+      "color": "#2DD4BF",
+      "style": "technology",
+      "styleName": "Cryogenic Dark-Lab Tech",
+      "desc": "An eight-page English technical briefing on quantum error correction and the road to fault-tolerant quantum computing (authored with Antigravity; images generated with Google Gemini gemini-nano-banana-3, MINIMAL thinking). It walks through the nine-order-of-magnitude reliability chasm from ~10⁻³ physical gates to 10⁻¹² utility-scale fault tolerance, the rotated planar surface code paired with a native OMML exponential threshold equation, a native grouped bar chart of Willow below-threshold error suppression (Λ = 2.14 across d = 3→7), four native-transparent 3D hardware specimens (dilution cryostat, superconducting transmon package, trapped-ion QCCD chip, and optical-tweezer neutral-atom vacuum cell), the sub-microsecond real-time decoding loop and ~10x qLDPC overhead breakthrough, a six-column native cross-platform matrix, and the 2024–2033 Megaquop roadmap. Styled in obsidian dark-lab slate, dilution-fridge gold-copper, and coherence cyan using a 2K chandelier anchor, two reference_image style-chained macro visuals, and a 2x2 native RGBA hardware sheet. Includes full-spectrum native animations (5 precision transitions, 4 deterministic cross-slide Morph pairs, 12 entrances, 5 emphasis types, 3 safe motion paths, decoherence exit/restore + contrast dims, and 14 interactive click-to-spotlight triggers), English speaker notes, and both standard and native-chart/table/formula PPTX exports on the Quick runtime.",
+      "tags": [
+        "Technology",
+        "English",
+        "Quantum",
+        "Antigravity",
+        "Gemini Nano Banana 3",
+        "Native Transparency",
+        "Native Formula",
+        "Native Charts",
+        "Native Tables",
+        "Morph",
+        "Full Motion"
+      ],
+      "isNew": true,
+      "folder": "ppt169_quantum_error_correction_quick/svg_final",
+      "generatedAt": "2026-12-09",
+      "cover": "01_cover.svg",
+      "pptx": "examples/ppt169_quantum_error_correction_quick/exports/ppt169_quantum_error_correction_quick.pptx",
+      "pptxNative": "examples/ppt169_quantum_error_correction_quick/exports/ppt169_quantum_error_correction_quick_native_charts_tables.pptx",
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "Cover",
+          "desc": "Quantum Error Correction: From Physical Qubits to Fault-Tolerant Computing"
+        },
+        {
+          "file": "02_error_gap_and_challenge.svg",
+          "title": "Physical Error Gap",
+          "desc": "Why Raw Qubits Cannot Scale Without Error Correction"
+        },
+        {
+          "file": "03_surface_code_threshold.svg",
+          "title": "Surface Code & Threshold Law",
+          "desc": "The Planar Rotated Surface Code and Exponential Threshold Scaling"
+        },
+        {
+          "file": "04_error_suppression_chart.svg",
+          "title": "Below-Threshold Proof",
+          "desc": "Exponential Logical Error Suppression Across Code Distance (Willow Λ = 2.14)"
+        },
+        {
+          "file": "05_hardware_platforms.svg",
+          "title": "Fault-Tolerant Hardware Pillars",
+          "desc": "Cryostats, Superconducting Transmons, Trapped-Ion QCCD, and Neutral-Atom Arrays"
+        },
+        {
+          "file": "06_decoder_and_ldpc_codes.svg",
+          "title": "Real-Time Decoders & qLDPC",
+          "desc": "Breaking the Overhead Wall with Sub-Microsecond Decoding and High-Rate qLDPC"
+        },
+        {
+          "file": "07_platform_comparison_matrix.svg",
+          "title": "Cross-Platform QEC Matrix",
+          "desc": "Six-Dimension Architecture Comparison Across Four Fault-Tolerant Modalities"
+        },
+        {
+          "file": "08_fault_tolerant_roadmap.svg",
+          "title": "Fault-Tolerant Roadmap",
+          "desc": "The 2024–2033 Path from Below-Threshold Memory to Megaquop Utility"
+        }
+      ]
+    },
+    {
+      "id": "ppt169_icy_moons_ocean_worlds_quick",
+      "title": "太阳系冰封海洋：木卫二与土卫二深空探测科学",
+      "description": "行星科学与深空探测科普画册 8 页（Agent：Antigravity；生图模型：Google Gemini gemini-nano-banana-3）— 涵盖太阳系主要冰卫星液态水储量原生水平柱状图、拉普拉斯 1:2:4 轨道共振几何与原生 OMML 潮汐耗散功率方程、四大透明 3D 深空科学标本（木卫二四层剖球 / Europa Clipper 航天器 / 有机冰晶棱镜 / 碱性热液烟囱）、卡西尼号直穿土卫二南极虎纹羽流实测、海底蛇纹石化与产甲烷无光生命反应链、四大冰封海洋世界 6 列原生对比表及 2023–2034 旗舰任务路线图；深渊夜蓝×冰晶发光青×航天琥珀金，gemini-nano-banana-3（MINIMAL 思考）2K 剖面锚点 + 2 路 reference_image 锁链 + 原生 RGBA 3×1 冰晶 3D 中文立体字（「冰封海洋 / 潮汐热源 / 生命探寻」）+ 原生 RGBA 2×2 科学标本透明切图，全谱系原生动效（5 种深空轨道转场、4 处链式确定性 Morph、13 种入场、5 类强调含潮汐天平动旋转、3 处轨道/羽流安全路径、质谱汽化退场与 13 组交互点击聚光），含标准与原生图表/表格/公式双版 PPTX 及 8 页中文讲稿",
+      "icon": "🪐",
+      "color": "#38BDF8",
+      "style": "education",
+      "styleName": "Deep-Space Science Atlas",
+      "desc": "An eight-page Chinese planetary-science presentation on subsurface ocean worlds of the outer solar system—Europa, Enceladus, Titan, and Ganymede (authored with Antigravity; images generated with Google Gemini gemini-nano-banana-3, MINIMAL thinking). It combines a native horizontal bar chart of estimated liquid-water volumes, a Laplace 1:2:4 orbital-resonance diagram paired with a native OMML tidal-dissipation equation, four native-transparent 3D scientific specimens (Europa cutaway orb, NASA Europa Clipper spacecraft, organic ice-grain crystal, and alkaline hydrothermal chimney), Cassini south-pole plume measurements, a chemosynthesis process flow built from native Office preset shapes, a six-column native comparison matrix, and a 2023–2034 JUICE / Clipper / Dragonfly mission roadmap. Styled in abyssal navy, bioluminescent cyan, and spacecraft amber with a 2K anchor, two reference_image style-chained scenes, a 3x1 native-transparent 3D frosted-ice Chinese lettering sheet, and a 2x2 transparent specimen sheet. Includes full-spectrum native animations (5 orbital transitions, 4 deterministic Morph transitions including a 3-slide chained orb Morph, 13 entrances, 5 emphasis types including tidal libration spin, 3 safe motion paths, plume-vaporization exit/restore, and 13 interactive click-to-spotlight triggers), speaker notes, and both standard and native-chart/table/formula PPTX exports on the Quick runtime.",
+      "tags": [
+        "Science & Education",
+        "Chinese",
+        "Antigravity",
+        "Gemini Nano Banana 3",
+        "Decorative Lettering",
+        "Native Transparency",
+        "Native Formula",
+        "Native Charts",
+        "Native Tables",
+        "Morph",
+        "Full Motion"
+      ],
+      "isNew": true,
+      "folder": "ppt169_icy_moons_ocean_worlds_quick/svg_final",
+      "generatedAt": "2026-12-09",
+      "cover": "01_cover.svg",
+      "pptx": "examples/ppt169_icy_moons_ocean_worlds_quick/exports/ppt169_icy_moons_ocean_worlds_quick.pptx",
+      "pptxNative": "examples/ppt169_icy_moons_ocean_worlds_quick/exports/ppt169_icy_moons_ocean_worlds_quick_native_charts_tables.pptx",
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "封面：太阳系冰封海洋",
+          "desc": "以木卫二冰壳剖面深空主视觉与原生透明立体字“冰封海洋”开篇，提炼木卫二储水量、土卫二南极羽流实测与 2030 年 Europa Clipper 抵木三大核心科学锚点。"
+        },
+        {
+          "file": "02_ocean_volume_chart.svg",
+          "title": "太阳系海洋世界储水量对比",
+          "desc": "原生水平柱状图对比木卫三、土卫六、木卫二、地球与土卫二液态水体积（地球海洋倍数），配合木卫二透明剖面模型解析水岩直触海底为何优于高压冰隔断。"
+        },
+        {
+          "file": "03_tidal_heating_physics.svg",
+          "title": "潮汐加热与拉普拉斯共振物理机制",
+          "desc": "叠放立体字“潮汐热源”，结合拉普拉斯 1:2:4 轨道共振几何图、原生 OMML 潮汐耗散功率方程与冰壳热流实测数据，阐明巨行星引力如何维持冰下液态深海。"
+        },
+        {
+          "file": "04_four_scientific_pillars.svg",
+          "title": "深空冰洋探测的四大科学对象",
+          "desc": "通过四枚原生透明 3D 科学标本模型与四联解读卡，串联冰壳与全球咸海、Europa Clipper 轨道探测、羽流有机冰晶取样及海底碱性热液烟囱的完整证据闭环。"
+        },
+        {
+          "file": "05_enceladus_cryovolcanism.svg",
+          "title": "土卫二南极虎纹裂缝与羽流实测",
+          "desc": "结合土卫二南极冰火山羽流深空场景与悬浮结晶标本，梳理卡西尼号直穿羽流检出分子氢 H₂、纳米二氧化硅 SiO₂ 及复杂大分子有机物与磷酸盐的里程碑发现。"
+        },
+        {
+          "file": "06_hydrothermal_chemistry.svg",
+          "title": "无光生命的能量密码：海底热液化学",
+          "desc": "叠放立体字“生命探寻”与深海碱性热液实景，依托四级原生 Office 流程预设形状拆解咸水下渗、蛇纹石化产氢、烟囱电位梯度与产甲烷化学自养反应链。"
+        },
+        {
+          "file": "07_ocean_worlds_matrix.svg",
+          "title": "太阳系四大冰封海洋世界参数对照",
+          "desc": "原生 6 列语义对照表横向比对木卫二、土卫二、土卫六与木卫三在冰壳厚度、海深储量、能量机制、已确认信号及旗舰任务上的差异，明确深空探索优先靶标。"
+        },
+        {
+          "file": "08_exploration_roadmap.svg",
+          "title": "2023–2034 冰洋探索十年路线图与展望",
+          "desc": "运用原生时间轴与斜切角任务卡呈现 ESA JUICE、NASA Europa Clipper 与 NASA Dragonfly 三大旗舰任务进程，以重塑太阳系生命宜居带的科普结语收束全篇。"
+        }
+      ]
+    },
+    {
+      "id": "a4_solid_state_battery_whitepaper_quick",
+      "title": "全固态电池技术路线与量产演进白皮书 2026",
+      "description": "A4 竖版中文能源工程白皮书 7 页（Agent：Antigravity；生图模型：Google Gemini gemini-nano-banana-3）— 涵盖全固态电池 400–500 Wh/kg 能量密度代际跃迁原生双轴组合柱线图、硫化物/氧化物/聚合物/卤化物四大电解质 6 列原生对比表、固-固界面阻抗与锂枝晶抑制微距工程剖解、四大核心材料与封装透明 3D 标本（硫化物晶格 / LLZO 陶瓷隔膜 / 超薄锂金属铜箔负极 / 车规恒压软包模组）、2025–2032 BOM 成本下行原生折线图及中日韩欧美量产路线图；洁净技术白×深石墨×电解质钴蓝×铜箔琥珀编排，gemini-nano-banana-3（MINIMAL 思考）2K 3:4 竖版电芯剖视锚点 + 4:3 reference_image 锁链 + 原生 RGBA 2×2 工程切图，50 组对象动画 + 5 次跨页 / 7 组 Morph 配对，含标准与原生图表/表格双版 PPTX 及 7 页中文讲稿",
+      "icon": "🔋",
+      "color": "#1D5FD6",
+      "style": "technology",
+      "styleName": "A4 Engineering Whitepaper",
+      "desc": "A seven-page A4 vertical Chinese engineering whitepaper on all-solid-state battery technology routes and mass-production trajectories in 2026 (authored with Antigravity; images generated with Google Gemini gemini-nano-banana-3, MINIMAL thinking). It pairs a clean 3D lithium-metal cell cutaway cover with a native dual-axis combo chart tracking gravimetric and volumetric energy density toward 500 Wh/kg, a six-column native comparison table across sulfide, oxide, polymer, and halide electrolytes, a style-chained micro-interface cutaway analyzing solid-solid impedance and dendrite suppression, four native-transparent isometric engineering specimens (sulfide lattice, LLZO ceramic separator, Li-metal copper anode, and constant-pressure pouch module), a native 2025–2032 BOM cost convergence line chart, and a global industrialization roadmap with 18 Office preset shapes. Includes 50 animated groups, seven deterministic Morph pairs across five consecutive transitions, speaker notes, and both standard and native-chart/table PPTX exports on the Quick runtime.",
+      "tags": [
+        "Technology",
+        "A4",
+        "Whitepaper",
+        "Chinese",
+        "Antigravity",
+        "Gemini Nano Banana 3",
+        "Native Transparency",
+        "Native Charts",
+        "Native Tables",
+        "Morph"
+      ],
+      "isNew": true,
+      "folder": "a4_solid_state_battery_whitepaper_quick/svg_final",
+      "generatedAt": "2026-12-09",
+      "cover": "01_cover.svg",
+      "pptx": "examples/a4_solid_state_battery_whitepaper_quick/exports/a4_solid_state_battery_whitepaper_quick.pptx",
+      "pptxNative": "examples/a4_solid_state_battery_whitepaper_quick/exports/a4_solid_state_battery_whitepaper_quick_native_charts_tables.pptx",
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "全固态电池技术路线与量产演进白皮书 2026",
+          "desc": "A4 竖版工程白皮书封面：精密全固态锂金属叠片电芯 3D 剖视主视觉，配 400–500 Wh/kg 能量密度、>250–300°C 热失控门槛与 2027–2030 装车窗口三大核心指标卡。"
+        },
+        {
+          "file": "02_energy_density_evolution.svg",
+          "title": "电芯能量密度代际跃迁：迈向 500 Wh/kg",
+          "desc": "原生双轴组合柱状/折线图对比 LFP、NCM811、半固态与全固态硅碳/锂金属的质量与体积能量密度演进，下配负极两步跳、高电压正极与双极叠片工程拆解。"
+        },
+        {
+          "file": "03_electrolyte_routes_matrix.svg",
+          "title": "四大固态电解质技术路线全景对比",
+          "desc": "6 列原生语义对比总表系统权衡硫化物、氧化物、聚合物与卤化物在电导率、界面接触、湿度工艺、成本壁垒与代表阵营上的优劣，并收束双轨复配结论。"
+        },
+        {
+          "file": "04_interface_and_dendrites.svg",
+          "title": "核心瓶颈：固-固界面阻抗与锂枝晶抑制",
+          "desc": "微距科学剖面图叠加工程量化门槛与跨页 Morph 硫化物晶格标本，下半以三组箭头因果栏拆解物理脱层、空间电荷层与晶界枝晶穿透对应的车规工程解法。"
+        },
+        {
+          "file": "05_core_materials_anatomy.svg",
+          "title": "全固态电芯四大核心材料与封装体系",
+          "desc": "2×2 开放展台呈现硫化物电解质膜、LLZO 陶瓷隔膜、超薄锂金属铜箔负极与车规恒压软包模组 4 枚原生透明 3D 标本，底部以四步工艺箭头带重构干法等静压产线。"
+        },
+        {
+          "file": "06_safety_and_cost_chart.svg",
+          "title": "本质安全优势与 2025–2032 量产降本",
+          "desc": "顶部呈现热失控温升、穿刺产气降幅与跨页 Morph 软包标的，中部原生折线图追踪 2025–2032 BOM 成本下行与液态基准收敛，底部拆解硫化锂、干法与良率三大降本杠杆。"
+        },
+        {
+          "file": "07_industrialization_roadmap.svg",
+          "title": "2026–2032 产业量产路线与选型原则",
+          "desc": "原生方向箭头时间轴勾勒特种切入、示范装车与百 GWh 平价三阶段，中部对比中日韩欧美四大阵营策略，底部以折角白皮书结语面板收束技术选型三原则。"
+        }
+      ]
+    },
+    {
+      "id": "ppt169_film_photography_optics_quick",
+      "title": "胶片摄影光学与暗房色彩科学",
+      "description": "胶片摄影光学与暗房化学专题 8 页（Agent：Antigravity；生图模型：Google Gemini gemini-nano-banana-3）— 涵盖 35mm 双高斯镜组与超焦距/薄透镜两道原生 OMML 公式、四大透明 3D 机械光学部件（50mm f/1.4 镜组/35mm 暗盒/机械光圈快门/独立指针测光表）、彩负/黑白/反转片/全画幅 CMOS 曝光宽容度原生分组柱状图与 H&D 曲线、三原色银盐乳剂 20μm 微距剖面、C-41/E-6/黑白三大暗房冲洗工艺原生对照表、光学放大机与三盘显停定影流程及物理美学启示；暗房炭褐×柯达琥珀金×红安全灯编排风格，gemini-nano-banana-3（MINIMAL 思考）2K 镜头剖视锚点 + 2 路 reference_image 锁链 + 原生 RGBA 3×1 黄铜立体中文艺术字切图（「银盐光学 / 光圈景深 / 暗房显影」）+ 原生 RGBA 2×2 经典硬件透明切图，全谱系原生动效（6 种快门/暗房转场、4 组确定性 Morph、10 种入场、6 类强调、2 处光学安全路径、退场与 4 处显影暗退、10 组交互点击聚光），含标准与原生图表/表格双版 PPTX 及 8 页中文讲稿",
+      "icon": "🎞️",
+      "color": "#E59A28",
+      "style": "design",
+      "styleName": "Analog Darkroom Editorial",
+      "desc": "An eight-page Chinese technical-editorial deck on film photography optics and darkroom color science (authored with Antigravity; images generated with Google Gemini gemini-nano-banana-3, MINIMAL thinking). It combines two native OMML optical equations (hyperfocal distance and thin-lens conjugate formula) and a vector Double-Gauss ray path with four native-transparent 3D camera-gear renders (50mm f/1.4 lens cutaway, 35mm film cassette, mechanical iris/shutter blades, and incident light meter), a native grouped exposure-latitude bar chart with an H&D characteristic curve, a style-chained macro cross-section of tri-pack silver halide emulsion, a native comparison matrix of C-41, E-6, and B&W chemistry, darkroom condenser enlarging steps, and analog craft takeaways. Styled in warm darkroom charcoal, Kodak brass amber, and safelight crimson, featuring a 3x1 native-transparent 3D brass Chinese lettering sheet (sliced with zero halo) and a 2x2 transparent gear sheet, full-spectrum native animations (6 shutter/darkroom transitions, 4 deterministic Morph pairs, 10 entrances, 6 emphasis types, 2 safe motion paths, exit + 4 process dims, and 10 interactive click-to-spotlight triggers), speaker notes, and both standard and native-chart/table PPTX exports on the Quick runtime.",
+      "tags": [
+        "Design",
+        "Chinese",
+        "Antigravity",
+        "Gemini Nano Banana 3",
+        "Decorative Lettering",
+        "Native Transparency",
+        "Native Formula",
+        "Native Charts",
+        "Native Tables",
+        "Morph",
+        "Full Motion"
+      ],
+      "isNew": true,
+      "folder": "ppt169_film_photography_optics_quick/svg_final",
+      "generatedAt": "2026-12-09",
+      "cover": "01_cover.svg",
+      "pptx": "examples/ppt169_film_photography_optics_quick/exports/ppt169_film_photography_optics_quick.pptx",
+      "pptxNative": "examples/ppt169_film_photography_optics_quick/exports/ppt169_film_photography_optics_quick_native_charts_tables.pptx",
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "封面：胶片摄影光学与暗房色彩科学",
+          "desc": "全出血 35mm 黄铜镜头光学剖视主视觉叠加透明 3D 黄铜立体字「银盐光学」，提炼镜头光学、卤化银乳剂与恒温暗房三大物理锚点。"
+        },
+        {
+          "file": "02_lens_optics.svg",
+          "title": "经典镜头光学与景深物理模型",
+          "desc": "通过原生 OMML 超焦距方程与高斯薄透镜方程，配合双高斯镜组折射光路与弥散圆示意图，解析景深、镀膜增透与光圈衍射临界。"
+        },
+        {
+          "file": "03_camera_hardware.svg",
+          "title": "四大经典机械光学部件图鉴",
+          "desc": "以四枚原生透明硬件切图（50mm f/1.4 镜组、35mm 胶卷暗盒、机械光圈快门叶片、独立指针测光表）呈现胶片曝光机械闭环。"
+        },
+        {
+          "file": "04_exposure_latitude.svg",
+          "title": "曝光宽容度与动态范围实测对比",
+          "desc": "嵌入透明立体字「光圈景深」与原生分组柱状图及 H&D 特性曲线，对比彩负、黑白、反转片与全画幅 CMOS 的过曝与欠曝响应分野。"
+        },
+        {
+          "file": "05_emulsion_layers.svg",
+          "title": "彩色负片三原色银盐乳剂微距剖面",
+          "desc": "结合锁链微距剖面图与五层乳剂阶梯，拆解保护层、感蓝层、黄滤光隔层、感绿层、感红层及潜影耦合显色机理。"
+        },
+        {
+          "file": "06_darkroom_processes.svg",
+          "title": "暗房三大冲洗工艺核心参数对照",
+          "desc": "以原生语义对照矩阵全面比较 C-41 彩负、E-6 反转与黑白银盐在控温精度、显影药液、标准工序及颗粒宽容度上的核心差异。"
+        },
+        {
+          "file": "07_darkroom_enlarger.svg",
+          "title": "暗房光学放大与银盐相纸冲洗流程",
+          "desc": "配合透明立体字「暗房显影」、光学放大机暗房实景与原生预设流程图，拆解试条曝光、Dodge & Burn、三盘显停定影与档案级水洗。"
+        },
+        {
+          "file": "08_closing_aesthetics.svg",
+          "title": "终页：胶片物理美学与当代影像启示录",
+          "desc": "以原生 homePlate、chevron 与 snip1Rect 预设凝练光学减速、化学有机性与实体留存三大美学启示，收束全篇银盐物理旅程。"
+        }
+      ]
+    },
+    {
+      "id": "xiaohongshu_coffee_extraction_science_quick",
+      "title": "精品咖啡风味化学与萃取科学图鉴",
+      "description": "小红书 3:4 竖版中文数据科普图文 7 页（Agent：Antigravity；生图模型：Google Gemini gemini-nano-banana-3）— 适配移动端阅读与长按收藏，涵盖 SCA 金杯三锚点、180 秒酸甜苦累计溶出原生折线图与金杯截流窗、五大冲煮方式 TDS 浓度原生水平条形图、生豆至深烘美拉德热化学色谱与温度标尺、研磨/水温/粉水比/水质四大变量与 4 枚原生透明手绘博物标本（V60/意式浓缩/咖啡樱桃/柑橘巧克力风味）、欠萃 vs 过萃单变量调参诊断及 7 列五大冲煮参数原生速查总表；燕麦奶纸×深焙棕×陶土棕×植物绿博物水彩风，gemini-nano-banana-3（MINIMAL 思考）2K 3:4 竖版锚点 + 4:3 reference_image 锁链 + 原生 RGBA 2×2 手绘透明切图，35 组全自动动画 + 5 次跨页 / 7 组 Morph 配对，含标准与原生图表/表格双版 PPTX 及 7 页中文讲稿",
+      "icon": "☕",
+      "color": "#B4532A",
+      "style": "data",
+      "styleName": "Botanical Data Carousel (3:4)",
+      "desc": "A seven-page vertical 3:4 Xiaohongshu Chinese coffee-science carousel (authored with Antigravity; images generated with Google Gemini gemini-nano-banana-3, MINIMAL thinking), built for mobile readability and save-worthy reference. It pairs SCA Golden Cup metrics with a native 180-second acid/sweet/bitter extraction kinetics line chart, a native horizontal bar chart comparing TDS across five brew methods (V60 to Espresso), a style-chained green-to-dark roast Maillard spectrum, four native-transparent watercolor botanical specimens illustrating key extraction variables, an under- vs over-extraction troubleshooting matrix, and a saveable seven-column native brewing parameter table. Styled in warm oat cream, espresso ink, terracotta, and botanical green using a 2K 3:4 vertical anchor, a 4:3 reference_image scene, and a 2x2 native RGBA transparent illustration sheet. Includes 35 automated animations, seven deterministic Morph pairs across five consecutive transitions, speaker notes, and both standard and native-chart/table PPTX exports on the Quick runtime.",
+      "tags": [
+        "Data",
+        "3:4",
+        "Social Carousel",
+        "Chinese",
+        "Antigravity",
+        "Gemini Nano Banana 3",
+        "Native Transparency",
+        "Native Charts",
+        "Native Tables",
+        "Morph"
+      ],
+      "isNew": true,
+      "folder": "xiaohongshu_coffee_extraction_science_quick/svg_final",
+      "generatedAt": "2026-12-09",
+      "cover": "01_cover.svg",
+      "pptx": "examples/xiaohongshu_coffee_extraction_science_quick/exports/xiaohongshu_coffee_extraction_science_quick.pptx",
+      "pptxNative": "examples/xiaohongshu_coffee_extraction_science_quick/exports/xiaohongshu_coffee_extraction_science_quick_native_charts_tables.pptx",
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "精品咖啡风味化学与萃取科学图鉴",
+          "desc": "3:4 竖版手绘博物风封面与三项 SCA 科学核心锚点：18–22% 金杯萃取率、1.15–1.45% 理想滤泡 TDS 与 800+ 种挥发芳香物"
+        },
+        {
+          "file": "02_extraction_kinetics.svg",
+          "title": "为什么前酸、中甜、后苦？",
+          "desc": "180 秒三类风味累计溶出原生折线图（果酸/甜感/苦韵），拆解 0–45s、45–120s、120–180s 三段动力学与金杯截流窗"
+        },
+        {
+          "file": "03_brew_methods_tds.svg",
+          "title": "五大冲煮方式 TDS 浓度实测",
+          "desc": "手冲 V60（1.35%）至意式浓缩（9.50%）原生水平条形对比图，解析常压滤泡派与加压浓缩派 7 倍浓度梯度"
+        },
+        {
+          "file": "04_roast_maillard.svg",
+          "title": "烘焙曲线与美拉德风味转化",
+          "desc": "风格锁定烘焙色谱手绘长图配 150–230°C 热化学标尺，对比浅烘、中烘与深烘的化学变化、风味走向及适配水温"
+        },
+        {
+          "file": "05_four_variables.svg",
+          "title": "决定萃取率的四大核心变量",
+          "desc": "按敏感度拆解研磨度、冲煮水温、粉水比与水质矿物质（Ca²⁺/Mg²⁺）四大杠杆，融合 4 枚原生透明手绘标本与协同规律"
+        },
+        {
+          "file": "06_extraction_diagnosis.svg",
+          "title": "一眼看懂：欠萃 vs 过萃",
+          "desc": "SCA 金杯标尺叠加萃取不足与过度萃取的感官症状、翻车诱因与三步纠偏动作，附单变量调参铁律折角便签"
+        },
+        {
+          "file": "07_brew_params_table.svg",
+          "title": "五大冲煮参数一图速查",
+          "desc": "适配 3:4 竖屏长按收藏的 7 列五大器具原生参数速查总表（研磨、水温、粉水比、时间、目标 TDS 与代表风味）与三步稳出闭环"
+        }
+      ]
+    },
+    {
+      "id": "ppt169_dunhuang_mural_aesthetics_quick",
+      "title": "敦煌莫高窟数字壁画与千年色彩美学",
+      "description": "东方矿物色彩与数字人文专题 8 页（Agent：Antigravity；生图模型：Google Gemini gemini-nano-banana-3）— 从公元 366 年前秦创窟到“数字敦煌” 300 窟高精度采录，涵盖五朝演进、采选/捣研/水飞/调胶四道古法矿彩工艺、四大透明工笔母题标本（莲花藻井/反弹琵琶/九色神鹿/青金朱砂原矿）、五大矿彩成分与“黑脸菩萨”铅变色科学对照表、多光谱导轨修复前后对比及球幕/色卡转译；温润古绢博物志工笔风，gemini-nano-banana-3（MINIMAL 思考）2K 锚点 + 3 路 reference_image 锁链 + 原生 RGBA 2×2 母题透明切图，1 张原生柱状图 + 1 张原生 6 列表（另附原生版），全谱系原生动效（4 种卷轴转场、5 组四色矿彩带确定性 Morph、11 种入场、5 类强调、2 处矿彩弧线/色带安全路径、退场与 4 处古法工序暗退、10 组交互点击聚光），Quick 路线含 8 页中文讲稿",
+      "icon": "🏛️",
+      "color": "#B83B28",
+      "style": "culture",
+      "styleName": "Oriental Mineral Editorial",
+      "desc": "An eight-page Chinese cultural-heritage presentation on the Mogao Caves at Dunhuang (authored with Antigravity; images generated with Google Gemini gemini-nano-banana-3, MINIMAL thinking), tracing ten dynasties of cave construction and the Digital Dunhuang program (300 caves captured at high resolution). It pairs a five-dynasty timeline and native milestone bar chart with four classical pigment-grinding steps, four native-transparent specimen motifs (lotus caisson, pipa, nine-colored deer, and mineral ores), a six-column native scientific table explaining pigment chemistry and lead-oxide darkening, before-and-after multispectral laser restoration, and contemporary digital translation. Styled in a warm silk-paper editorial look with mineral lapis, cinnabar, gold ochre, and malachite accents. Visuals use a 2K anchor, three reference_image style-chained scenes, and a 2x2 native RGBA transparent motif sheet sliced without chroma-keying. Includes full-spectrum native animations (4 scroll/mural transitions, 5 mineral-band Morph pairs, 11 entrances, 5 emphasis types, 2 safe arc/band motion paths, exit + 4 craft-step dims, and 10 interactive click-to-spotlight triggers), speaker notes throughout, and both standard and native-chart/table PPTX exports on the Quick runtime.",
+      "tags": [
+        "Culture",
+        "Chinese",
+        "Antigravity",
+        "Gemini Nano Banana 3",
+        "Editorial",
+        "AI Illustration",
+        "Native Transparency",
+        "Native Charts",
+        "Native Tables",
+        "Morph",
+        "Full Motion"
+      ],
+      "isNew": true,
+      "folder": "ppt169_dunhuang_mural_aesthetics_quick/svg_final",
+      "generatedAt": "2026-12-09",
+      "cover": "01_cover.svg",
+      "pptx": "examples/ppt169_dunhuang_mural_aesthetics_quick/exports/ppt169_dunhuang_mural_aesthetics_quick.pptx",
+      "pptxNative": "examples/ppt169_dunhuang_mural_aesthetics_quick/exports/ppt169_dunhuang_mural_aesthetics_quick_native_charts_tables.pptx",
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "cover",
+          "desc": "封面：敦煌莫高窟数字壁画与千年色彩美学（公元 366 年、492 窟、300 窟采录三锚点）"
+        },
+        {
+          "file": "02_dynasty_and_digital_milestones.svg",
+          "title": "dynasty and digital milestones",
+          "desc": "十朝千年营建史与“数字敦煌”采录重建里程碑（原生柱状图）"
+        },
+        {
+          "file": "03_pigment_grinding_craft.svg",
+          "title": "pigment grinding craft",
+          "desc": "石色入壁：采选、捣研、水飞、调胶四道古法矿彩工艺"
+        },
+        {
+          "file": "04_dunhuang_visual_motifs.svg",
+          "title": "dunhuang visual motifs",
+          "desc": "四大经典视觉母题透明工笔标本：莲花藻井、反弹琵琶、九色神鹿、青金朱砂原矿"
+        },
+        {
+          "file": "05_mineral_pigments_table.svg",
+          "title": "mineral pigments table",
+          "desc": "五大经典矿物颜料化学成分、产源与变色机理对照表（原生 6 列表）与“黑脸菩萨”揭秘"
+        },
+        {
+          "file": "06_disease_and_multispectral_restoration.svg",
+          "title": "disease and multispectral restoration",
+          "desc": "三大壁画病害诊断与三阶多光谱无损数字复原链路"
+        },
+        {
+          "file": "07_digital_exhibition_translation.svg",
+          "title": "digital exhibition translation",
+          "desc": "球幕沉浸、开放素材库与石青/朱砂/泥金/石绿当代数字色卡转译"
+        },
+        {
+          "file": "08_cultural_heritage_closing.svg",
+          "title": "cultural heritage closing",
+          "desc": "结语：守本真、护千年、启未来"
+        }
+      ]
+    },
+    {
+      "id": "ppt169_evtol_low_altitude_2026_quick",
+      "title": "低空经济与 eVTOL 城市空中交通 2026",
+      "description": "低空经济与 eVTOL 产业深度研报 8 页（Agent：Antigravity；生图模型：Google Gemini gemini-nano-banana-3）— 覆盖万亿市场规模预测、分布式电推进与固态航空电池架构、四大透明 3D 航空子系统（倾转涵道电推进/固态电池包/三重冗余飞控/低空相控阵雷达）、智能垂起枢纽与 5G-A 空域走廊、中美 6 大主力机型适航取证对照表、单位客公里成本拆解及 2026–2030 三步走路线图；深空午夜蓝航空工业风，gemini-nano-banana-3（MINIMAL 思考）2K 锚点 + 3 路 reference_image 锁链 + 原生 RGBA 2×2 部件透明切图，2 张原生柱状图 + 1 张原生 6 列表（另附原生版），全谱系原生动效（6 种航空航路转场、5 组确定性 Morph 含 P03→P04 三支柱展开硬件舱、12 种入场、5 类强调、3 处空域安全路径、2 处政策对比暗退与 7 组交互点击聚光），Quick 路线含 8 页中文讲稿",
+      "icon": "🚁",
+      "color": "#06B6D4",
+      "style": "business",
+      "styleName": "Aerospace Dark Tech",
+      "desc": "An eight-page Chinese industry briefing on China's low-altitude economy and eVTOL urban air mobility in 2026 (authored with Antigravity; images generated with Google Gemini gemini-nano-banana-3, MINIMAL thinking), covering market-scale forecasts, distributed electric propulsion and solid-state aviation battery architecture, four native-transparent 3D aerospace subsystems, smart vertiports paired with 5G-A low-altitude corridors, a six-aircraft CAAC/FAA certification comparison table, unit-cost economics, and a 2026–2030 commercialization roadmap. Designed in a midnight-blue aerospace dark-tech style with cyan, emerald, and amber accents and 30 Office preset shapes. Visuals use a 2K tilt-rotor cutaway anchor, three reference_image style-chained scenes, and a 2x2 native RGBA transparent subsystem sheet. Includes two native bar charts, one native table, full-spectrum native animations (6 aviation transitions, 5 deterministic Morph pairs including P03's three pillars morphing into P04's hardware bays, 12 entrances, 5 emphasis types, 3 flight-corridor motion paths, 2 contrast dims, and 7 interactive click-to-spotlight triggers), speaker notes, and both standard and native-chart/table PPTX exports on the Quick runtime.",
+      "tags": [
+        "Business",
+        "Chinese",
+        "Antigravity",
+        "Gemini Nano Banana 3",
+        "Dark Tech",
+        "AI Illustration",
+        "Native Transparency",
+        "Native Charts",
+        "Native Tables",
+        "Morph",
+        "Full Motion"
+      ],
+      "isNew": true,
+      "folder": "ppt169_evtol_low_altitude_2026_quick/svg_final",
+      "generatedAt": "2026-12-09",
+      "cover": "01_cover.svg",
+      "pptx": "examples/ppt169_evtol_low_altitude_2026_quick/exports/ppt169_evtol_low_altitude_2026_quick.pptx",
+      "pptxNative": "examples/ppt169_evtol_low_altitude_2026_quick/exports/ppt169_evtol_low_altitude_2026_quick_native_charts_tables.pptx",
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "cover",
+          "desc": "封面：低空经济与 eVTOL 城市空中交通 2026"
+        },
+        {
+          "file": "02_market_scale.svg",
+          "title": "market scale",
+          "desc": "中国低空经济 2026 跨越万亿门槛，向 3.5 万亿加速演进"
+        },
+        {
+          "file": "03_propulsion_architecture.svg",
+          "title": "propulsion architecture",
+          "desc": "分布式电推进与固态航空电池，重构垂直起降安全边界"
+        },
+        {
+          "file": "04_core_subsystems.svg",
+          "title": "core subsystems",
+          "desc": "四大核心子系统协同突破，夯实 eVTOL 工程化量产底座"
+        },
+        {
+          "file": "05_vertiport_airspace.svg",
+          "title": "vertiport airspace",
+          "desc": "智能垂起枢纽叠加数字化航路，释放城市高频吞吐能力"
+        },
+        {
+          "file": "06_certification_matrix.svg",
+          "title": "certification matrix",
+          "desc": "中美头部构型竞速分化，中国率先打通载人 OC 与出海 VTC 闭环"
+        },
+        {
+          "file": "07_unit_economics.svg",
+          "title": "unit economics",
+          "desc": "规模量产与拼乘驱动票价下探，跨城出行效率跃升 5 倍"
+        },
+        {
+          "file": "08_roadmap_closing.svg",
+          "title": "roadmap closing",
+          "desc": "2026–2030 三步走商业演进，锚定万亿立体出行未来"
+        }
+      ]
+    },
+    {
+      "id": "ppt169_suzhou_garden_aesthetics_quick",
+      "title": "江南园林：咫尺之内再造乾坤的空间诗学",
+      "description": "苏州古典园林美学 6 页（Agent：Antigravity；生图模型：OpenAI gpt-image-2.6-sunburst）— 重点展示 gpt-image-2.6-sunburst 原生透明 3×1 行书书法切字板（「江南园林」「移步换景」「天人合一」带朱砂方印与运笔右扫入场）及 2×3 透明水彩园林母题切图（月洞门/花窗/太湖石/亭榭/修竹/荷塘），串联框景漏景对景借景四象限、四大构成要素表、移步换景三段节奏、拙政园至网师园尺度对比图与天人合一结语；暖色宣纸水墨水彩编辑风，全谱系原生动效（3 种卷帘移步转场、5 组墨线 Morph 配对、8 种入场、4 类清雅强调、修竹/荷塘对称呼吸安全路径、移步换景前序暗退与 9 组交互点击聚光），Quick 路线含 6 页中文讲稿",
+      "icon": "🖌️",
+      "color": "#2E6F5E",
+      "style": "culture",
+      "styleName": "Xuan-Paper Watercolor · Calligraphy",
+      "desc": "A six-page Chinese cultural-aesthetics presentation on classical Suzhou gardens (authored with Antigravity; images generated with OpenAI gpt-image-2.6-sunburst), showcasing native-transparent Chinese running-script calligraphy lettering sliced from a 3x1 sheet (\"Jiangnan Gardens\", \"Shifting Views\", and \"Harmony of Heaven and Humanity\" with vermilion seals, each revealed with a left-to-right brushwork wipe) alongside six native-transparent watercolor motifs sliced from a 2x3 sheet without chroma-keying. Covers the four framing principles, a four-element structural matrix, three-stage spatial pacing, a garden-scale bar comparison across five famous gardens, and a closing meditation. Built on warm Xuan-paper tones with pine-soot ink, celadon teal, and cinnabar accents, featuring full-spectrum native animations (3 garden transitions, 5 deterministic Morph pairs carrying the top ink rule into the closing cinnabar centerpiece bar, 8 entrances, 4 serene emphasis types, 2 symmetric bamboo/lotus breathing motion paths, 2 sequential dims, and 9 interactive click-to-spotlight triggers), and six pages of Chinese speaker notes on the Quick runtime.",
+      "tags": [
+        "Culture",
+        "Chinese",
+        "Antigravity",
+        "GPT Image 2.6",
+        "Watercolor",
+        "Calligraphy",
+        "Native Transparency",
+        "AI Illustration",
+        "Morph",
+        "Full Motion"
+      ],
+      "isNew": true,
+      "folder": "ppt169_suzhou_garden_aesthetics_quick/svg_final",
+      "generatedAt": "2026-12-09",
+      "cover": "01_cover.svg",
+      "pptx": "examples/ppt169_suzhou_garden_aesthetics_quick/exports/ppt169_suzhou_garden_aesthetics_quick.pptx",
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "cover",
+          "desc": "封面：江南园林——咫尺之内再造乾坤的空间诗学（原生透明行书切字 + 宣纸水彩画卷）"
+        },
+        {
+          "file": "02_spatial_principles.svg",
+          "title": "spatial principles",
+          "desc": "造园理法：框景、漏景、对景、借景四重观景手法与水彩意象四象限"
+        },
+        {
+          "file": "03_elements_matrix.svg",
+          "title": "elements matrix",
+          "desc": "四大构成要素：叠山理水、花木配置、厅堂轩榭、曲廊花窗对照表与竹荷旁注"
+        },
+        {
+          "file": "04_moving_view.svg",
+          "title": "moving view",
+          "desc": "游园空间韵律：行书「移步换景」居中领衔，入园障景、曲径通幽、豁然开朗三段起承转合"
+        },
+        {
+          "file": "05_garden_scale_chart.svg",
+          "title": "garden scale chart",
+          "desc": "尺度与格局：拙政园、留园、狮子林、沧浪亭、网师园占地面积对照条形图与小中见大解读"
+        },
+        {
+          "file": "06_closing.svg",
+          "title": "closing",
+          "desc": "结语：行书「天人合一」与「虽由人作，宛自天开」三重启示收束画卷"
+        }
+      ]
+    },
+    {
+      "id": "ppt169_deep_ocean_photonics_quick",
+      "title": "Deep-Ocean Photonics — 470 nm Subsea Optical Comms",
+      "description": "深海蓝绿光通信英文技术简报 8 页（Agent：Antigravity；生图/动图模型：OpenAI gpt-image-2.6-sunburst；语音旁白模型：OpenAI gpt-realtime-2.1-mini cedar 音色）— 综合展示原生柔光透明切片（深海信标渐变光晕无切边）、6 枚原生透明海底模块切图、2 枚原生 GIF 循环动图（激光脉冲链路 + 360° 透明中继球体）、原生 OMML 光学衰减公式、原生图表与 5×5 信道对照表，以及 8 段英文原声旁白（MP3 自动翻页录播版）；全谱系无点击原生动效（6 种深海光波转场含 ripple、3 组链式 Morph 配对、12 种入场、5 类强调、2 处光束安全路径与 2 处辅注暗退，100% 适配音频自动翻页），Quick 路线提供常规/原生/旁白三版 PPTX",
+      "icon": "🌊",
+      "color": "#0EA5E9",
+      "style": "technology",
+      "styleName": "Abyssal Dark Tech · Narrated",
+      "desc": "An eight-page English technical briefing on 470 nm deep-ocean optical telemetry (authored with Antigravity; images and GIFs generated with OpenAI gpt-image-2.6-sunburst; English narration synthesized with OpenAI gpt-realtime-2.1-mini, cedar voice), combining native-transparent assets (including a soft-glow optical beacon trimmed cleanly without rectangular cutoff seams and six subsea hardware slices), two native animated GIFs (a coherent pulse link and a transparent spinning geodesic relay orb), a native OMML optical attenuation formula, a native bar chart, and a 5x5 channel trade-off table. Includes click-free full-spectrum native animations (6 subsea/optical transitions including ripple, 3 chained deterministic Morph pairs across slides 4–6 and 7–8, 12 entrances, 5 emphasis types, 2 safe beam motion paths, and 2 dim transitions, 100% compatible with recorded-narration auto-advance), and eight pages of English speaker notes transcoded to 128 kbps MP3 for automatic slide timings. Delivered in standard, native-charts-and-tables, and narrated PPTX exports on the Quick runtime.",
+      "tags": [
+        "Technology",
+        "English",
+        "Antigravity",
+        "GPT Image 2.6",
+        "OpenAI Realtime TTS",
+        "Dark Tech",
+        "Animated GIF",
+        "Narrated",
+        "Native Transparency",
+        "Native Formula",
+        "Native Charts",
+        "Native Tables",
+        "Morph",
+        "Full Motion"
+      ],
+      "isNew": true,
+      "folder": "ppt169_deep_ocean_photonics_quick/svg_final",
+      "generatedAt": "2026-12-09",
+      "cover": "01_cover.svg",
+      "pptx": "examples/ppt169_deep_ocean_photonics_quick/exports/ppt169_deep_ocean_photonics_quick.pptx",
+      "pptxNative": "examples/ppt169_deep_ocean_photonics_quick/exports/ppt169_deep_ocean_photonics_quick_native_charts_tables.pptx",
+      "pptxNarrated": "examples/ppt169_deep_ocean_photonics_quick/exports/ppt169_deep_ocean_photonics_quick_narrated.pptx",
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "cover",
+          "desc": "Deep-Ocean Photonics — 470 nm Subsea Optical Comms"
+        },
+        {
+          "file": "02_blue_green_window.svg",
+          "title": "blue green window",
+          "desc": "Blue-Green Clarity Extends Optical Reach Nearly 10×"
+        },
+        {
+          "file": "03_system_architecture.svg",
+          "title": "system architecture",
+          "desc": "Six Subsea Modules Bridge Seabed Fibers to Surface Gateways"
+        },
+        {
+          "file": "04_optical_link_motion.svg",
+          "title": "optical link motion",
+          "desc": "Coherent Optical Bursts Close AUV Offloads in Seconds"
+        },
+        {
+          "file": "05_soft_glow_beacon.svg",
+          "title": "soft glow beacon",
+          "desc": "Three-Stage Optical Lock Holds Alignment in Cross-Currents"
+        },
+        {
+          "file": "06_relay_node_topology.svg",
+          "title": "relay node topology",
+          "desc": "Geodesic Relay Spheres Eliminate Blind Spots in Multi-AUV Swarms"
+        },
+        {
+          "file": "07_channel_tradeoffs.svg",
+          "title": "channel tradeoffs",
+          "desc": "Hybrid Stacks Unite Kilometer Reach and Gigabit Speed"
+        },
+        {
+          "file": "08_closing_deployment.svg",
+          "title": "closing deployment",
+          "desc": "Three-Phase Rollout Scales Optical Telemetry to Abyssal Fleets"
+        }
+      ]
+    },
     {
       "id": "ppt169_bauhaus_1919_1933",
       "title": "包豪斯 1919–1933",
@@ -1117,109 +2384,6 @@
       ]
     },
     {
-      "id": "ppt169_china_rail_2024_zh_sonnet",
-      "title": "中国铁路2024：数据与现场（Sonnet 对照）",
-      "description": "数据汇报 deck 15 页 — 与《中国铁路 2024：数据与现场》同一份任务书、同一批素材,改由 Claude Sonnet 5 生成的模型对照示例:同样只用附件数字、零 AI 生图,6 张 CC 照片派生 5 张裁切/调色版;pyramid 模式 × data-journalism 风格直接取用目录项;客运、货运、周转量、路网、八国对照 5 张原生图表,3 张原生表格,upArrow×3 / ribbon2 / swooshArrow / wedgeRoundRectCallout / leftBrace / bentConnector2 共 8 个原生预设,行内强调 53 处;SimSun / Microsoft YaHei / Consolas,zh-CN;桥梁照片与车型徽标 2 组 Morph,全卷中文讲者备注;终检 0 错,14 页带 compact 书写 advisory,原样保留供与 Opus 版对照",
-      "icon": "🚆",
-      "color": "#14335C",
-      "style": "data",
-      "styleName": "Data Journalism · Sonnet 对照",
-      "desc": "A fifteen-page Chinese data briefing generated from the same brief and the same materials as \"China Railways 2024: Data and Scenes\", but by Claude Sonnet 5 as a model comparison. It likewise uses only the attached figures with no AI image, deriving five crops and tone variants from the six CC photos; the pyramid mode and data-journalism style are taken straight from the catalogues. Five native charts (passenger, freight, turnover, network, eight-country comparison), three native tables, eight preset shapes (three upArrows, ribbon2, swooshArrow, wedgeRoundRectCallout, leftBrace, bentConnector2) and fifty-three inline emphases; SimSun / Microsoft YaHei / Consolas with zh-CN tags, two Morph pairs on the bridge photo and the train badge, and Chinese speaker notes throughout. The final gate reports zero errors and fourteen pages with compact-authoring advisories, kept as generated for the side-by-side comparison.",
-      "tags": [
-        "Data",
-        "Chinese",
-        "Model Comparison",
-        "User Materials",
-        "CC Photos",
-        "Native Charts",
-        "Native Tables",
-        "Morph"
-      ],
-      "isNew": true,
-      "folder": "ppt169_china_rail_2024_zh_sonnet/svg_final",
-      "generatedAt": "2026-09-12",
-      "cover": "01_cover.svg",
-      "pptx": "examples/ppt169_china_rail_2024_zh_sonnet/exports/ppt169_china_rail_2024_zh_sonnet.pptx",
-      "pptxNative": "examples/ppt169_china_rail_2024_zh_sonnet/exports/ppt169_china_rail_2024_zh_sonnet_native_charts_tables.pptx",
-      "slides": [
-        {
-          "file": "01_cover.svg",
-          "title": "cover",
-          "desc": "封面:中国铁路2024,数据与现场"
-        },
-        {
-          "file": "02_agenda.svg",
-          "title": "agenda",
-          "desc": "汇报导览"
-        },
-        {
-          "file": "03_overview.svg",
-          "title": "overview",
-          "desc": "2024年铁路运输总览"
-        },
-        {
-          "file": "04_passenger.svg",
-          "title": "passenger",
-          "desc": "客运:结构与增长"
-        },
-        {
-          "file": "05_freight.svg",
-          "title": "freight",
-          "desc": "货运:总量与结构"
-        },
-        {
-          "file": "06_freight_category.svg",
-          "title": "freight category",
-          "desc": "重点物资运输与国际班列"
-        },
-        {
-          "file": "07_turnover_safety.svg",
-          "title": "turnover safety",
-          "desc": "换算周转量与运输安全"
-        },
-        {
-          "file": "08_construction.svg",
-          "title": "construction",
-          "desc": "建设:投资与路网"
-        },
-        {
-          "file": "09_bridge_detail.svg",
-          "title": "bridge detail",
-          "desc": "现场影像:高铁桥梁工程"
-        },
-        {
-          "file": "10_fleet.svg",
-          "title": "fleet",
-          "desc": "装备:机车车辆"
-        },
-        {
-          "file": "11_onboard.svg",
-          "title": "onboard",
-          "desc": "现场影像:复兴号车厢与枢纽车站"
-        },
-        {
-          "file": "12_international.svg",
-          "title": "international",
-          "desc": "国际对照:铁路营业里程"
-        },
-        {
-          "file": "13_tech_standards.svg",
-          "title": "tech standards",
-          "desc": "科技创新与技术标准"
-        },
-        {
-          "file": "14_green_regulation.svg",
-          "title": "green regulation",
-          "desc": "绿色低碳与行业监管"
-        },
-        {
-          "file": "15_closing.svg",
-          "title": "closing",
-          "desc": "结语:量质齐升,支撑发展"
-        }
-      ]
-    },
-    {
       "id": "ppt169_infosec_training_zh_long",
       "title": "信息安全意识培训（2026 版 · 新员工必修）",
       "description": "培训课件 deck 28 页 — 仓库最长的示例,压长卷一致性:5 章各有章节页,目录页列出每章起始页码,末页随堂自测;事实经 topic-research 取自 2025 年修正的《网络安全法》与《数据安全法》《个人信息保护法》条文及公开通报,每页底部一条来源行;纸色底 + 深墨章节页 + 印章红,超大章节编号,眉标、卷宗轨与页脚全卷固定坐标;根因占比、入侵方式、罚款阶梯、入罪门槛 4 张原生图表,密码规则、数据分级、上报渠道等 5 张原生表格,plaque×8 / snip1Rect×5 / chevron×3 / bracketPair / rightArrow / rightBrace / wedgeRectCallout 共 20 个原生预设;全卷 0 张图片(风格选择,§VIII 无行);SimSun / Microsoft YaHei,zh-CN;章节边界 6 组 Morph,28 页中文讲者备注",
@@ -1489,198 +2653,6 @@
       ]
     },
     {
-      "id": "ppt169_dead_sea_scrolls_he_quick",
-      "title": "מגילות ים המלח: מהמערה למוזיאון",
-      "description": "科普讲座 deck 13 页 — 仓库首个希伯来文示例,Quick 运行时(无策略/确认/spec/lock),全卷从右到左;输入只有题目,事实经 topic-research 取自以色列文物管理局、以色列博物馆(圣书之龛)、Leon Levy 死海古卷数字图书馆与年代测定研究,每个数字标出处与年份,自建框架标「עיבוד」;沙漠档案风:5 张有来源的照片(库姆兰崖壁、以赛亚大卷、卷轴罐、残片、圣书之龛)带页内署名,原生图表 1 张、原生表格 1 张;页面根 `lang=\"he-IL\"` 是 Quick 的语言通道,导出写 RTL 母版默认、主题 Hebr 槽指向 David / Segoe UI、run 标 he-IL;西式数字与公历年份;右向进场动画,4 个 Morph 键跨年代测定与修复页",
-      "icon": "📜",
-      "color": "#3B2A1A",
-      "style": "culture",
-      "styleName": "Desert Archive · ארכיון המדבר",
-      "desc": "A thirteen-page Hebrew science-lecture deck on the Dead Sea Scrolls, from the Qumran cave to the museum — the first Hebrew, right-to-left example and a Quick-runtime deck (no strategist, confirmation, spec or lock). The only input was the topic: facts came through topic research from the Israel Antiquities Authority, the Israel Museum's Shrine of the Book, the Leon Levy Dead Sea Scrolls Digital Library and dating studies, with every figure carrying its source and year and compiled framings marked עיבוד. A desert-archive look: five sourced photographs (Qumran cliffs, the Great Isaiah Scroll, a scroll jar, a fragment, the Shrine of the Book) with inline attribution, one native chart and one native table; every page root carries lang=\"he-IL\" — Quick's language channel — so export writes right-to-left master defaults, points the theme's Hebrew script slot at David / Segoe UI and tags runs he-IL; Western digits, right-to-left entrances and four Morph keys across the dating and conservation pages.",
-      "tags": [
-        "Culture",
-        "Hebrew",
-        "Right-to-Left",
-        "Quick",
-        "Archaeology",
-        "Native Charts",
-        "Native Tables",
-        "Morph",
-        "Sourced Photos"
-      ],
-      "isNew": true,
-      "folder": "ppt169_dead_sea_scrolls_he_quick/svg_final",
-      "generatedAt": "2026-09-12",
-      "cover": "01_cover.svg",
-      "pptx": "examples/ppt169_dead_sea_scrolls_he_quick/exports/ppt169_dead_sea_scrolls_he_quick.pptx",
-      "pptxNative": "examples/ppt169_dead_sea_scrolls_he_quick/exports/ppt169_dead_sea_scrolls_he_quick_native_charts_tables.pptx",
-      "slides": [
-        {
-          "file": "01_cover.svg",
-          "title": "cover",
-          "desc": "מגילות ים המלח מהמערה למוזיאון — שבעים שנה של גילוי, שימור והנגשה"
-        },
-        {
-          "file": "02_discovery.svg",
-          "title": "discovery",
-          "desc": "1947: הכל התחיל במערה אחת"
-        },
-        {
-          "file": "03_scope.svg",
-          "title": "scope",
-          "desc": "אוסף שלם התגלה מתחת לאבק"
-        },
-        {
-          "file": "04_families.svg",
-          "title": "families",
-          "desc": "שלוש משפחות של כתבים"
-        },
-        {
-          "file": "05_isaiah.svg",
-          "title": "isaiah",
-          "desc": "המגילה שהקדימה את זמנה באלף שנה"
-        },
-        {
-          "file": "06_major_scrolls.svg",
-          "title": "major scrolls",
-          "desc": "ארבע מגילות, ארבעה סיפורים"
-        },
-        {
-          "file": "07_dating.svg",
-          "title": "dating",
-          "desc": "שתי שיטות, תאריך אחד"
-        },
-        {
-          "file": "08_redating.svg",
-          "title": "redating",
-          "desc": "המודל שהזיז את התאריכים אחורה"
-        },
-        {
-          "file": "09_threat.svg",
-          "title": "threat",
-          "desc": "הגילוי הוא גם רגע הסכנה"
-        },
-        {
-          "file": "10_conservation.svg",
-          "title": "conservation",
-          "desc": "שימור הפיך, צעד אחר צעד"
-        },
-        {
-          "file": "11_shrine.svg",
-          "title": "shrine",
-          "desc": "1965: הכיפה שמספרת את הסיפור"
-        },
-        {
-          "file": "12_digital.svg",
-          "title": "digital",
-          "desc": "שניים עשר אורכי גל לכל קטע"
-        },
-        {
-          "file": "13_new_finds.svg",
-          "title": "new finds",
-          "desc": "2021: המדבר עדיין לא סיים לדבר"
-        }
-      ]
-    },
-    {
-      "id": "ppt169_vietnam_coffee_vi_quick",
-      "title": "Cà phê Việt Nam: từ Tây Nguyên ra thế giới",
-      "description": "行业讲座 deck 14 页 — 仓库首个越南文示例,Quick 运行时(无策略/确认/spec/lock);输入只有题目,事实经 topic-research 取自 USDA FAS 咖啡报告(2 份 PDF)、Báo Thanh Niên 与得乐省政府门户,每个数字标出处与年度;数据新闻风:有来源的照片(咖啡果、晒豆、高原种植园、滴漏壶、鸡蛋咖啡)带页内署名与 fit 派生件,产量/出口、市场份额 3 张原生图表与产区对照 1 张原生表格,12 个原生预设形状;页面根 `lang=\"vi-VN\"` 是 Quick 的语言通道,run 标 vi-VN;Cambria / Segoe UI,越南式千分位点与小数逗号只放在文字与表格里、图表刻度取整;章节导轨跨页推进,3 个 Morph 键,全卷越南文讲者备注",
-      "icon": "☕",
-      "color": "#5B2B1A",
-      "style": "business",
-      "styleName": "Data Journalism · Báo chí dữ liệu",
-      "desc": "A fourteen-page Vietnamese industry lecture on Vietnamese coffee, from the Central Highlands to the world — the first Vietnamese example and a Quick-runtime deck (no strategist, confirmation, spec or lock). The only input was the topic: facts came through topic research from USDA FAS coffee reports (two PDFs), Báo Thanh Niên and the Đắk Lắk provincial portal, with every figure carrying its source and marketing year. A data-journalism look: sourced photographs (coffee cherries, drying beans, a highland plantation, a phin drip, egg coffee) with inline attribution and fit derivatives, three native charts and one native table with Vietnamese labels, twelve preset shapes; every page root carries lang=\"vi-VN\" — Quick's language channel — so runs tag vi-VN; Cambria and Segoe UI, Vietnamese thousands points and decimal commas kept out of chart markers, a chapter rail that advances between pages under three Morph keys, and Vietnamese speaker notes throughout.",
-      "tags": [
-        "Business",
-        "Vietnamese",
-        "Agriculture",
-        "Quick",
-        "Native Charts",
-        "Native Tables",
-        "Morph",
-        "Sourced Photos"
-      ],
-      "isNew": true,
-      "folder": "ppt169_vietnam_coffee_vi_quick/svg_final",
-      "generatedAt": "2026-09-12",
-      "cover": "01_bia.svg",
-      "pptx": "examples/ppt169_vietnam_coffee_vi_quick/exports/ppt169_vietnam_coffee_vi_quick.pptx",
-      "pptxNative": "examples/ppt169_vietnam_coffee_vi_quick/exports/ppt169_vietnam_coffee_vi_quick_native_charts_tables.pptx",
-      "slides": [
-        {
-          "file": "01_bia.svg",
-          "title": "bia",
-          "desc": "Cà phê Việt Nam — Một ngành hàng đọc bằng số liệu"
-        },
-        {
-          "file": "02_lo_trinh.svg",
-          "title": "lo trinh",
-          "desc": "Bài giảng đi qua năm chặng"
-        },
-        {
-          "file": "03_goc_re.svg",
-          "title": "goc re",
-          "desc": "Gốc rễ: 1857 và 1914"
-        },
-        {
-          "file": "04_co_cau_giong.svg",
-          "title": "co cau giong",
-          "desc": "Robusta chiếm gần như toàn bộ sản lượng"
-        },
-        {
-          "file": "05_tay_nguyen.svg",
-          "title": "tay nguyen",
-          "desc": "Tây Nguyên: 730.000 ha, Đắk Lắk 644.000 ha"
-        },
-        {
-          "file": "06_bang_doi_chieu.svg",
-          "title": "bang doi chieu",
-          "desc": "Cả nước và Đắk Lắk: hai lát cắt số liệu"
-        },
-        {
-          "file": "07_san_luong_xuat_khau.svg",
-          "title": "san luong xuat khau",
-          "desc": "Sản lượng và xuất khẩu theo niên vụ"
-        },
-        {
-          "file": "08_ky_luc_2024_2025.svg",
-          "title": "ky luc 2024 2025",
-          "desc": "Kỷ lục 2024–2025: 8,4 tỷ USD"
-        },
-        {
-          "file": "09_thi_truong.svg",
-          "title": "thi truong",
-          "desc": "Gần một nửa lượng cà phê đi châu Âu"
-        },
-        {
-          "file": "10_diem_nghen.svg",
-          "title": "diem nghen",
-          "desc": "Điểm nghẽn giá trị: phần lớn vẫn xuất thô"
-        },
-        {
-          "file": "11_che_bien_thuong_hieu.svg",
-          "title": "che bien thuong hieu",
-          "desc": "Chế biến và thương hiệu"
-        },
-        {
-          "file": "12_van_hoa.svg",
-          "title": "van hoa",
-          "desc": "Cách người Việt uống cà phê"
-        },
-        {
-          "file": "13_thach_thuc.svg",
-          "title": "thach thuc",
-          "desc": "Bốn áp lực lên chuỗi cung ứng"
-        },
-        {
-          "file": "14_trien_vong.svg",
-          "title": "trien vong",
-          "desc": "Triển vọng niên vụ 2026/27"
-        }
-      ]
-    },
-    {
       "id": "ppt169_russia_demography_ru",
       "title": "Россия в цифрах: 30 лет демографии, 1991–2024",
       "description": "数据简报 deck 15 页 — 仓库首个俄文示例,也是首个以 CSV 为唯一数据源的示例:10 个世界银行指标 CSV(人口、出生率、死亡率、总和生育率、分性别预期寿命、老龄化、城市化、净移民)从 API 下载后切片读取,每个数字标指标代码与年份,不引用 CSV 之外的事实;人口曲线、出生/死亡交叉、自然增减与移民柱状、生育率、分性别预期寿命、老龄化、城市化、五国对照共 9 张原生图表,2 张原生表格,1 条原生公式,AI 图 2 张(封面田野、结尾色带),wedge callout 注记;Times New Roman / Arial / Consolas,ru-RU;俄式数字(空格千分位、小数逗号)只放在文字与表格里,图表刻度取整;主角数字与时期标记跨页 3 组 Morph,全卷俄文讲者备注",
@@ -1784,108 +2756,6 @@
       ]
     },
     {
-      "id": "ppt169_thai_jasmine_rice_th",
-      "title": "ข้าวหอมมะลิ จากนาสู่โลก",
-      "description": "公开讲座 deck 15 页 — 仓库首个泰文示例;输入只有题目,事实经 topic-research 取自泰国稻米厅与知识产权厅(GI 注册)、泰国大米出口商协会、农业经济办公室、USDA/FAO 与世界大米大会奖项记录,每个数字标出处与年份,年份用佛历并注明换算;「复古海报 × 编辑」方向:同一批次平涂半调 AI 插画 5 张(晨间稻田、依善盆地、米粒与香气、出口码头、捧稻的手),chevron 路线图;五年出口原生折线图与买家份额原生环图 2 张、品种与竞品对照原生表格 2 张,Leelawadee UI / Tahoma 泰文字体,西式数字;泰文无空格全卷手工选词界断行、四层叠加符号取 1.75 倍行距,主角进场动画与 3 组 Morph,全卷泰文讲者备注,语言标签 th-TH",
-      "icon": "🌾",
-      "color": "#3F5A2B",
-      "style": "culture",
-      "styleName": "Vintage Poster · โปสเตอร์ย้อนยุค",
-      "desc": "A fifteen-page Thai public-lecture deck on Hom Mali jasmine rice, from the 199 panicles of 1950 to today's exports — the first Thai example in the collection. The only input was the topic: facts came through topic research from the Thai Rice Department and Department of Intellectual Property (GI registration), the Thai Rice Exporters Association, the Office of Agricultural Economics, USDA and FAO publications and the World Rice Conference award records, with every figure carrying its source and year and Buddhist-calendar years stated with their conversion. Free design in a vintage-poster editorial look: five flat-colour halftone AI illustrations from one batch (dawn paddy, Isan basin, grain and aroma, export port, a farmer's hands), a chevron roadmap, two native charts (five-year export lines, buyer-share doughnut) and two native comparison tables, Leelawadee UI and Tahoma, Western digits, hand-chosen word-boundary line breaks for the unspaced script with 1.75× leading for its stacked marks, hero entrances with three Morph pairs, Thai speaker notes throughout, and th-TH language tags.",
-      "tags": [
-        "Culture",
-        "Thai",
-        "Agriculture",
-        "Native Charts",
-        "Native Tables",
-        "Morph",
-        "AI Illustration"
-      ],
-      "isNew": true,
-      "folder": "ppt169_thai_jasmine_rice_th/svg_final",
-      "generatedAt": "2026-09-12",
-      "cover": "01_cover.svg",
-      "pptx": "examples/ppt169_thai_jasmine_rice_th/exports/ppt169_thai_jasmine_rice_th.pptx",
-      "pptxNative": "examples/ppt169_thai_jasmine_rice_th/exports/ppt169_thai_jasmine_rice_th_native_charts_tables.pptx",
-      "slides": [
-        {
-          "file": "01_cover.svg",
-          "title": "cover",
-          "desc": "ข้าวหอมมะลิ จากนาสู่โลก — การบรรยายสาธารณะ"
-        },
-        {
-          "file": "02_roadmap.svg",
-          "title": "roadmap",
-          "desc": "เส้นทางของการบรรยาย"
-        },
-        {
-          "file": "03_origin_199_panicles.svg",
-          "title": "origin 199 panicles",
-          "desc": "199 รวง จากอำเภอบางคล้า"
-        },
-        {
-          "file": "04_certified_1959.svg",
-          "title": "certified 1959",
-          "desc": "25 พฤษภาคม 2502 วันที่ขาวดอกมะลิ 105 เป็นพันธุ์รับรอง"
-        },
-        {
-          "file": "05_why_fragrant.svg",
-          "title": "why fragrant",
-          "desc": "ความหอมมาจากสารหนึ่งตัวและยีนหนึ่งตำแหน่ง"
-        },
-        {
-          "file": "06_isan_and_thung_kula.svg",
-          "title": "isan and thung kula",
-          "desc": "พื้นที่ปลูกกระจุกอยู่ที่ภาคตะวันออกเฉียงเหนือ"
-        },
-        {
-          "file": "07_gi_two_layers.svg",
-          "title": "gi two layers",
-          "desc": "การรับรองสองชั้น พันธุ์และพื้นที่"
-        },
-        {
-          "file": "08_gi_value_premium.svg",
-          "title": "gi value premium",
-          "desc": "ส่วนต่างที่มาจากการคุ้มครอง"
-        },
-        {
-          "file": "09_five_years_of_export.svg",
-          "title": "five years of export",
-          "desc": "ข้าวหอมทรงตัว ขณะที่ยอดรวมโตด้วยข้าวขาว"
-        },
-        {
-          "file": "10_who_buys_it.svg",
-          "title": "who buys it",
-          "desc": "ตลาดข้าวหอมมะลิกระจุกอยู่ไม่กี่ประเทศ"
-        },
-        {
-          "file": "11_farm_gate_price.svg",
-          "title": "farm gate price",
-          "desc": "ราคาที่ไร่นา มกราคม 2568"
-        },
-        {
-          "file": "12_production_outlook.svg",
-          "title": "production outlook",
-          "desc": "ตัวเลขที่คาดไว้สำหรับปีถัดไป"
-        },
-        {
-          "file": "13_worlds_best_rice.svg",
-          "title": "worlds best rice",
-          "desc": "รางวัลข้าวที่ดีที่สุดในโลก 2563–2568"
-        },
-        {
-          "file": "14_global_competitors.svg",
-          "title": "global competitors",
-          "desc": "สามข้าวหอมบนเกณฑ์เดียวกัน"
-        },
-        {
-          "file": "15_what_must_be_kept.svg",
-          "title": "what must be kept",
-          "desc": "ความหอมไม่ใช่ของที่อยู่คงที่"
-        }
-      ]
-    },
-    {
       "id": "ppt43_fourier_transform_formulas_zh",
       "title": "傅里叶变换:把信号拆成频率",
       "description": "公开课 deck 15 页,4:3 画布 — 仓库首个以原生公式为主角的示例;输入只有题目,历史与应用事实(傅里叶 1807/1822、Cooley–Tukey 1965、JPEG T.81、802.11a)标出处,推导为本 deck 整理;「讲义」方向:通栏公式带配黄铜细线、发丝分隔线、封面 1 张 AI 插画;48 条 PowerPoint 原生可编辑公式(17 条展示式、31 条行内式,其中 8 条在变换对表格内),Cambria Math 公式字体,SimSun / Microsoft YaHei 中文字体;谐波幅度原生柱状图 1 张,21 个原生预设形状;2 组 Morph,其中一组把级数系数式推成变换积分式,说明文字随公式之后进场,全卷中文讲者备注",
@@ -1983,99 +2853,6 @@
           "file": "15_closing.svg",
           "title": "closing",
           "desc": "三句话,和两条继续走的路"
-        }
-      ]
-    },
-    {
-      "id": "ppt169_chandrayaan3_hi_quick",
-      "title": "चंद्रयान-3: चाँद के दक्षिणी ध्रुव तक",
-      "description": "科普讲座 deck 13 页 — 仓库首个印地文示例,Quick 运行时(无策略/确认/spec/lock);输入只有题目,事实经 topic-research 取自 ISRO 任务页与 PIB 新闻稿(2023–2024,经 source_to_md 转换),每个数字标出处与日期,自建框架标「संकलन」;深蓝网格「蓝图」方向:AI 示意图 3 张(组合体等轴、南极地形、风化层剖面),载荷原生表格 1 张、任务成本对比原生柱状图 1 张,16 个 tabler 图标;Nirmala UI 天城文字体、Consolas 日期坐标,西式数字;主角进场动画与 3 组 Morph,全卷印地文讲者备注,语言标签 hi-IN",
-      "icon": "🌙",
-      "color": "#0B1A2B",
-      "style": "education",
-      "styleName": "Blueprint · ब्लूप्रिंट",
-      "desc": "A thirteen-page Hindi science-lecture deck on Chandrayaan-3's landing near the lunar south pole — the first Hindi example in the collection and a Quick-runtime deck (no strategist, confirmation, spec or lock). The only input was the topic: facts came through topic research from ISRO mission pages and Press Information Bureau releases (2023–2024) converted by source_to_md, with every figure carrying its source and date and compiled framings marked संकलन. A blueprint look on a deep navy grid: three AI schematic illustrations (stack isometric, south-pole terrain, regolith section), one native payload table and one native cost-comparison bar chart, sixteen tabler icons, Nirmala UI with Consolas for dates and coordinates, Western digits, hero entrances with three Morph pairs, Hindi speaker notes throughout, and hi-IN language tags.",
-      "tags": [
-        "Science",
-        "Hindi",
-        "Space",
-        "Quick",
-        "Native Charts",
-        "Native Tables",
-        "Morph",
-        "AI Illustration"
-      ],
-      "isNew": true,
-      "folder": "ppt169_chandrayaan3_hi_quick/svg_final",
-      "generatedAt": "2026-09-12",
-      "cover": "01_cover.svg",
-      "pptx": "examples/ppt169_chandrayaan3_hi_quick/exports/ppt169_chandrayaan3_hi_quick.pptx",
-      "pptxNative": "examples/ppt169_chandrayaan3_hi_quick/exports/ppt169_chandrayaan3_hi_quick_native_charts_tables.pptx",
-      "slides": [
-        {
-          "file": "01_cover.svg",
-          "title": "cover",
-          "desc": "चंद्रयान-3 चाँद के दक्षिणी ध्रुव तक — एक विज्ञान-व्याख्यान"
-        },
-        {
-          "file": "02_mission_objectives.svg",
-          "title": "mission objectives",
-          "desc": "मिशन के तीन उद्देश्य"
-        },
-        {
-          "file": "03_chandrayaan2_lesson.svg",
-          "title": "chandrayaan2 lesson",
-          "desc": "2019 का सबक़: चंद्रयान-2"
-        },
-        {
-          "file": "04_launch.svg",
-          "title": "launch",
-          "desc": "प्रक्षेपण: 14 जुलाई 2023"
-        },
-        {
-          "file": "05_orbit_raising.svg",
-          "title": "orbit raising",
-          "desc": "कक्षा-उन्नयन से चंद्र कक्षा तक"
-        },
-        {
-          "file": "06_landing.svg",
-          "title": "landing",
-          "desc": "23 अगस्त 2023: सॉफ़्ट लैंडिंग"
-        },
-        {
-          "file": "07_shiv_shakti.svg",
-          "title": "shiv shakti",
-          "desc": "'शिव शक्ति' — अवतरण बिंदु का नाम"
-        },
-        {
-          "file": "08_payloads.svg",
-          "title": "payloads",
-          "desc": "प्रज्ञान रोवर और सात पेलोड"
-        },
-        {
-          "file": "09_libs_sulphur.svg",
-          "title": "libs sulphur",
-          "desc": "LIBS: गंधक (S) की असंदिग्ध पुष्टि"
-        },
-        {
-          "file": "10_chaste_hop.svg",
-          "title": "chaste hop",
-          "desc": "ChaSTE और 'हॉप' प्रयोग"
-        },
-        {
-          "file": "11_outcomes.svg",
-          "title": "outcomes",
-          "desc": "मिशन के बाद: निद्रा, वापसी और एक खोज"
-        },
-        {
-          "file": "12_cost.svg",
-          "title": "cost",
-          "desc": "लागत: कम खर्च, बड़ा प्रतिफल"
-        },
-        {
-          "file": "13_ahead.svg",
-          "title": "ahead",
-          "desc": "आगे की राह"
         }
       ]
     },
@@ -2409,98 +3186,6 @@
         }
       ],
       "pptxSource": "examples/ppt169_jilin_geohazard_rules_beautify/sources/jilin_geohazard_project_rules_policy.pptx"
-    },
-    {
-      "id": "ppt169_telford_feedback_2023_24_quick",
-      "title": "Corporate Feedback Report 2023/24",
-      "description": "英文议会简报 13 页 — 仓库首个 Word(DOCX)源示例,Quick 运行时一次生成;源是 Telford & Wrekin 市议会公开的客户反馈年报 docx(随示例附在 sources/,转换后的 Markdown 含文档里 12 个内嵌 Word 图表的缓存数据),数字全部取自该报告,两处源内矛盾在页面注明;每页标题都是结论句,纸色底细线版式与剪角母题;投诉趋势、各局分布、主题、结果、时效 5 张原生图表与议员来函、You said/We did 2 张原生表格,封面 EMF 徽标原样透传;29 条进场动画(图表按读图方向擦除、升级流程逐级揭示)与封面到概览页的 Morph",
-      "icon": "📋",
-      "color": "#1F4E79",
-      "style": "business",
-      "styleName": "Scrutiny Briefing · Quick",
-      "desc": "A thirteen-page English council briefing — the first example built from a Word document, generated in one pass on the Quick runtime. The source is Telford & Wrekin Council's public Corporate Feedback Report 2023/24 (shipped under sources/; its Markdown conversion carries the cached data of the twelve Word charts embedded in the document). Every figure comes from the report, with two internal inconsistencies flagged on the page and a conclusion for every title. Paper-toned hairline layout with a snipped-corner motif; five native charts (volume trend, directorates, themes, outcomes, timeliness) and two native tables (member enquiries, You said/We did), the cover's EMF logo passed through as vector, 29 entrances (charts wipe in reading direction, the escalation flow reveals step by step) and a Morph from the cover to the overview.",
-      "tags": [
-        "Government",
-        "English",
-        "DOCX Source",
-        "Quick",
-        "Native Charts",
-        "Native Tables",
-        "Morph"
-      ],
-      "isNew": true,
-      "folder": "ppt169_telford_feedback_2023_24_quick/svg_final",
-      "generatedAt": "2026-09-11",
-      "cover": "01_cover.svg",
-      "pptx": "examples/ppt169_telford_feedback_2023_24_quick/exports/ppt169_telford_feedback_2023_24_quick.pptx",
-      "slides": [
-        {
-          "file": "01_cover.svg",
-          "title": "cover",
-          "desc": "Corporate Feedback Report 2023/24 — more complaints, faster answers"
-        },
-        {
-          "file": "02_year_in_brief.svg",
-          "title": "year in brief",
-          "desc": "More complaints, answered faster"
-        },
-        {
-          "file": "03_volume_trend.svg",
-          "title": "volume trend",
-          "desc": "659 complaints: the second-highest in five years"
-        },
-        {
-          "file": "04_directorates.svg",
-          "title": "directorates",
-          "desc": "Two directorates received 372 of the 659 complaints"
-        },
-        {
-          "file": "05_themes.svg",
-          "title": "themes",
-          "desc": "Upheld themes shrank — delay fell from 24% to 9%"
-        },
-        {
-          "file": "06_outcomes.svg",
-          "title": "outcomes",
-          "desc": "42% upheld — the same rate as 2022/23"
-        },
-        {
-          "file": "07_timeliness.svg",
-          "title": "timeliness",
-          "desc": "87% answered in 15 days; five directorates hit 90%"
-        },
-        {
-          "file": "08_stage_two.svg",
-          "title": "stage two",
-          "desc": "Stage Two is where the pressure moved"
-        },
-        {
-          "file": "09_member_enquiries.svg",
-          "title": "member enquiries",
-          "desc": "Elected-member enquiries rose 33% to 1,507"
-        },
-        {
-          "file": "10_compliments.svg",
-          "title": "compliments",
-          "desc": "Compliments have more than doubled in five years"
-        },
-        {
-          "file": "11_you_said_we_did.svg",
-          "title": "you said we did",
-          "desc": "Complaints are turning into specific fixes"
-        },
-        {
-          "file": "12_external_checks.svg",
-          "title": "external checks",
-          "desc": "Ombudsman rate down to 1.74 per 10,000 people"
-        },
-        {
-          "file": "13_next_year.svg",
-          "title": "next year",
-          "desc": "From May 2024, the complaints clock runs shorter"
-        }
-      ],
-      "pptxNative": "examples/ppt169_telford_feedback_2023_24_quick/exports/ppt169_telford_feedback_2023_24_quick_native_charts_tables.pptx"
     },
     {
       "id": "ppt169_taiwan_super_aged_society_zh_hant",
@@ -3988,294 +4673,6 @@
       ]
     },
     {
-      "id": "ppt169_apple_fy2025_review",
-      "title": "Apple FY2025 经营复盘:收入创新高,增长的一半来自服务",
-      "description": "经营复盘 14 页 — 以从 Apple 四份季度财报整理的 XLSX + CSV 为唯一源(首个表格数据源示例),挂载 operating-review 方法模板,账页式数据复盘风格,9 张原生图表 + 2 张原生表,每个比率在备注里写明公式,Default 路线源文件驱动生成",
-      "icon": "🍎",
-      "color": "#2B6CB0",
-      "style": "business",
-      "styleName": "Operating Review",
-      "desc": "A fourteen-page Chinese operating review of Apple's fiscal 2025, built from one workbook and one CSV compiled from the four quarterly condensed consolidated statements (quarterly P&L, geographic segments, annual summary, product categories) — the first example driven by spreadsheet sources. It follows the bundled operating-review Style: a nine-metric scorecard, the revenue bridge that credits services with 51.7% of the increment, quarterly rhythm, the services engine as three panels (eight-quarter columns with year-over-year labels, services-versus-products gross-margin lines, and services' share of the revenue and gross-profit increments), category and region mix, Greater China's three-quarter decline, margin quality, the one-off tax base effect that turns +19.5% net income into +7.72% like-for-like, opex discipline, three open questions, the verdict, and sources with hyperlinks. Ledger-page composition: paper-white field, hairline grid, Consolas figures, state colours only for state. Nine native-ready charts and two native-ready tables become real PowerPoint objects in the second export; four Morph pairs and fifty-seven entrance animations; every ratio is derived in the speaker notes with its formula. Generated on the Default runtime from the source files.",
-      "tags": [
-        "Finance",
-        "Operating Review",
-        "XLSX Source",
-        "Style Template",
-        "Native Charts"
-      ],
-      "isNew": true,
-      "folder": "ppt169_apple_fy2025_review/svg_final",
-      "generatedAt": "2026-09-05",
-      "cover": "01_cover.svg",
-      "pptx": "examples/ppt169_apple_fy2025_review/exports/ppt169_apple_fy2025_review.pptx",
-      "pptxNative": "examples/ppt169_apple_fy2025_review/exports/ppt169_apple_fy2025_review_native_charts_tables.pptx",
-      "slides": [
-        {
-          "file": "01_cover.svg",
-          "title": "cover",
-          "desc": "封面 · FY2025:收入创新高,增长的一半来自服务"
-        },
-        {
-          "file": "02_scorecard.svg",
-          "title": "scorecard",
-          "desc": "九项核心指标全部改善问题不在总量而在结构"
-        },
-        {
-          "file": "03_revenue_bridge.svg",
-          "title": "revenue bridge",
-          "desc": "25,126 百万美元增量里,服务贡献 51.7%"
-        },
-        {
-          "file": "04_quarterly_rhythm.svg",
-          "title": "quarterly rhythm",
-          "desc": "四个季度同比全部为正,Q1 峰值节奏保持不变"
-        },
-        {
-          "file": "05_services_engine.svg",
-          "title": "services engine",
-          "desc": "服务是唯一八个季度连续增长的业务"
-        },
-        {
-          "file": "06_category_mix.svg",
-          "title": "category mix",
-          "desc": "iPhone 依赖度降至 50.36%,可穿戴唯一收缩"
-        },
-        {
-          "file": "07_region_mix.svg",
-          "title": "region mix",
-          "desc": "四个地区增长,大中华区是唯一下滑地区"
-        },
-        {
-          "file": "08_greater_china.svg",
-          "title": "greater china",
-          "desc": "大中华区连降三个季度,Q4 是八季最低点"
-        },
-        {
-          "file": "09_margin_quality.svg",
-          "title": "margin quality",
-          "desc": "毛利率升至 46.91%,提升全部来自服务占比"
-        },
-        {
-          "file": "10_one_off_tax.svg",
-          "title": "one off tax",
-          "desc": "净利润 +19.50% 有基数效应,可比口径 +7.72%"
-        },
-        {
-          "file": "11_opex_discipline.svg",
-          "title": "opex discipline",
-          "desc": "研发增速快于收入,销售及管理占比反而下降"
-        },
-        {
-          "file": "12_open_questions.svg",
-          "title": "open questions",
-          "desc": "三个必须回答的问题,每一个都缺一项数据"
-        },
-        {
-          "file": "13_verdict.svg",
-          "title": "verdict",
-          "desc": "总量健康,质量提升,风险集中在两处"
-        },
-        {
-          "file": "14_sources.svg",
-          "title": "sources",
-          "desc": "数据来源与口径"
-        }
-      ]
-    },
-    {
-      "id": "ppt169_uv_launch",
-      "title": "uv:一个二进制,收干净 Python 装包那一摊",
-      "description": "开源产品发布 deck 14 页 — 以 uv 官方文档、CHANGELOG、Astral 发布博文为源,显式挂载 product-launch 方法模板,showcase × dark-tech,终端窗口当主角、前后对照原生表、Astral 冷/热缓存倍数原生柱图、已发布/preview 分栏,Default 路线源文件驱动生成",
-      "icon": "⚡",
-      "color": "#4CC9F0",
-      "style": "technology",
-      "styleName": "Dark-Tech Launch",
-      "desc": "A fourteen-page Chinese launch deck for uv, Astral's Python package and project manager, built from the official docs, the CHANGELOG (0.12.10, 4 September 2026) and the Astral launch post — nothing was installed or measured locally. It follows the bundled product-launch Style: the tension of six separate tools, the positioning claim in Astral's own words, four capability reveals (project flow, a full-page demonstration quoting the docs' session line by line, scripts and tools, Python versions), a before-and-after command table, the proof point as a native column chart of Astral's cold- and warm-cache speedups with their macOS basis and date, a capability landscape, a shipped-versus-preview matrix with the version each feature first appeared in, three-platform availability, a sources page with live hyperlinks, and one next step. Dark-tech composition: near-black blue canvas, terminal windows in Consolas as the lead carrier, a single cyan and orange accent pair, chevrons for the four-step flow. Two native-ready tables and one native chart, five Morph pairs on two carried objects (six tool badges converging into the uv block; a terminal window growing across four pages), thirty-one entrance animations, speaker notes throughout. Generated on the Default runtime from source pages with the new apply_template installer and --no-images conversion; the second export turns the tables and chart into native PowerPoint objects.",
-      "tags": [
-        "Developer Tools",
-        "Product Launch",
-        "Style Template",
-        "Native Charts"
-      ],
-      "isNew": true,
-      "folder": "ppt169_uv_launch/svg_final",
-      "generatedAt": "2026-09-05",
-      "cover": "01_cover.svg",
-      "pptx": "examples/ppt169_uv_launch/exports/ppt169_uv_launch.pptx",
-      "pptxNative": "examples/ppt169_uv_launch/exports/ppt169_uv_launch_native_charts_tables.pptx",
-      "slides": [
-        {
-          "file": "01_cover.svg",
-          "title": "cover",
-          "desc": "一个二进制,收干净 Python 装包那一摊"
-        },
-        {
-          "file": "02_tension.svg",
-          "title": "tension",
-          "desc": "你每天在修的,不是包,是工具之间的缝"
-        },
-        {
-          "file": "03_positioning.svg",
-          "title": "positioning",
-          "desc": "一个入口,替掉一整排命令"
-        },
-        {
-          "file": "04_project_flow.svg",
-          "title": "project flow",
-          "desc": "从零到能跑,你只需要记住四个动作"
-        },
-        {
-          "file": "05_demo_moment.svg",
-          "title": "demo moment",
-          "desc": "看它跑一遍:五条命令,一次装完"
-        },
-        {
-          "file": "06_scripts_tools.svg",
-          "title": "scripts and tools",
-          "desc": "一个脚本也能有自己的依赖,不用先建环境"
-        },
-        {
-          "file": "07_python_versions.svg",
-          "title": "python versions",
-          "desc": "连 Python 版本也归它管,不用再装一个 pyenv"
-        },
-        {
-          "file": "08_before_after.svg",
-          "title": "before and after",
-          "desc": "同一件事,你只是换了一条命令"
-        },
-        {
-          "file": "09_proof_point.svg",
-          "title": "proof point",
-          "desc": "快多少,取决于缓存是冷是热"
-        },
-        {
-          "file": "10_capability_landscape.svg",
-          "title": "capability landscape",
-          "desc": "你可以只用其中一块,也可以整套换过来"
-        },
-        {
-          "file": "11_shipped_vs_preview.svg",
-          "title": "shipped vs preview",
-          "desc": "分清哪些能拿来用,哪些要显式开启"
-        },
-        {
-          "file": "12_availability.svg",
-          "title": "availability",
-          "desc": "三个平台都能装,而且不用先有 Python"
-        },
-        {
-          "file": "13_sources.svg",
-          "title": "sources",
-          "desc": "本卷每一句的出处都在这四个地方"
-        },
-        {
-          "file": "14_next_step.svg",
-          "title": "next step",
-          "desc": "今天先做一件事:在一个项目上跑通 uv pip install"
-        }
-      ]
-    },
-    {
-      "id": "ppt169_cloudflare_outage_postmortem",
-      "title": "Cloudflare Outage Postmortem, 18 November 2025",
-      "description": "英文事故复盘 15 页 — 以 Cloudflare 官方博客复盘为唯一事实源,显式挂载 incident-postmortem 方法模板,briefing × swiss-minimal,严重度四色时间条贯穿全卷,4 张原生表 + 1 张示意折线图 + 原生超链接,Default 路线源文件驱动生成,首份方法模板示例",
-      "icon": "🟠",
-      "color": "#B4342C",
-      "style": "business",
-      "styleName": "Blameless Postmortem",
-      "desc": "A fifteen-page English incident review of the 18 November 2025 Cloudflare outage, built solely from Cloudflare's published account (with the July 2019 postmortem as a comparison record): the summary that can be forwarded alone, the impact table by product surface, the two proxy generations, the five-minute oscillation of the error rate, two timeline tables with a UTC clock, the three-minute detection against the two-hour-fifty-three diagnosis, the query-to-panic mechanism, four contributing factors, the systemic condition shared with 2019, what went well, four corrective actions with owner, date and verification recorded as NO DATA, five open questions, and a sources page with live hyperlinks. The first example to install a bundled Style workspace: the incident-postmortem method (blameless, observed versus inferred versus unconfirmed, roles not people) seeded briefing mode, swiss-minimal composition, Arial with Consolas for timestamps and code, and a fixed severity palette (normal, degraded, critical, recovered) that runs as a segmented strip across the deck. Four native-ready tables, one schematic chart labelled as a reconstruction, three Morph pairs (a time cursor walking the severity strip across three pages, a factor band becoming the next page's headline), forty-four entrance animations, speaker notes throughout. Generated on the Default runtime from the source pages; the second export turns the tables and chart into native PowerPoint objects.",
-      "tags": [
-        "Incident Review",
-        "English",
-        "Style Template",
-        "Native Tables"
-      ],
-      "isNew": true,
-      "folder": "ppt169_cloudflare_outage_postmortem/svg_final",
-      "generatedAt": "2026-09-05",
-      "cover": "01_cover.svg",
-      "pptx": "examples/ppt169_cloudflare_outage_postmortem/exports/ppt169_cloudflare_outage_postmortem.pptx",
-      "pptxNative": "examples/ppt169_cloudflare_outage_postmortem/exports/ppt169_cloudflare_outage_postmortem_native_charts_tables.pptx",
-      "slides": [
-        {
-          "file": "01_cover.svg",
-          "title": "cover",
-          "desc": "A database permissions change, not an attack, stopped Cloudflare's core traffic on 18 November 2025"
-        },
-        {
-          "file": "02_incident_summary.svg",
-          "title": "incident summary",
-          "desc": "One feature file doubled in size and a fixed 200-feature limit turned it into a global 5xx event"
-        },
-        {
-          "file": "03_impact_by_surface.svg",
-          "title": "impact by surface",
-          "desc": "Six product surfaces failed, and two of them degraded rather than stopped"
-        },
-        {
-          "file": "04_two_proxy_generations.svg",
-          "title": "two proxy generations",
-          "desc": "The same bad file produced errors on the new proxy and silent false positives on the old one"
-        },
-        {
-          "file": "05_five_minute_cycle.svg",
-          "title": "five-minute cycle",
-          "desc": "The error rate rose and fell every five minutes until every database node produced the bad file"
-        },
-        {
-          "file": "06_timeline_1105_1305.svg",
-          "title": "timeline 11:05–13:05",
-          "desc": "From the 11:05 access-control change to the first bypass at 13:05"
-        },
-        {
-          "file": "07_timeline_1337_1706.svg",
-          "title": "timeline 13:37–17:06",
-          "desc": "From confidence in the trigger at 13:37 to full restoration at 17:06"
-        },
-        {
-          "file": "08_detection_and_diagnosis.svg",
-          "title": "detection and diagnosis",
-          "desc": "Detection took three minutes; identifying the failing module took two hours and fifty-three"
-        },
-        {
-          "file": "09_mechanism.svg",
-          "title": "mechanism",
-          "desc": "A query that filtered on table name but not database name became an unhandled panic in the core proxy"
-        },
-        {
-          "file": "10_contributing_factors.svg",
-          "title": "contributing factors",
-          "desc": "Four conditions had to hold at once, and no single one of them is the cause"
-        },
-        {
-          "file": "11_systemic_condition.svg",
-          "title": "systemic condition",
-          "desc": "Rapid global propagation of internally generated configuration is the condition both 2019 and 2025 share"
-        },
-        {
-          "file": "12_what_went_well.svg",
-          "title": "what went well",
-          "desc": "Three controls limited the damage and are the ones to protect"
-        },
-        {
-          "file": "13_corrective_actions.svg",
-          "title": "corrective actions",
-          "desc": "Four corrective actions are published, and none of them carries an owner, a date, or a verification method"
-        },
-        {
-          "file": "14_open_questions.svg",
-          "title": "open questions",
-          "desc": "Five questions the published account does not settle"
-        },
-        {
-          "file": "15_sources.svg",
-          "title": "sources",
-          "desc": "Every figure in this deck traces to one of three published records"
-        }
-      ]
-    },
-    {
       "id": "ppt169_solar_cheapest_power",
       "title": "光伏为什么最便宜,以及它开始变贵",
       "description": "能源经济简报 15 页 — 以 Lazard、IRENA、NREL、Berkeley Lab、IEA 等公开报告为源,金字塔论证结构,8 张原生图表 + 1 张原生表,瑞士极简风,Default 路线纯题目 + 主题研究生成",
@@ -4744,341 +5141,6 @@
       "pptx": "examples/ppt169_brutalism_field_guide/exports/ppt169_brutalism_field_guide.pptx"
     },
     {
-      "id": "wechat_tea_header_set",
-      "title": "中国茶六大类 · 公众号头图",
-      "description": "公众号头图一组 7 张(900×383)— 总览加绿白黄青红黑六类各一张,墨线手绘 + 每类一个汤色语义色,复用茶手页的切片作用户素材,发酵度轴与盖碗跨页 Morph,Quick 路线生成",
-      "icon": "🍵",
-      "color": "#4F7A43",
-      "style": "culture",
-      "styleName": "Ink-notes Header Set",
-      "desc": "A set of seven WeChat article headers (900×383) for the six classes of Chinese tea: an overview that seats all six on a fermentation axis, then one header per class — green, white, yellow, oolong, black and dark — with the class name in brush lettering beside a native title, its core process, a liquor-colour dot, and one buying tip. Built on the Quick runtime from the tea handout's own slices supplied as user material (no new AI generation), in the ink-notes style with black line work and one semantic colour per class; the fermentation axis and the gaiwan carry through the set as twelve Morph pairs, with thirty-four entrance animations. The two classes without a verifiable liquor colour show NO DATA in a callout.",
-      "tags": [
-        "Culture",
-        "Ink Notes",
-        "WeChat",
-        "Series"
-      ],
-      "isNew": true,
-      "folder": "wechat_tea_header_set/svg_final",
-      "generatedAt": "2026-09-04",
-      "cover": "01_overview.svg",
-      "slides": [
-        {
-          "file": "01_overview.svg",
-          "title": "overview",
-          "desc": "总览 · 一张纸讲清楚中国茶六大类"
-        },
-        {
-          "file": "02_green.svg",
-          "title": "green",
-          "desc": "绿茶 · 不发酵"
-        },
-        {
-          "file": "03_white.svg",
-          "title": "white",
-          "desc": "白茶 · 微发酵"
-        },
-        {
-          "file": "04_yellow.svg",
-          "title": "yellow",
-          "desc": "黄茶 · 轻发酵"
-        },
-        {
-          "file": "05_oolong.svg",
-          "title": "oolong",
-          "desc": "青茶 · 半发酵"
-        },
-        {
-          "file": "06_red.svg",
-          "title": "red",
-          "desc": "红茶 · 全发酵"
-        },
-        {
-          "file": "07_dark.svg",
-          "title": "dark",
-          "desc": "黑茶 · 后发酵"
-        }
-      ],
-      "pptx": "examples/wechat_tea_header_set/exports/wechat_tea_header_set.pptx"
-    },
-    {
-      "id": "banner_autumn_solar_terms",
-      "title": "二十四节气手账·秋 · 横幅",
-      "description": "横版 banner 一组 7 张(1920×1080)— 总览加六个秋季节气各一张,手账抖线与粉彩色块,复用节气手账的切片作用户素材,路线条与秋印跨页 Morph,Quick 路线生成",
-      "icon": "🍂",
-      "color": "#C6512E",
-      "style": "culture",
-      "styleName": "Sketch-notes Banner Set",
-      "desc": "A set of seven landscape banners (1920×1080) for the six autumn solar terms: an overview that lines the six terms along a hand-drawn route, then one banner per term with its brush-lettered name beside a native title, the 2026 date, one 候 line and one thing to do, and the term's doodle. Built on the Quick runtime from the autumn journal's own slices supplied as user material, in the sketch-notes style with wobbly path outlines, pastel blocks and a native paper-grain pattern; the route line and the autumn seal travel through the set as twelve Morph pairs, with forty-four entrance animations.",
-      "tags": [
-        "Culture",
-        "Sketch Notes",
-        "Banner",
-        "Series"
-      ],
-      "isNew": true,
-      "folder": "banner_autumn_solar_terms/svg_final",
-      "generatedAt": "2026-09-04",
-      "cover": "01_cover.svg",
-      "slides": [
-        {
-          "file": "01_cover.svg",
-          "title": "cover",
-          "desc": "总览 · 秋天六站"
-        },
-        {
-          "file": "02_liqiu.svg",
-          "title": "liqiu",
-          "desc": "立秋"
-        },
-        {
-          "file": "03_chushu.svg",
-          "title": "chushu",
-          "desc": "处暑"
-        },
-        {
-          "file": "04_bailu.svg",
-          "title": "bailu",
-          "desc": "白露"
-        },
-        {
-          "file": "05_qiufen.svg",
-          "title": "qiufen",
-          "desc": "秋分"
-        },
-        {
-          "file": "06_hanlu.svg",
-          "title": "hanlu",
-          "desc": "寒露"
-        },
-        {
-          "file": "07_shuangjiang.svg",
-          "title": "shuangjiang",
-          "desc": "霜降"
-        }
-      ],
-      "pptx": "examples/banner_autumn_solar_terms/exports/banner_autumn_solar_terms.pptx"
-    },
-    {
-      "id": "custom_1920x600_autumn_web_banner",
-      "title": "二十四节气手账·秋 · 网页横幅",
-      "description": "扁长条网页横幅一组 7 张(自定义画布 1920×600)— 总览加六个秋季节气各一张,横向展开的手账排法,复用节气手账的切片作用户素材,路线与秋印跨页 Morph,Quick 路线生成,首份自定义画布示例",
-      "icon": "🍁",
-      "color": "#D08A2E",
-      "style": "culture",
-      "styleName": "Sketch-notes Web Banner Set",
-      "desc": "A set of seven wide web banners on a custom 1920×600 canvas — the first example outside the registered formats: an overview with the six autumn terms on a hand-drawn route, then one banner per term laid out horizontally with lettering, date, one 候 line, one thing to do and the term's doodle. Built on the Quick runtime from the autumn journal's slices as user material, in the sketch-notes style; the route spine and the autumn seal carry through as twelve Morph pairs, with fifty-six entrance animations. Typography was scaled from the short edge (body 52), and the exported PPTX page is 1920×600.",
-      "tags": [
-        "Culture",
-        "Sketch Notes",
-        "Custom Canvas",
-        "Series"
-      ],
-      "isNew": true,
-      "folder": "custom_1920x600_autumn_web_banner/svg_final",
-      "generatedAt": "2026-09-04",
-      "cover": "01_overview.svg",
-      "slides": [
-        {
-          "file": "01_overview.svg",
-          "title": "overview",
-          "desc": "总览 · 秋天六站"
-        },
-        {
-          "file": "02_liqiu.svg",
-          "title": "liqiu",
-          "desc": "立秋"
-        },
-        {
-          "file": "03_chushu.svg",
-          "title": "chushu",
-          "desc": "处暑"
-        },
-        {
-          "file": "04_bailu.svg",
-          "title": "bailu",
-          "desc": "白露"
-        },
-        {
-          "file": "05_qiufen.svg",
-          "title": "qiufen",
-          "desc": "秋分"
-        },
-        {
-          "file": "06_hanlu.svg",
-          "title": "hanlu",
-          "desc": "寒露"
-        },
-        {
-          "file": "07_shuangjiang.svg",
-          "title": "shuangjiang",
-          "desc": "霜降"
-        }
-      ],
-      "pptx": "examples/custom_1920x600_autumn_web_banner/exports/custom_1920x600_autumn_web_banner.pptx"
-    },
-    {
-      "id": "moments_nine_heritage_goods",
-      "title": "九件老国货",
-      "description": "朋友圈九宫格 11 页 — 回力到红灯九件 1935–1972 年的老国货,中世纪海报风平涂,4 张 AI 元素表切成 23 张切片 + 十处复古题字,原生半调纸纹,太阳盘与编号徽章链式 Morph,Default 路线纯题目生成",
-      "icon": "📻",
-      "color": "#B3402F",
-      "style": "culture",
-      "styleName": "Vintage Poster Grid",
-      "desc": "An eleven-page square series (1080×1080) made to post as a Moments grid: nine Chinese heritage products from Huili shoes (1935) to the Red Lantern radio (1972) — Forever bicycles, Bright ice bricks, Shanghai watches, White Rabbit candy, Hero pens, Seagull cameras, Butterfly sewing machines — each with its birth year and origin, why it swept the country, and where to meet it today, plus a cover and a sources page with live hyperlinks. Four AI poster sheets were generated in-pipeline and sliced into twenty-three pieces of reduced graphic illustration, decoration and poster lettering; ten brush-cut marks sit beside native editable titles; sun discs, ray wedges, off-axis blocks and badge seals in flat limited colour, native halftone and paper-grain pattern fills, and twenty-two preset shapes carry the mid-century print look with no gradients or filters. Forty-nine entrance animations and nine Morph pairs — the sun disc carries from the cover to the first poster and the numbered badge chains through all nine — finish the choreography. Generated on the Default runtime from a bare topic with topic research and speaker notes; the exported PPTX page is square.",
-      "tags": [
-        "Culture",
-        "Vintage Poster",
-        "AI Illustration",
-        "Square"
-      ],
-      "isNew": true,
-      "folder": "moments_nine_heritage_goods/svg_final",
-      "generatedAt": "2026-09-04",
-      "cover": "01_cover.svg",
-      "slides": [
-        {
-          "file": "01_cover.svg",
-          "title": "cover",
-          "desc": "封面 · 九件老国货"
-        },
-        {
-          "file": "02_huili.svg",
-          "title": "huili",
-          "desc": "01 回力 · 1935"
-        },
-        {
-          "file": "03_yongjiu.svg",
-          "title": "yongjiu",
-          "desc": "02 永久自行车"
-        },
-        {
-          "file": "04_guangming.svg",
-          "title": "guangming",
-          "desc": "03 光明"
-        },
-        {
-          "file": "05_shanghai.svg",
-          "title": "shanghai",
-          "desc": "04 上海牌手表"
-        },
-        {
-          "file": "06_dabaitu.svg",
-          "title": "dabaitu",
-          "desc": "05 大白兔"
-        },
-        {
-          "file": "07_yingxiong.svg",
-          "title": "yingxiong",
-          "desc": "06 英雄钢笔"
-        },
-        {
-          "file": "08_haiou.svg",
-          "title": "haiou",
-          "desc": "07 海鸥相机"
-        },
-        {
-          "file": "09_hudie.svg",
-          "title": "hudie",
-          "desc": "08 蝴蝶缝纫机"
-        },
-        {
-          "file": "10_hongdeng.svg",
-          "title": "hongdeng",
-          "desc": "09 红灯收音机 · 1972"
-        },
-        {
-          "file": "11_sources.svg",
-          "title": "sources",
-          "desc": "来源"
-        }
-      ],
-      "pptx": "examples/moments_nine_heritage_goods/exports/moments_nine_heritage_goods.pptx"
-    },
-    {
-      "id": "ppt169_webgpu_intro_quick",
-      "title": "WebGPU 是什么",
-      "description": "技术入门简报 12 页 — 以 MDN WebGPU API 概览页为源,暗色科技风,7 段原生可编辑 Consolas 代码块,32 个预设形状与 3 对 Morph,Quick 路线源文件驱动生成 (2026-09-04 生成;2026-09-05 按当前规范适配表达并重新打包,幻灯片内容未重生成)",
-      "icon": "🖥️",
-      "color": "#0B1220",
-      "style": "technology",
-      "styleName": "Dark-tech Primer",
-      "desc": "A twelve-page primer for front-end engineers built on the Quick runtime from the MDN WebGPU API overview page: why WebGPU exists, the browser-to-GPU stack, getting an adapter and a device, core versus compatibility mode, render and compute pipelines, vertex and fragment stages with WGSL, the five steps of an app, a render pass read line by line, moving compute results back to JavaScript, error scopes, and support status. Seven code blocks are editable Consolas text; thirty-two preset shapes, nineteen icons, gradients and a few filters carry the dark-tech surface; the source page's only bitmap is redrawn as native SVG and doubles as a Morph endpoint. Everything is quoted from the one page, and the fields its script-rendered compatibility table would have supplied show NO DATA. Thirty-six entrance animations and three Morph pairs finish the deck; no images, notes, or sound.",
-      "tags": [
-        "Web",
-        "Technical",
-        "Dark Tech",
-        "Quick"
-      ],
-      "isNew": true,
-      "folder": "ppt169_webgpu_intro_quick/svg_final",
-      "generatedAt": "2026-09-04",
-      "cover": "01_cover.svg",
-      "slides": [
-        {
-          "file": "01_cover.svg",
-          "title": "cover",
-          "desc": "封面 · WebGPU 是什么"
-        },
-        {
-          "file": "02_why.svg",
-          "title": "why",
-          "desc": "为什么会有 WebGPU"
-        },
-        {
-          "file": "03_stack.svg",
-          "title": "stack",
-          "desc": "从网页到 GPU,中间隔着几层"
-        },
-        {
-          "file": "04_device.svg",
-          "title": "device",
-          "desc": "三步拿到设备:gpu → adapter → device"
-        },
-        {
-          "file": "05_compat.svg",
-          "title": "compat",
-          "desc": "core 与 compatibility:两档能力"
-        },
-        {
-          "file": "06_pipelines.svg",
-          "title": "pipelines",
-          "desc": "WebGPU 目前有两类管线"
-        },
-        {
-          "file": "07_stages.svg",
-          "title": "stages",
-          "desc": "顶点阶段与片元阶段,以及 WGSL"
-        },
-        {
-          "file": "08_steps.svg",
-          "title": "steps",
-          "desc": "一个 WebGPU 应用大致要走五步"
-        },
-        {
-          "file": "09_readcode.svg",
-          "title": "read code",
-          "desc": "一趟渲染 pass,逐行读下来"
-        },
-        {
-          "file": "10_compute.svg",
-          "title": "compute",
-          "desc": "算完的结果,怎么回到 JavaScript"
-        },
-        {
-          "file": "11_errors.svg",
-          "title": "errors",
-          "desc": "错误会传染,所以要圈作用域来抓"
-        },
-        {
-          "file": "12_status.svg",
-          "title": "status",
-          "desc": "今天能用到什么程度"
-        }
-      ],
-      "pptx": "examples/ppt169_webgpu_intro_quick/exports/ppt169_webgpu_intro_quick.pptx"
-    },
-    {
       "id": "a4_tea_six_classes",
       "title": "中国茶六大类",
       "description": "A4 打印手页 9 页 — 绿白黄青红黑六大类各一页,黑墨线手绘 + 每类一个汤色语义色,2 张 AI 元素表切成 15 张切片 + 六个类名题字,发酵度轴贯穿全卷的 Morph,Default 路线纯题目生成",
@@ -5254,99 +5316,6 @@
       ],
       "pptx": "examples/ppt169_china_economy_2025_briefing/exports/ppt169_china_economy_2025_briefing.pptx",
       "pptxNative": "examples/ppt169_china_economy_2025_briefing/exports/ppt169_china_economy_2025_briefing_native_charts_tables.pptx"
-    },
-    {
-      "id": "story_autumn_solar_terms",
-      "title": "二十四节气手账·秋",
-      "description": "竖版 story 手账 14 页 — 立秋到霜降六个节气,手绘手账风,6 张 AI 元素表切成 30 张切片 + 八处手绘题字,雁与霜叶两条路径动画、Morph 与原生一览表、来源页原生超链接,Default 路线纯题目生成",
-      "icon": "🍂",
-      "color": "#C6512E",
-      "style": "culture",
-      "styleName": "Sketch-notes Journal",
-      "desc": "A fourteen-page vertical story deck (1080×1920) that walks through the six autumn solar terms from Liqiu to Shuangjiang: each station gives the exact 2026 date from the Hong Kong Observatory almanac, the three 候 lines quoted from 《月令七十二候集解》, one custom or seasonal food, and one plain thing to do that day; two breathing pages cover autumn colours and what to eat, an overview table gathers all six dates, and a sources page carries live hyperlinks (the single unverifiable field shows NO DATA). Six AI sketch sheets were generated in-pipeline and sliced into thirty transparent pieces; eight brush-lettered marks sit beside native editable titles; wobbly path outlines, pastel blocks, a native paper-grain pattern and fifteen preset shapes carry the hand-drawn look with no gradients or filters. Twenty-two entrance animations, two Morph transitions and two motion paths — the wild goose crossing the Bailu page and the frosted leaf drifting into its card on Shuangjiang — finish the choreography. Generated on the Default runtime from a bare topic with topic research and speaker notes.",
-      "tags": [
-        "Culture",
-        "Sketch Notes",
-        "AI Illustration",
-        "Vertical"
-      ],
-      "isNew": true,
-      "folder": "story_autumn_solar_terms/svg_final",
-      "generatedAt": "2026-09-04",
-      "cover": "01_cover.svg",
-      "slides": [
-        {
-          "file": "01_cover.svg",
-          "title": "cover",
-          "desc": "封面 · 二十四节气手账·秋"
-        },
-        {
-          "file": "02_what_is_jieqi.svg",
-          "title": "what is jieqi",
-          "desc": "引子 · 一个节气，三候"
-        },
-        {
-          "file": "03_six_stations.svg",
-          "title": "six stations",
-          "desc": "秋天的六站"
-        },
-        {
-          "file": "04_liqiu.svg",
-          "title": "liqiu",
-          "desc": "第一站 · 立秋"
-        },
-        {
-          "file": "05_chushu.svg",
-          "title": "chushu",
-          "desc": "第二站 · 处暑"
-        },
-        {
-          "file": "06_autumn_colors.svg",
-          "title": "autumn colors",
-          "desc": "呼吸页 · 秋天的颜色"
-        },
-        {
-          "file": "07_bailu.svg",
-          "title": "bailu",
-          "desc": "第三站 · 白露"
-        },
-        {
-          "file": "08_qiufen.svg",
-          "title": "qiufen",
-          "desc": "第四站 · 秋分"
-        },
-        {
-          "file": "09_autumn_food.svg",
-          "title": "autumn food",
-          "desc": "呼吸页 · 秋天吃什么"
-        },
-        {
-          "file": "10_hanlu.svg",
-          "title": "hanlu",
-          "desc": "第五站 · 寒露"
-        },
-        {
-          "file": "11_shuangjiang.svg",
-          "title": "shuangjiang",
-          "desc": "第六站 · 霜降"
-        },
-        {
-          "file": "12_overview_table.svg",
-          "title": "overview table",
-          "desc": "六站一览"
-        },
-        {
-          "file": "13_pick_one.svg",
-          "title": "pick one",
-          "desc": "收尾 · 挑一站，过一次"
-        },
-        {
-          "file": "14_sources.svg",
-          "title": "sources",
-          "desc": "来源 · 这些说法从哪来"
-        }
-      ],
-      "pptx": "examples/story_autumn_solar_terms/exports/story_autumn_solar_terms.pptx"
     },
     {
       "id": "ppt169_pixel_breakfast_atlas",
@@ -6112,409 +6081,6 @@
       "pptx": "examples/ppt169_kubernetes_blueprint_2026/exports/kubernetes_blueprint_2026.pptx"
     },
     {
-      "id": "ppt169_what_is_ppt",
-      "title": "什么是 PPT",
-      "description": "“PPT 到底是什么”17 页系统讲解 — 蓝图×编辑杂志混合风,AI 线稿插图 + 备注 + 动画,Default 路线生成 (2026-07 生成;2026-09 按当前规范适配表达并重新打包,幻灯片内容未重生成)",
-      "icon": "📽️",
-      "color": "#1A2B4A",
-      "style": "education",
-      "styleName": "Blueprint × Editorial",
-      "desc": "Seventeen-page explainer on what a presentation actually is: the five things people mean by \"PPT\", why people present, when PowerPoint is the wrong medium, the native .pptx object model, what makes a deck good, and eight questions to ask before opening the app. Editorial magazine grid with blueprint-style AI line illustrations, ink-blue on warm paper with a single red accent. Generated on the Default runtime (Strategist → Image_Generator → Executor) with speaker notes and object animations; the narrated-audio variant is not included.",
-      "tags": [
-        "Explainer",
-        "Blueprint",
-        "Editorial"
-      ],
-      "isNew": true,
-      "folder": "ppt169_what_is_ppt/svg_final",
-      "generatedAt": "2026-07-24",
-      "cover": "01_封面.svg",
-      "slides": [
-        {
-          "file": "01_封面.svg",
-          "title": "封面",
-          "desc": "什么是 PPT?它不只是几页幻灯片,而是四种东西的叠加"
-        },
-        {
-          "file": "02_五种含义.svg",
-          "title": "五种含义",
-          "desc": "说“PPT”时,我们其实在说五种不同的东西"
-        },
-        {
-          "file": "03_文件类型.svg",
-          "title": "文件类型",
-          "desc": "五种扩展名,一个现代标准"
-        },
-        {
-          "file": "04_为什么做演示.svg",
-          "title": "为什么做演示",
-          "desc": "人们要的不是“几页”,是受众身上发生的改变"
-        },
-        {
-          "file": "05_沟通任务.svg",
-          "title": "沟通任务",
-          "desc": "一份演示,可能同时在完成九种任务"
-        },
-        {
-          "file": "06_为什么用PowerPoint.svg",
-          "title": "为什么用PowerPoint",
-          "desc": "七项属性叠加,才是 PowerPoint 的独特价值"
-        },
-        {
-          "file": "07_何时不该用.svg",
-          "title": "何时不该用",
-          "desc": "PowerPoint 不该是所有信息任务的默认选择"
-        },
-        {
-          "file": "08_不止一种生命.svg",
-          "title": "不止一种生命",
-          "desc": "同一份 deck,在不同阶段扮演不同角色"
-        },
-        {
-          "file": "09_传递场景.svg",
-          "title": "传递场景",
-          "desc": "一页无法同时最优地服务四种传递场景"
-        },
-        {
-          "file": "10_原生对象模型.svg",
-          "title": "原生对象模型",
-          "desc": ".pptx 是相互关联部件组成的包"
-        },
-        {
-          "file": "11_对象职责.svg",
-          "title": "对象职责",
-          "desc": "视觉上正确的截图,仍可能结构很差"
-        },
-        {
-          "file": "12_什么是模板.svg",
-          "title": "什么是模板",
-          "desc": "模板存在,是因为某种东西预计会重复出现"
-        },
-        {
-          "file": "13_什么是好PPT.svg",
-          "title": "什么是好PPT",
-          "desc": "好的 deck,不能只用“视觉精美”来定义"
-        },
-        {
-          "file": "14_研究怎么说.svg",
-          "title": "研究怎么说",
-          "desc": "研究并不支持“图片越多越好”"
-        },
-        {
-          "file": "15_不是什么.svg",
-          "title": "不是什么",
-          "desc": "PPT 并不天然等于这八件事"
-        },
-        {
-          "file": "16_八个问题.svg",
-          "title": "八个问题",
-          "desc": "做 PPT 之前,先回答这八个问题"
-        },
-        {
-          "file": "17_收尾.svg",
-          "title": "收尾",
-          "desc": "先想清任务,工具才服务沟通"
-        }
-      ],
-      "pptx": "examples/ppt169_what_is_ppt/exports/what_is_ppt.pptx"
-    },
-    {
-      "id": "ppt169_lora_hu_2021",
-      "title": "LoRA Hu 2021",
-      "description": "LoRA 论文解读 15 页 — 冷静技术蓝图风,结构图 + 公式 + KPI 卡片 + 逐页旁白与自定义动画 (2026-05 生成;2026-09 从历史中恢复并按当前规范适配表达、重新打包,幻灯片内容未重生成)",
-      "icon": "🧠",
-      "color": "#1B3A5C",
-      "style": "technology",
-      "styleName": "Blueprint Technical",
-      "desc": "Technical reading deck for Hu et al. 2021, LoRA: Low-Rank Adaptation of Large Language Models: why full fine-tuning stops scaling at 175B (the GPU-rack cost figure), the limits of adapters and prefix tuning, the low intrinsic-rank hypothesis, the frozen-W0-plus-BA reparameterization, the alpha/r scaling and merge-at-deployment details, where it attaches inside the Transformer, the four advantages, zero inference latency, the GLUE and GPT-3 results, and the rank/subspace analysis. Blueprint-style AI diagrams, rendered formulas, KPI cards, tabler icons, per-slide speaker notes, and object-level entrance animations. Generated in May 2026 and dropped from the gallery in the August clean-up; restored from git history in September 2026 at readers' request and adapted to the current authoring rules (spec metadata, shipped icons, gradient rails, compressed images, re-export) without regenerating the slides.",
-      "tags": [
-        "Paper Reading",
-        "LLM",
-        "Technical Blueprint"
-      ],
-      "isNew": false,
-      "folder": "ppt169_lora_hu_2021/svg_final",
-      "generatedAt": "2026-05-23",
-      "cover": "01_cover.svg",
-      "slides": [
-        {
-          "file": "01_cover.svg",
-          "title": "cover",
-          "desc": "LoRA: 大模型的低秩适配"
-        },
-        {
-          "file": "02_agenda.svg",
-          "title": "agenda",
-          "desc": "本次讲什么"
-        },
-        {
-          "file": "03_problem.svg",
-          "title": "problem",
-          "desc": "模型越大, 全量微调越不可行"
-        },
-        {
-          "file": "04_limitations.svg",
-          "title": "limitations",
-          "desc": "为什么现有高效适配方法不够好"
-        },
-        {
-          "file": "05_insight.svg",
-          "title": "low-rank insight",
-          "desc": "权重更新其实低秩"
-        },
-        {
-          "file": "06_method.svg",
-          "title": "method",
-          "desc": "冻结 W0, 注入低秩 BA"
-        },
-        {
-          "file": "07_implementation.svg",
-          "title": "implementation",
-          "desc": "一个常数 alpha, 一次部署合并"
-        },
-        {
-          "file": "08_transformer.svg",
-          "title": "transformer",
-          "desc": "只适配注意力权重"
-        },
-        {
-          "file": "09_advantages.svg",
-          "title": "advantages",
-          "desc": "LoRA 的四个关键优势"
-        },
-        {
-          "file": "10_latency.svg",
-          "title": "latency",
-          "desc": "Adapter 增延迟, LoRA 不增"
-        },
-        {
-          "file": "11_setup.svg",
-          "title": "setup",
-          "desc": "覆盖 NLU 到 NLG 的四类模型"
-        },
-        {
-          "file": "12_glue.svg",
-          "title": "glue",
-          "desc": "更少参数, 持平或更优"
-        },
-        {
-          "file": "13_gpt3.svg",
-          "title": "gpt-3",
-          "desc": "在 175B 尺度上仍然成立"
-        },
-        {
-          "file": "14_understanding.svg",
-          "title": "understanding",
-          "desc": "该适配谁? 秩要多大?"
-        },
-        {
-          "file": "15_conclusion.svg",
-          "title": "conclusion",
-          "desc": "结论与影响"
-        }
-      ],
-      "pptx": "examples/ppt169_lora_hu_2021/exports/ppt169_lora_hu_2021.pptx"
-    },
-    {
-      "id": "ppt169_pritzker_2026",
-      "title": "Pritzker 2026",
-      "description": "2026 普利兹克建筑奖深度阅读 — 建筑摄影主导 + 编辑设计 (2026-05 生成;2026-09 按当前规范适配表达并重新打包,幻灯片内容未重生成)",
-      "icon": "🏛️",
-      "color": "#594A3C",
-      "style": "design",
-      "styleName": "Architecture Editorial",
-      "desc": "Long-read on the 2026 Pritzker laureate. Photography-forward editorial layout designed for reading clubs, architecture courses, and long-form social posts. Generated in May 2026; in September 2026 the package was adapted to the current authoring rules (spec metadata, shipped icons, compressed images, re-export) without regenerating the slides.",
-      "tags": [
-        "Architecture",
-        "Editorial",
-        "Reading Club"
-      ],
-      "isNew": false,
-      "folder": "ppt169_pritzker_2026/svg_final",
-      "generatedAt": "2026-05-18",
-      "cover": "01_cover.svg",
-      "slides": [
-        {
-          "file": "01_cover.svg",
-          "title": "cover",
-          "desc": "cover"
-        },
-        {
-          "file": "02_overview.svg",
-          "title": "overview",
-          "desc": "overview"
-        },
-        {
-          "file": "03_ando.svg",
-          "title": "ando",
-          "desc": "ando"
-        },
-        {
-          "file": "04_chipperfield.svg",
-          "title": "chipperfield",
-          "desc": "chipperfield"
-        },
-        {
-          "file": "05_zaha.svg",
-          "title": "zaha",
-          "desc": "zaha"
-        },
-        {
-          "file": "06_foster.svg",
-          "title": "foster",
-          "desc": "foster"
-        },
-        {
-          "file": "07_oma_sanaa.svg",
-          "title": "oma sanaa",
-          "desc": "oma sanaa"
-        },
-        {
-          "file": "08_zumthor.svg",
-          "title": "zumthor",
-          "desc": "zumthor"
-        },
-        {
-          "file": "09_gehry.svg",
-          "title": "gehry",
-          "desc": "gehry"
-        },
-        {
-          "file": "10_kere.svg",
-          "title": "kere",
-          "desc": "kere"
-        },
-        {
-          "file": "11_epilogue.svg",
-          "title": "epilogue",
-          "desc": "epilogue"
-        }
-      ],
-      "pptx": "examples/ppt169_pritzker_2026/exports/pritzker_2026.pptx"
-    },
-    {
-      "id": "ppt169_global_ai_capital_2026",
-      "title": "Global AI Capital 2026",
-      "description": "全球 AI 资本流向年度观察 — Bloomberg / Economist 信息图风 (2026-05 生成;2026-09 按当前规范适配表达并重新打包,幻灯片内容未重生成)",
-      "icon": "💰",
-      "color": "#1F3A5F",
-      "style": "data",
-      "styleName": "Bloomberg Editorial",
-      "desc": "Year-in-review on global AI capital flows in the dense data-journalism style of Bloomberg and The Economist — multi-column layouts, micro-charts, editorial sidebars. Generated in May 2026; in September 2026 the package was adapted to the current authoring rules (spec metadata, shipped icons, compressed images, re-export) without regenerating the slides.",
-      "tags": [
-        "Data Journalism",
-        "Finance",
-        "Annual Review"
-      ],
-      "isNew": false,
-      "folder": "ppt169_global_ai_capital_2026/svg_final",
-      "generatedAt": "2026-05-18",
-      "cover": "01_cover.svg",
-      "slides": [
-        {
-          "file": "01_cover.svg",
-          "title": "cover",
-          "desc": "cover"
-        },
-        {
-          "file": "02_editor_note.svg",
-          "title": "editor note",
-          "desc": "editor note"
-        },
-        {
-          "file": "03_contents.svg",
-          "title": "contents",
-          "desc": "contents"
-        },
-        {
-          "file": "04_q1_vc_landscape.svg",
-          "title": "q1 vc landscape",
-          "desc": "q1 vc landscape"
-        },
-        {
-          "file": "05_hyperscaler_capex.svg",
-          "title": "hyperscaler capex",
-          "desc": "hyperscaler capex"
-        },
-        {
-          "file": "06_big_three_valuation_leap.svg",
-          "title": "big three valuation leap",
-          "desc": "big three valuation leap"
-        },
-        {
-          "file": "07_valuation_vs_revenue_bubble.svg",
-          "title": "valuation vs revenue bubble",
-          "desc": "valuation vs revenue bubble"
-        },
-        {
-          "file": "08_openai_investor_donut.svg",
-          "title": "openai investor donut",
-          "desc": "openai investor donut"
-        },
-        {
-          "file": "09_big_three_comparison.svg",
-          "title": "big three comparison",
-          "desc": "big three comparison"
-        },
-        {
-          "file": "10_china_five_ranking.svg",
-          "title": "china five ranking",
-          "desc": "china five ranking"
-        },
-        {
-          "file": "11_us_china_dual_track.svg",
-          "title": "us china dual track",
-          "desc": "us china dual track"
-        },
-        {
-          "file": "12_second_tier.svg",
-          "title": "second tier",
-          "desc": "second tier"
-        },
-        {
-          "file": "13_chapter_nvidia.svg",
-          "title": "chapter nvidia",
-          "desc": "chapter nvidia"
-        },
-        {
-          "file": "14_nvidia_sankey.svg",
-          "title": "nvidia sankey",
-          "desc": "nvidia sankey"
-        },
-        {
-          "file": "15_nvidia_pareto.svg",
-          "title": "nvidia pareto",
-          "desc": "nvidia pareto"
-        },
-        {
-          "file": "16_stargate_hub.svg",
-          "title": "stargate hub",
-          "desc": "stargate hub"
-        },
-        {
-          "file": "17_chapter_bubble.svg",
-          "title": "chapter bubble",
-          "desc": "chapter bubble"
-        },
-        {
-          "file": "18_capex_vs_revenue.svg",
-          "title": "capex vs revenue",
-          "desc": "capex vs revenue"
-        },
-        {
-          "file": "19_four_risks_quadrant.svg",
-          "title": "four risks quadrant",
-          "desc": "four risks quadrant"
-        },
-        {
-          "file": "20_closing.svg",
-          "title": "closing",
-          "desc": "closing"
-        }
-      ],
-      "pptx": "examples/ppt169_global_ai_capital_2026/exports/global_ai_capital_2026.pptx"
-    },
-    {
       "id": "ppt169_swiss_grid_systems",
       "title": "Swiss Grid Systems",
       "description": "瑞士国际主义设计史 lecture — Müller-Brockmann 致敬 (2026-05 生成;2026-09 按当前规范适配表达并重新打包,幻灯片内容未重生成)",
@@ -6605,180 +6171,6 @@
         }
       ],
       "pptx": "examples/ppt169_swiss_grid_systems/exports/swiss_grid_systems.pptx"
-    },
-    {
-      "id": "ppt169_glassmorphism_demo",
-      "title": "Glassmorphism Demo",
-      "description": "AI 产品发布 — 毛玻璃质感的现代 SaaS 视觉语言 (2026-05 生成;2026-09 按当前规范适配表达并重新打包,幻灯片内容未重生成)",
-      "icon": "💎",
-      "color": "#6366F1",
-      "style": "business",
-      "styleName": "Glassmorphism SaaS",
-      "desc": "AI product launch deck with frosted-glass surfaces, soft gradients, and depth layering — modern SaaS visual language. Generated in May 2026; in September 2026 the package was adapted to the current authoring rules (spec metadata, shipped icons, compressed images, re-export) without regenerating the slides.",
-      "tags": [
-        "SaaS",
-        "Modern",
-        "Product Launch"
-      ],
-      "isNew": false,
-      "folder": "ppt169_glassmorphism_demo/svg_final",
-      "generatedAt": "2026-05-18",
-      "cover": "01_cover.svg",
-      "slides": [
-        {
-          "file": "01_cover.svg",
-          "title": "cover",
-          "desc": "cover"
-        },
-        {
-          "file": "02_hero_demo_to_prod.svg",
-          "title": "hero demo to prod",
-          "desc": "hero demo to prod"
-        },
-        {
-          "file": "03_three_pains.svg",
-          "title": "three pains",
-          "desc": "three pains"
-        },
-        {
-          "file": "04_agent_architecture.svg",
-          "title": "agent architecture",
-          "desc": "agent architecture"
-        },
-        {
-          "file": "05_three_modes.svg",
-          "title": "three modes",
-          "desc": "three modes"
-        },
-        {
-          "file": "06_tool_orchestration.svg",
-          "title": "tool orchestration",
-          "desc": "tool orchestration"
-        },
-        {
-          "file": "07_context_engineering.svg",
-          "title": "context engineering",
-          "desc": "context engineering"
-        },
-        {
-          "file": "08_kpi_dashboard.svg",
-          "title": "kpi dashboard",
-          "desc": "kpi dashboard"
-        },
-        {
-          "file": "09_metrics_trend.svg",
-          "title": "metrics trend",
-          "desc": "metrics trend"
-        },
-        {
-          "file": "10_failure_modes.svg",
-          "title": "failure modes",
-          "desc": "failure modes"
-        },
-        {
-          "file": "11_roadmap.svg",
-          "title": "roadmap",
-          "desc": "roadmap"
-        },
-        {
-          "file": "12_cta_closing.svg",
-          "title": "cta closing",
-          "desc": "cta closing"
-        }
-      ],
-      "pptx": "examples/ppt169_glassmorphism_demo/exports/glassmorphism_demo.pptx"
-    },
-    {
-      "id": "ppt169_sugar_rush_memphis",
-      "title": "Sugar Rush Memphis",
-      "description": "虚构音乐节年度手册 — Memphis 设计运动 + 流行流派 mash-up (2026-05 生成;2026-09 按当前规范适配表达并重新打包,幻灯片内容未重生成)",
-      "icon": "🎵",
-      "color": "#FF4488",
-      "style": "design",
-      "styleName": "Memphis / Pop",
-      "desc": "Fictional music festival annual book in the Memphis design movement's flat-graphic, hi-saturation style — geometric shapes, terrazzo, 80s typography. Generated in May 2026; in September 2026 the package was adapted to the current authoring rules (spec metadata, shipped icons, compressed images, re-export) without regenerating the slides.",
-      "tags": [
-        "Memphis Design",
-        "Music Festival",
-        "Pop"
-      ],
-      "isNew": false,
-      "folder": "ppt169_sugar_rush_memphis/svg_final",
-      "generatedAt": "2026-05-18",
-      "cover": "01_cover.svg",
-      "slides": [
-        {
-          "file": "01_cover.svg",
-          "title": "cover",
-          "desc": "cover"
-        },
-        {
-          "file": "02_what.svg",
-          "title": "what",
-          "desc": "what"
-        },
-        {
-          "file": "03_numbers.svg",
-          "title": "numbers",
-          "desc": "numbers"
-        },
-        {
-          "file": "04_principles.svg",
-          "title": "principles",
-          "desc": "principles"
-        },
-        {
-          "file": "05_who.svg",
-          "title": "who",
-          "desc": "who"
-        },
-        {
-          "file": "06_headliners.svg",
-          "title": "headliners",
-          "desc": "headliners"
-        },
-        {
-          "file": "07_flavors.svg",
-          "title": "flavors",
-          "desc": "flavors"
-        },
-        {
-          "file": "08_where.svg",
-          "title": "where",
-          "desc": "where"
-        },
-        {
-          "file": "09_stages.svg",
-          "title": "stages",
-          "desc": "stages"
-        },
-        {
-          "file": "10_schedule.svg",
-          "title": "schedule",
-          "desc": "schedule"
-        },
-        {
-          "file": "11_vibes.svg",
-          "title": "vibes",
-          "desc": "vibes"
-        },
-        {
-          "file": "12_beyond.svg",
-          "title": "beyond",
-          "desc": "beyond"
-        },
-        {
-          "file": "13_tickets.svg",
-          "title": "tickets",
-          "desc": "tickets"
-        },
-        {
-          "file": "14_closing.svg",
-          "title": "closing",
-          "desc": "closing"
-        }
-      ],
-      "pptx": "examples/ppt169_sugar_rush_memphis/exports/sugar_rush_memphis.pptx"
     },
     {
       "id": "ppt169_indie_bookstore_zine_guide",
