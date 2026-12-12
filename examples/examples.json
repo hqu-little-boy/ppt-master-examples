@@ -1,12 +1,684 @@
 {
   "version": 1,
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "stats": {
     "examples": 67,
     "pages": 880,
     "templates": 67
   },
+  "benchmarks": {
+    "pritzker_2026": {
+      "id": "pritzker_2026",
+      "title": "2026 Pritzker Laureates · Model Benchmark",
+      "titleZh": "2026 普利兹克奖大师季 · 多模型评测",
+      "description": "Same source URL and same high-bar zero-interaction brief (real photography, speaker notes, restrained motion; no palette, slide-count, or layout hints, and zero manual confirmation) for apples-to-apples comparison across AI models and runtimes.",
+      "descriptionZh": "同一篇源文章链接、同一句高标准零交互提示词（统一场景定位、善用实景图并配齐讲稿与克制动效，但不限定页数、配色与具体版式，且全程免人工确认），用于横向对比不同 AI 模型与运行时的真实表现。",
+      "sourceUrl": "https://mp.weixin.qq.com/s/_ahpUeyo-L7tc9fSpT9-qw",
+      "sourceTitle": "2026 Pritzker Laureates Season: 8 New Works (Phoenix Space)",
+      "sourceTitleZh": "2026“普利兹克奖大师季”：8座新作，8种深耕（凤凰空间）",
+      "prompts": {
+        "default": {
+          "label": "Default Full Pipeline (Explicit Delegation)",
+          "labelZh": "Default 完整赛道（显式委托免确认）",
+          "text": "请根据 https://mp.weixin.qq.com/s/_ahpUeyo-L7tc9fSpT9-qw 制作一份用于建筑美学专题分享、并适合会后留存查阅的高水准 PPT。请充分提炼原文内容并善用原文实景图片，配齐演讲稿与克制的动画过渡，走完整流程；所有确认环节全权委托你自行决定，不要启动确认页面也不要中途停下来等我确认，直接完成并导出最终 PPTX。"
+        },
+        "quick": {
+          "label": "Quick Direct Pipeline",
+          "labelZh": "Quick 直出赛道",
+          "text": "请根据 https://mp.weixin.qq.com/s/_ahpUeyo-L7tc9fSpT9-qw 快速制作一份用于建筑美学专题分享的高水准 PPT，善用原文实景图片并配齐演讲稿与过渡动画，直接导出最终 PPTX。"
+        }
+      }
+    }
+  },
   "projects": [
+    {
+      "id": "ppt169_dujiangyan_zh_sparse",
+      "title": "都江堰：一座还在上班的两千岁工程",
+      "description": "活体水工蓝图·科普工程讲解 14 页（Agent：Antigravity，Gemini 4 Neon XHigh；默认三阶段流程；严格零 AI 生图，复用 2 幅核验实拍航拍/水景及完整 CC BY-SA 署名，16 枚 tabler-outline 图标）— 完整保留深蓝水工图纸底（#0B1B2E）× 蓝图青线（#4A90C2）× 单一琥珀焦标（#E8A33D）与每页右下角 DWG-01..14 制图标题栏，从成都平原 273 米落差涝旱矛盾切入，依次拆解鱼嘴四六分水、飞沙堰弯道环流排沙、宝瓶口天然岩壁节制闸，合拢洪峰三道工序、六字治水口诀与宋代岁修制度，最后以 2025 年 1,164.7 万亩灌区与双世界遗产收束；升级 2 组 0.0 px 精校原生 PowerPoint 图表（P05 枯水/洪水四六分水堆叠条形图、P11 100→1,164.7 万亩两千年灌溉里程碑折线图）、2 组原生蓝图语义表（P04 三大工程总账、P12 灌区干支渠与 18 座水库台账）、56 枚 Office 预设工程图元、9 处原生超链接（P02 4 处目录跳转 + P13/P14 UNESCO #1001 等 5 条官方外链）、5 组跨页 Morph（连续五页河道蓝图链 + 英雄数字锚点）、5 处退暗与 4 组点击触发器（P05 枯水/洪水工况切换、P09 深淘滩/低作堰机理展开）、14 页中文讲稿及标准/原生图表表格双版 PPTX",
+      "icon": "🌊",
+      "color": "#0B1B2E",
+      "style": "culture",
+      "styleName": "Hydraulic Blueprint · 工程图纸科普",
+      "desc": "A fourteen-page Simplified Chinese hydraulic-blueprint explainer on China's 2,280-year-old Dujiangyan irrigation system — rebuilt by Agent: Antigravity (Gemini 4 Neon XHigh) on the Default 3-stage route with strictly zero AI image generation (reusing 2 verified real photographs with inline CC BY-SA 4.0 credit and 16 synced tabler-outline icons). Preserves the calm engineering-drawing identity (deep hydraulic navy #0B1B2E, blueprint cyan linework #4A90C2, single warm amber focal accent #E8A33D, floodwater teal #7FD1C3, DWG-01..14 drawing title blocks), walking from the 273 m Chengdu Plain elevation paradox through Yuzui's automatic 60/40 split, Feishayan's bend-flow sediment spillway, Baopingkou's 20 m rock-cut inlet, flood-pulse sequencing, Li Bing's six-character maxim, annual maintenance institutionalization, and today's 11.647-million-mu service. Adds 2 native PowerPoint charts verified at 0.0 px drift (P05 dry/flood 60/40 stacked horizontal bar; P11 2,280-year irrigation-area milestone line chart with PowerPoint-valid above labels), 2 native blueprint semantic tables (P04 3-subsystem ledger; P12 canal & 18-reservoir operational ledger), 56 Office preset shapes, 9 native hyperlinks (4 agenda slide jumps + 5 official external archives including UNESCO #1001), 5 deterministic cross-slide Morph transitions (5-slide continuous river-channel chain + hero-figure anchor), 5 dim highlights, 4 click-to-inspect triggers (P05 seasonal flow flip; P09 deep-dredge / low-weir physics), Chinese speaker notes, and dual standard and native-chart/table PPTX exports.",
+      "tags": [
+        "Culture",
+        "Engineering",
+        "Blueprint",
+        "Chinese",
+        "Antigravity",
+        "Gemini 4 Neon",
+        "Default Route",
+        "Real Photography",
+        "Native Charts",
+        "Native Tables",
+        "Hyperlinks",
+        "Morph",
+        "Full Motion"
+      ],
+      "isNew": true,
+      "folder": "ppt169_dujiangyan_zh_sparse/svg_final",
+      "generatedAt": "2026-12-12",
+      "cover": "01_cover.svg",
+      "pptx": "examples/ppt169_dujiangyan_zh_sparse/exports/ppt169_dujiangyan_zh_sparse.pptx",
+      "pptxNative": "examples/ppt169_dujiangyan_zh_sparse/exports/ppt169_dujiangyan_zh_sparse_native_charts_tables.pptx",
+      "sourceUrl": "https://whc.unesco.org/en/list/1001/",
+      "sourceLabel": "Archive: UNESCO #1001",
+      "sourceLabelZh": "世界遗产：UNESCO #1001",
+      "sourceTitle": "UNESCO World Heritage Centre — Mount Qingcheng and the Dujiangyan Irrigation System",
+      "sourceTitleZh": "联合国教科文组织世界遗产中心 — 青城山与都江堰水利工程（#1001）",
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "cover",
+          "desc": "DWG-01 封面：都江堰——公元前 256 年至今仍在配水的两千岁工程"
+        },
+        {
+          "file": "02_agenda.svg",
+          "title": "agenda",
+          "desc": "DWG-02 目录：本讲四段路（右侧页码支持放映点击跳转）"
+        },
+        {
+          "file": "03_problem.svg",
+          "title": "problem",
+          "desc": "DWG-03 问题：273 米落差与玉垒山阻隔造成成都平原涝旱并存"
+        },
+        {
+          "file": "04_overview.svg",
+          "title": "overview",
+          "desc": "DWG-04 总图：分水—排沙—引水三件一套与原生三大工程总账表"
+        },
+        {
+          "file": "05_yuzui.svg",
+          "title": "yuzui",
+          "desc": "DWG-05 鱼嘴：四六分水原生堆叠条形图 + 冬春/夏秋工况点击检视"
+        },
+        {
+          "file": "06_feishayan.svg",
+          "title": "feishayan",
+          "desc": "DWG-06 飞沙堰：弯道环流排沙与 240 米宽 / 高出河床 2 米标尺"
+        },
+        {
+          "file": "07_baopingkou.svg",
+          "title": "baopingkou",
+          "desc": "DWG-07 宝瓶口：20 米天然岩石节制闸与左岸水则二十四划"
+        },
+        {
+          "file": "08_sequence.svg",
+          "title": "sequence",
+          "desc": "DWG-08 合拢：一次洪峰里三件工程的自动消峰三道工序"
+        },
+        {
+          "file": "09_maxim.svg",
+          "title": "maxim",
+          "desc": "DWG-09 口诀：深淘滩、低作堰六字口诀与双水工机理点击展开"
+        },
+        {
+          "file": "10_annual_repair.svg",
+          "title": "annual repair",
+          "desc": "DWG-10 岁修：宋代定制→1936→1974→2002 接力加固与 2008 震检"
+        },
+        {
+          "file": "11_area_growth.svg",
+          "title": "area growth",
+          "desc": "DWG-11 成长：100→1,164.7 万亩两千年灌溉里程碑原生折线图"
+        },
+        {
+          "file": "12_today.svg",
+          "title": "today",
+          "desc": "DWG-12 今天：8 市 41 县 / 3,142 万人与原生干支渠/水库台账表"
+        },
+        {
+          "file": "13_heritage.svg",
+          "title": "heritage",
+          "desc": "DWG-13 遗产：2000 世界文化遗产 + 2018 世界灌溉工程遗产（含外链）"
+        },
+        {
+          "file": "14_closing.svg",
+          "title": "closing",
+          "desc": "DWG-14 收束：顺应水势＋年度制度化维护（附 3 条官方档案直达）"
+        }
+      ]
+    },
+    {
+      "id": "ppt169_nev_export_bilingual_zh_en",
+      "title": "中国新能源汽车出海 2025 / China's NEV Exports 2025",
+      "description": "双语行业公报简报 15 页（Agent：Antigravity，Gemini 4 Neon XHigh；默认三阶段流程；全卷 15 页中英上下成对排版；复用 3 幅《经济学人》风扁平编辑插画、零新增 AI 生图，20 枚 chunk-filled 图标）— 保留高对比公报纸白（#FFFFFF）× 深海蓝（#0E3A66）× 焦橙（#D4541E）× 海外青（#2E7D8F）硬栅格美学与中汽协 CAAM 主口径 / 乘联分会 CPCA 并列标注纪律；全面升级 4 组 0.00 px 精校原生 PowerPoint 图表（P04 709.8 万出口构成环形图、P05 2022–2025 四年翻倍柱图、P07 墨/俄/阿联酋前三目的国条形图、P12 美 301 100% 与欧盟六档反补贴综合关税条形图）、3 组原生双语语义表（P06 双口径四维对照、P08 前五车企实绩、P10 泰/巴/匈/西四大海外基地矩阵）、54 枚 Office 预设公报图元、4 条官方信源超链接（中汽协/发改委/欧盟反补贴/美国 301）、6 组跨页 Morph、2 处退暗与 5 组交互点击触发器（P13 关税 vs 价格承诺对比、P14 2026 三大战略观察点）、15 页中英双语讲稿及标准/原生图表表格双版 PPTX",
+      "icon": "🚢",
+      "color": "#0E3A66",
+      "style": "business",
+      "styleName": "Bilingual Gazette · 双语行业公报",
+      "desc": "A fifteen-page Chinese–English bilingual industry briefing on China's 2025 new-energy-vehicle exports — rebuilt by Agent: Antigravity (Gemini 4 Neon XHigh) on the Default 3-stage route with zero new AI image generation (reusing 3 Economist-style flat editorial illustrations and 20 synced chunk-filled icons). Preserves the crisp publication-white Bilingual Gazette identity (#FFFFFF, maritime navy #0E3A66, signal orange #D4541E, overseas teal #2E7D8F, stacked Chinese-over-English pairs with Cambria lining figures, strict CAAM primary vs. CPCA parallel statistical calibres). Showcases 4 distinct native PowerPoint charts verified at 0.00 px drift (P04 7.098M total export-mix doughnut; P05 2022–2025 4-year step column chart reaching 2.615M NEVs; P07 top-3 destination markets bar chart; P12 US Section 301 100% & EU six-tier combined EV duties bar chart), 3 native bilingual semantic tables (P06 CAAM vs. CPCA calibre comparison; P08 top-5 OEM exporters; P10 Rayong/Camaçari/Szeged/Barcelona overseas plants matrix), 54 Office preset shapes, 4 clickable primary-source hyperlinks on P15, 6 deterministic cross-slide Morph transitions, 2 dim highlights, 7 focal emphasis effects, 5 interactive click-to-inspect triggers (P13 Tariff vs. Minimum Import Price; P14 three 2026 strategic watchpoints), full Chinese + English bilingual speaker notes, and dual standard and native-chart/table PPTX exports.",
+      "tags": [
+        "Business",
+        "Bilingual",
+        "Automotive",
+        "Chinese",
+        "English",
+        "Antigravity",
+        "Gemini 4 Neon",
+        "Default Route",
+        "Native Charts",
+        "Native Tables",
+        "Hyperlinks",
+        "Morph",
+        "Full Motion"
+      ],
+      "isNew": true,
+      "folder": "ppt169_nev_export_bilingual_zh_en/svg_final",
+      "generatedAt": "2026-12-12",
+      "cover": "01_cover.svg",
+      "pptx": "examples/ppt169_nev_export_bilingual_zh_en/exports/ppt169_nev_export_bilingual_zh_en.pptx",
+      "pptxNative": "examples/ppt169_nev_export_bilingual_zh_en/exports/ppt169_nev_export_bilingual_zh_en_native_charts_tables.pptx",
+      "sourceUrl": "https://auto.cctv.cn/2026/01/16/ARTIfn04w0RFImDnVhh4O9Q0260116.shtml",
+      "sourceLabel": "Source: CAAM 2025",
+      "sourceLabelZh": "主口径来源：中汽协 2025",
+      "sourceTitle": "CAAM 2025 China Automobile & NEV Export Statistics (Jan 2026)",
+      "sourceTitleZh": "中国汽车工业协会 2025 年汽车与新能源出口统计发布（2026-01）",
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "cover",
+          "desc": "封面：中国新能源汽车出海 2025 / China's NEV Exports 2025"
+        },
+        {
+          "file": "02_agenda.svg",
+          "title": "agenda",
+          "desc": "目录：规模与口径 → 市场与企业 → 本地化 → 壁垒与展望（四部分）"
+        },
+        {
+          "file": "03_calibres.svg",
+          "title": "calibres",
+          "desc": "先说口径：中汽协 CAAM 261.5 万辆主口径与乘联分会 CPCA 343 万辆并列"
+        },
+        {
+          "file": "04_volumes.svg",
+          "title": "volumes",
+          "desc": "总量 709.8 万辆构成原生环形图：新能源 261.5 万辆（+103.7%）贡献全部增量"
+        },
+        {
+          "file": "05_four_year_step.svg",
+          "title": "four year step",
+          "desc": "2022–2025 中汽协新能源出口四年两级台阶原生柱图（67.9→261.5 万辆）"
+        },
+        {
+          "file": "06_two_calibres.svg",
+          "title": "two calibres",
+          "desc": "CAAM vs CPCA 四维口径差异原生双语对照表与 1.6 万美元整车均价"
+        },
+        {
+          "file": "07_destinations.svg",
+          "title": "destinations",
+          "desc": "第一目的国换成了墨西哥：墨 62.52 / 俄 58.27 / 阿联酋 57.2 万辆原生条形图"
+        },
+        {
+          "file": "08_exporters.svg",
+          "title": "exporters",
+          "desc": "量第一（奇瑞 134.4 万）与增速第一（比亚迪 +145%）前五车企原生表"
+        },
+        {
+          "file": "09_localization.svg",
+          "title": "localization",
+          "desc": "增长方式切换：从纯出口整车转向当地生产与当地网络三阶路径"
+        },
+        {
+          "file": "10_overseas_plants.svg",
+          "title": "overseas plants",
+          "desc": "泰罗勇、巴卡马萨里、匈塞格德、西巴塞罗那四大海外基地原生矩阵表"
+        },
+        {
+          "file": "11_charging_network.svg",
+          "title": "charging network",
+          "desc": "6,000 座海外闪充站规划（欧 3k / 美 2k / 亚太 1k）与基建审批挑战"
+        },
+        {
+          "file": "12_tariff_walls.svg",
+          "title": "tariff walls",
+          "desc": "美国 301（100%）与欧盟六档叠加反补贴税（最高 45.3%）原生条形图"
+        },
+        {
+          "file": "13_price_undertaking.svg",
+          "title": "price undertaking",
+          "desc": "中欧最低进口价（MIP）框架与关税路径双模式点击对比（未生效边界标注）"
+        },
+        {
+          "file": "14_outlook.svg",
+          "title": "outlook",
+          "desc": "2026（740–800 万）与 2030（1,000 万）展望 + 三大战略观察点点击展开"
+        },
+        {
+          "file": "15_takeaway.svg",
+          "title": "takeaway",
+          "desc": "下一阶段比产能、网络与规则适配（附 4 条中/美/欧一手信源超链接）"
+        }
+      ]
+    },
+    {
+      "id": "ppt169_container_shipping_editorial",
+      "title": "集装箱如何改变世界",
+      "description": "满幅照片编辑图版商业史读书会 12 页（Agent：Antigravity，Gemini 4 Neon XHigh；默认三阶段流程 + 严格挂载内置 editorial_bleed 结构化 Layout 模板，完整保留 1 母版 / 10 版式 / 39 占位符；复用 15 幅港口纪实影像、零新增 AI 生图）— 保留深蓝黑港夜底色（#0B1220）× 集装箱橙单一焦点（#E2761C）与多停靠点方向性暗幕的杂志图版质感，从 1956 年 4 月 26 日 Ideal X 58 个铝箱启航，层层展开散杂货瓶颈、ISO 668/1161 标准化三要素、越战回程与亚洲出口干线、+248% / +517% 贸易实证到当代 24,346 TEU 巨轮；升级 2 组 0.0 px 精校原生 PowerPoint 水平条形图（P04 1956 $5.83 vs $0.16 单吨装卸成本断崖、P10 Bernhofen 2016 15 年累计贸易效应 517% vs 258% vs 101% vs 60%）、1 组原生深海蓝细线对比语义表（P06 四维体制对照）、33 枚 Office 预设几何图元、3 条官方文献超链接（JIE 2016 / ISO 668 / UNCTAD 2024）、6 段跨页 Morph（chapter-rail）、2 处退暗与 P12 三枚读书会现场讨论点击触发器、12 页中文讲稿及结构化标准/原生图表表格双版 PPTX",
+      "icon": "🚢",
+      "color": "#0B1220",
+      "style": "business",
+      "styleName": "Editorial Bleed · 港口夜色杂志图版",
+      "desc": "A twelve-page Simplified Chinese full-bleed photo-editorial book-club narrative on how the standardized shipping container reshaped global trade — rebuilt by Agent: Antigravity (Gemini 4 Neon XHigh) on the Default 3-stage route with the bundled editorial_bleed structured Layout template installed under strict adherence (1 master / 10 slide layouts / 39 placeholders) and zero new AI image generation (reusing all 15 curated documentary harbor photographs). Preserves the National Geographic–inspired night-port editorial identity (deep harbor navy #0B1220, steel blue #4A86B4, single container-orange focal accent #E2761C, crisp white type over multi-stop directional scrims). Adds 2 native horizontal bar charts verified at 0.0 px drift (P04 1956 breakbulk $5.83/ton vs. Ideal X $0.16/ton loading cost collapse; P10 Bernhofen et al. 2016 15-year cumulative bilateral trade ATE: 517% vs. 258% vs. 101% vs. 60%), 1 native dark-hairline semantic table (P06 1956 breakbulk vs. ISO system), 33 Office preset shapes, 3 verified archival hyperlinks (JIE 2016, ISO 668:2020, UNCTAD 2024), 6 deterministic cross-slide Morph transitions on the Slide-local chapter-rail, 2 dim after-effects, 2 hero-number emphasis effects, 3 interactive book-club click-to-reveal discussion probes on P12, Chinese speaker notes, and dual structured standard and native-chart/table PPTX exports.",
+      "tags": [
+        "Business",
+        "History",
+        "Chinese",
+        "Antigravity",
+        "Gemini 4 Neon",
+        "Default Route",
+        "Layout Template",
+        "Structured PPTX",
+        "Native Charts",
+        "Native Tables",
+        "Hyperlinks",
+        "Morph",
+        "Full Motion"
+      ],
+      "isNew": true,
+      "folder": "ppt169_container_shipping_editorial/svg_final",
+      "generatedAt": "2026-12-12",
+      "cover": "01_cover.svg",
+      "pptx": "examples/ppt169_container_shipping_editorial/exports/ppt169_container_shipping_editorial.pptx",
+      "pptxNative": "examples/ppt169_container_shipping_editorial/exports/ppt169_container_shipping_editorial_native_charts_tables.pptx",
+      "sourceUrl": "https://www.iso.org/standard/76912.html",
+      "sourceLabel": "Standard: ISO 668",
+      "sourceLabelZh": "核心标准：ISO 668",
+      "sourceTitle": "ISO 668:2020 — Series 1 Freight Containers",
+      "sourceTitleZh": "ISO 668:2020 国际集装箱尺寸标准目录",
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "cover",
+          "desc": "封面：集装箱如何改变世界——1956 年 4 月 26 日 · 58 个铝箱 · 不到 8 小时"
+        },
+        {
+          "file": "02_chapter_one.svg",
+          "title": "chapter one",
+          "desc": "第一章·那一船：一艘油轮改装的船"
+        },
+        {
+          "file": "03_old_world.svg",
+          "title": "old world",
+          "desc": "旧世界瓶颈：1956 年装一吨散杂货 5.83 美元"
+        },
+        {
+          "file": "04_ideal_x.svg",
+          "title": "ideal x",
+          "desc": "那一船不到 8 小时与 1956 单吨装卸成本断崖（$5.83 vs $0.16 原生图）"
+        },
+        {
+          "file": "05_unquantifiable.svg",
+          "title": "unquantifiable",
+          "desc": "引语：集装箱对世界经济究竟有多重要，无法量化（十年后有人量化了）"
+        },
+        {
+          "file": "06_not_the_box.svg",
+          "title": "not the box",
+          "desc": "改变世界的不是铁盒子，而是所有人同意用同一个盒子（四维原生对照表）"
+        },
+        {
+          "file": "07_chapter_two.svg",
+          "title": "chapter two",
+          "desc": "第二章·让箱子通用：标准化是一次关于放弃的集体决定"
+        },
+        {
+          "file": "08_three_things.svg",
+          "title": "three things",
+          "desc": "让标准成立的三件事：ISO 668 尺寸、ISO 1161 免版税旋锁与 TEU 计量"
+        },
+        {
+          "file": "09_war_to_asia.svg",
+          "title": "war to asia",
+          "desc": "战争把箱子推到亚洲：美军补给去程与横滨回程空箱出口干线"
+        },
+        {
+          "file": "10_the_number.svg",
+          "title": "the number",
+          "desc": "当期 +248% 与 Bernhofen (2016) 15 年累计贸易效应原生条形图（+517%）"
+        },
+        {
+          "file": "11_cost_and_scale.svg",
+          "title": "cost and scale",
+          "desc": "代价与当代量级四格图版：纽约码头减半、伊丽莎白港、上海港 5,151 万 TEU 与巨轮"
+        },
+        {
+          "file": "12_next_box.svg",
+          "title": "next box",
+          "desc": "结语：下一个集装箱会是什么？（3 枚读书会点击讨论题 + 3 条权威超链接）"
+        }
+      ]
+    },
+    {
+      "id": "ppt43_fourier_transform_formulas_zh",
+      "title": "傅里叶变换：把信号拆成频率",
+      "description": "科学期刊 4:3 原生公式公开课讲义 15 页（Agent：Antigravity，Gemini 4 Neon XHigh；默认三阶段流程；4:3 画布 1024×768；复用封面波形图、零新增 AI 生图）— 保留高对比纸白讲义底（#FFFFFF）× 普鲁士墨蓝（#123B63）× 时域青碧（#2E7D7B）× 频域朱红（#C2452D）与浅灰公式带状区，从和弦听觉直觉一路推演至傅里叶级数、正交系数、方波频谱、连续变换对、经典变换表、三大性质与卷积定理、采样与 DFT、O(N²) vs FFT 复杂度悬崖、Cooley–Tukey 蝶形分治与 JPEG/MRI/Wi-Fi/音频四大应用；内置 58 处 PowerPoint 原生可编辑 OMML 数学公式（18 处块级 + 40 处行内）、2 组 0.0 px 精校原生图表（P05 方波奇次谐波谱、P12 DFT vs FFT 乘加次数对照）、2 组原生三线学术语义表（P08 五对经典变换对、P14 四领域工程应用矩阵）、51 枚 Office 预设图元、3 条权威学术超链接（Stanford EE261 / NIST DLMF §1.14 / Cooley & Tukey 1965）、5 组跨页 Morph、P12 朴素硬算退暗与 5 组点击展开交互触发器（P09 三大性质 + P13 奇偶子变换推导）、15 页中文公开课讲稿及标准/原生图表表格双版 PPTX",
+      "icon": "∫",
+      "color": "#123B63",
+      "style": "education",
+      "styleName": "Scientific Journal Handout (4:3)",
+      "desc": "A fifteen-slide Simplified Chinese 4:3 university lecture handout explaining the Fourier Transform from chord intuition to the Cooley–Tukey FFT — rebuilt by Agent: Antigravity (Gemini 4 Neon XHigh) on the Default 3-stage route with zero new AI image generation (reusing the textbook waveform cover graphic). Preserves the sharp-cornered scientific-journal white paper identity (#FFFFFF, pale #F2F4F7 formula bands with 3 px #123B63 accent bars, time-domain teal #2E7D7B, frequency-domain brick-red #C2452D, Cambria Math typography). Showcases 58 native PowerPoint editable OMML equations (18 display blocks + 40 inline expressions across P02–P15, including twiddle factor W_N^k and 8×8 2D DCT), 2 native charts verified at 0.0 px drift (P05 square-wave odd-harmonic amplitudes; P12 DFT O(N²) vs. FFT O(N log₂N) multiply-add counts), 2 native three-line academic semantic tables (P08 five classic transform pairs; P14 JPEG/MRI/Wi-Fi OFDM/Audio EQ engineering matrix), 51 Office preset shapes, 3 verified academic hyperlinks (Stanford EE261, NIST DLMF §1.14, Cooley & Tukey 1965), full-spectrum pedagogical motion (5 cross-slide Morph transitions, P12 brute-force dim highlight, 2 emphasis effects, and 5 click-to-inspect triggers for properties & FFT even/odd derivations), Chinese lecture notes, and dual standard and native-chart/table PPTX exports.",
+      "tags": [
+        "Education",
+        "Mathematics",
+        "Signal Processing",
+        "4:3",
+        "Chinese",
+        "Antigravity",
+        "Gemini 4 Neon",
+        "Default Route",
+        "Native Formulas",
+        "Native Charts",
+        "Native Tables",
+        "Hyperlinks",
+        "Morph",
+        "Full Motion"
+      ],
+      "isNew": true,
+      "folder": "ppt43_fourier_transform_formulas_zh/svg_final",
+      "generatedAt": "2026-12-12",
+      "cover": "01_cover.svg",
+      "pptx": "examples/ppt43_fourier_transform_formulas_zh/exports/ppt43_fourier_transform_formulas_zh.pptx",
+      "pptxNative": "examples/ppt43_fourier_transform_formulas_zh/exports/ppt43_fourier_transform_formulas_zh_native_charts_tables.pptx",
+      "sourceUrl": "https://dlmf.nist.gov/1.14",
+      "sourceLabel": "Reference: NIST DLMF §1.14",
+      "sourceLabelZh": "参考标准：NIST DLMF §1.14",
+      "sourceTitle": "NIST Digital Library of Mathematical Functions §1.14",
+      "sourceTitleZh": "NIST 数学函数数字图书馆 §1.14 积分变换手册",
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "cover",
+          "desc": "封面：傅里叶变换——把信号拆成频率（4:3 原生公式公开课）"
+        },
+        {
+          "file": "02_chord.svg",
+          "title": "chord",
+          "desc": "从耳朵开始：听到的一条波如何拆成三条单频正弦与叠加公式"
+        },
+        {
+          "file": "03_series_origin.svg",
+          "title": "series origin",
+          "desc": "1807→1811→1822：傅里叶级数源自热传导方程与三角级数展开"
+        },
+        {
+          "file": "04_coefficients.svg",
+          "title": "coefficients",
+          "desc": "正交积分筛出系数 aₙ、bₙ：先固定频率再做一次积分"
+        },
+        {
+          "file": "05_square_wave.svg",
+          "title": "square wave",
+          "desc": "一条方波的频率清单：前五个奇次谐波 1/k 原生柱图与展开式"
+        },
+        {
+          "file": "06_series_to_integral.svg",
+          "title": "series to integral",
+          "desc": "周期越长频率越密：T→2T→4T 离散谱线过渡到连续频谱"
+        },
+        {
+          "file": "07_transform_pair.svg",
+          "title": "transform pair",
+          "desc": "连续傅里叶正逆变换对：可逆字典双向互译（NIST §1.14 约定）"
+        },
+        {
+          "file": "08_transform_pairs_table.svg",
+          "title": "transform pairs table",
+          "desc": "五对经典变换对原生三线语义表与高斯自对偶公式带"
+        },
+        {
+          "file": "09_properties.svg",
+          "title": "properties",
+          "desc": "线性性、时移与调制三大性质（3 枚点击展开工程直觉触发器）"
+        },
+        {
+          "file": "10_convolution.svg",
+          "title": "convolution",
+          "desc": "卷积定理：时域卷积 ↔ 频域逐点相乘与三步滤波流程"
+        },
+        {
+          "file": "11_dft.svg",
+          "title": "dft",
+          "desc": "采样定理（Shannon 1949）与计算机实际运行的 N 点 DFT 有限求和"
+        },
+        {
+          "file": "12_cost.svg",
+          "title": "cost",
+          "desc": "复杂度悬崖：O(N²) 与 FFT O(N log₂N) 乘加次数原生对比图（理论运算量约差 102 倍）"
+        },
+        {
+          "file": "13_cooley_tukey.svg",
+          "title": "cooley tukey",
+          "desc": "Cooley–Tukey 基-2 蝶形分治与奇偶子变换 E[k]/O[k] 点击展开推导"
+        },
+        {
+          "file": "14_applications.svg",
+          "title": "applications",
+          "desc": "JPEG、MRI、Wi-Fi OFDM 与音频均衡四领域原生语义表 + 二维 DCT"
+        },
+        {
+          "file": "15_closing.svg",
+          "title": "closing",
+          "desc": "收束三句话与 Stanford EE261 / NIST DLMF / Cooley & Tukey 原文直达"
+        }
+      ]
+    },
+    {
+      "id": "ppt169_sanxingdui_kiosk_zh",
+      "title": "三星堆博物馆自助导览",
+      "description": "青铜夜展·博物馆触摸屏自助导览 16 页（Agent：Antigravity，Gemini 4 Neon XHigh；默认三阶段流程；严格零 AI 生图，复用 5 幅真实馆藏实拍及完整溯源，28 枚 tabler-outline 线性图标）— 完整保留近黑墨绿（#0E1512）× 黄金可点焦标（#C9A227）× 青铜锈青的暗场标牌美学与全卷恒定底部触控导航条，严守多口径冲突逐页注明来源与年份的博物馆事实纪律；共内置 93 处原生可点击超链接（88 处页内触控跳转 + 5 条官网/试运行公告/碳十四测年/禁止出境目录权威外链，0 断链），升级 2 组 0.0 px 精校原生水平条形图（P12 五号坑金面具 vs 金杖克重对照、P15 五件重器厘米尺度对照）、3 组原生暗场语义表（P04 1986 vs 新六坑测年表、P15 七件重点文物速查台账、P16 参观实务表）、65 枚 Office 预设触控图元、全谱系触控动效（7 组跨页 Morph、4 处阶段退暗 dim、5 处焦标强调与 P08/P09/P10/P11/P14 5 处「点击展开：考古看点」交互触发器）、16 页中文讲解参考备注及标准/原生图表表格双版 PPTX",
+      "icon": "🏺",
+      "color": "#0E1512",
+      "style": "culture",
+      "styleName": "Bronze & Gold Dark Kiosk · 青铜金线暗场导览",
+      "desc": "A sixteen-page Simplified Chinese self-guided museum touchscreen kiosk for the Sanxingdui Museum New Hall — rebuilt by Agent: Antigravity (Gemini 4 Neon XHigh) on the Default 3-stage route with strictly zero AI image generation (reusing 5 verified museum photographs with full provenance and 28 synced tabler-outline icons). Preserves the solemn bronze-obsidian (#0E1512) and burnished-gold (#C9A227) dark-gallery signage aesthetic, persistent bottom touch navigation bar, and strict museum source-ledger discipline (explicitly disclosing conflicting published figures with source and year). Features 93 clickable native hyperlinks (88 same-deck touch-jump anchors across halls, artifact directory, and bottom nav + 5 verified external links to sxd.cn and official notices, zero broken links), 2 native horizontal bar charts verified at 0.0 px drift (P12 gold-mask vs. gold-scepter weight comparison; P15 five-artifact centimeter scale comparison), 3 native semantic tables (P04 K1–K2 vs. K3–K8 & C-14 dating, P15 7-artifact quick-reference ledger, P16 visitor practical info), 65 Office preset shapes, full-spectrum interactive motion (7 deterministic cross-slide Morph transitions, 4 dim after-effects, 5 focal emphasis effects, and 5 click-to-inspect curator-insight triggers across key artifact slides), Chinese docent notes, and dual standard and native-chart/table PPTX exports.",
+      "tags": [
+        "Culture",
+        "Museum",
+        "Kiosk",
+        "Chinese",
+        "Antigravity",
+        "Gemini 4 Neon",
+        "Default Route",
+        "Hyperlinks",
+        "Real Photography",
+        "Native Charts",
+        "Native Tables",
+        "Morph",
+        "Full Motion"
+      ],
+      "isNew": true,
+      "folder": "ppt169_sanxingdui_kiosk_zh/svg_final",
+      "generatedAt": "2026-12-12",
+      "cover": "01_menu.svg",
+      "pptx": "examples/ppt169_sanxingdui_kiosk_zh/exports/ppt169_sanxingdui_kiosk_zh.pptx",
+      "pptxNative": "examples/ppt169_sanxingdui_kiosk_zh/exports/ppt169_sanxingdui_kiosk_zh_native_charts_tables.pptx",
+      "sourceUrl": "https://www.sxd.cn/",
+      "sourceLabel": "Official: Sanxingdui Museum",
+      "sourceLabelZh": "官方网站：三星堆博物馆",
+      "sourceTitle": "Sanxingdui Museum Official Portal (sxd.cn)",
+      "sourceTitleZh": "三星堆博物馆官方网站（sxd.cn）",
+      "slides": [
+        {
+          "file": "01_menu.svg",
+          "title": "menu",
+          "desc": "首页触控菜单：三大展区、速查表与参观信息直达入口"
+        },
+        {
+          "file": "02_chapter_century.svg",
+          "title": "chapter century",
+          "desc": "第一展区·世纪逐梦：三单元递进与两页直达卡片"
+        },
+        {
+          "file": "03_discovery_timeline.svg",
+          "title": "discovery timeline",
+          "desc": "百年发现：1929→1934→1986→2019–2022 四节点时间线"
+        },
+        {
+          "file": "04_pits_and_dating.svg",
+          "title": "pits and dating",
+          "desc": "八座祭祀坑与碳十四测年（公元前 1131—前 1012 年）原生对照表"
+        },
+        {
+          "file": "05_chapter_capital.svg",
+          "title": "chapter capital",
+          "desc": "第二展区·巍然王都：七单元概览与内容直达"
+        },
+        {
+          "file": "06_capital_city.svg",
+          "title": "capital city",
+          "desc": "12 平方公里古蜀都城与黄金、玉器、青铜三门手艺直达"
+        },
+        {
+          "file": "07_artifact_index.svg",
+          "title": "artifact index",
+          "desc": "第三展区·天地人神：七件重点文物与速查表触控目录"
+        },
+        {
+          "file": "08_standing_figure.svg",
+          "title": "standing figure",
+          "desc": "青铜大立人像：双口径尺寸对照与点击展开考古看点"
+        },
+        {
+          "file": "09_sacred_tree.svg",
+          "title": "sacred tree",
+          "desc": "一号青铜神树：通高 396 厘米、8 年复原与点击看点"
+        },
+        {
+          "file": "10_protruding_mask.svg",
+          "title": "protruding mask",
+          "desc": "青铜纵目面具：两耳间距 138 厘米口径辨析与点击看点"
+        },
+        {
+          "file": "11_gold_scepter.svg",
+          "title": "gold scepter",
+          "desc": "金杖：1.42 米双重量口径与两种学界读法点击展开"
+        },
+        {
+          "file": "12_gold_mask.svg",
+          "title": "gold mask",
+          "desc": "五号坑黄金面具残件（280 克）与克重横向对比原生条形图"
+        },
+        {
+          "file": "13_large_mask.svg",
+          "title": "large mask",
+          "desc": "青铜大面具：通宽 131 厘米、重 131 斤三维度碑牌"
+        },
+        {
+          "file": "14_grid_vessel.svg",
+          "title": "grid vessel",
+          "desc": "龟背形网格状器：双层结构剖视示意与点击看点"
+        },
+        {
+          "file": "15_quick_table.svg",
+          "title": "quick table",
+          "desc": "七件重点文物速查原生表 + 五件重器厘米尺度对比原生图"
+        },
+        {
+          "file": "16_visit_info.svg",
+          "title": "visit info",
+          "desc": "参观实务原生表与三星堆博物馆官方网站（sxd.cn）外链"
+        }
+      ]
+    },
+    {
+      "id": "ppt169_goldberg_variations",
+      "title": "哥德堡变奏曲：一座对称的建筑",
+      "description": "铜版纸上的建筑·零乐理巴赫结构导赏 12 页（Agent：Antigravity，Gemini 4 Neon XHigh；默认三阶段流程；零新增 AI 生图，复用公有领域巴赫像、1741 初版扉页与 2 幅铜版蚀刻插图）— 完整保留奶油纸面（#F4EFE4）× 深墨色线稿 × 暗红卡农批注 × 灰蓝 g 小调标记与五线谱/拱形贯穿母题，严守不写未核验古尔德录音时长的考据纪律；系统拆解 1+30+1=32 拱形全景、10 组三首循环、1→9 卡农音程阶梯、三度卡农双声部追逐、32 小节低音线地基、第 16 首法国序曲中轴与三处小调阴影、第 30 首集腔曲与咏叹调原样再现；升级 2 组 0.0 px 精校原生 PowerPoint 图表（P05 1→9 九首卡农音程阶梯柱图、P07 开头八音下行低音轮廓折线图）、2 组原生铜版细线语义表（P10 古尔德 1955 vs 1981 考据对照表、P11 零乐理导赏速查表）、39 枚 Office 预设乐谱括弧/拱顶图元、3 条权威公开档案超链接（IMSLP 总谱、莱比锡巴赫档案馆、美国国会图书馆）、全谱系音乐原生动效（4 组跨页 Morph、谱面左至右擦除、P08 前半退暗 dim 与 P06/P11 5 组声部演练/听法点击触发器）、12 页中文导赏讲稿及标准/原生图表表格双版 PPTX",
+      "icon": "🎼",
+      "color": "#9E2A2B",
+      "style": "education",
+      "styleName": "Copperplate Engraving · 铜版纸上的建筑",
+      "desc": "A twelve-page Simplified Chinese listening guide unveiling the symmetrical architecture of J. S. Bach's Goldberg Variations (BWV 988) for audiences with zero music theory — rebuilt by Agent: Antigravity (Gemini 4 Neon XHigh) on the Default 3-stage route with zero new AI image generation (reusing Wikimedia public-domain Haussmann portrait & 1741 Clavier-Übung IV title page plus 2 copperplate engraving illustrations). Preserves the quiet, manuscript-grade copperplate identity (warm cream paper #F4EFE4, deep engraving ink #1F2A36, baroque vermilion #9E2A2B for Canons, slate-blue #4F6A80 strictly for the three g-minor variations, recurring 5-line staves & arches) and omits unverified Gould recording durations out of scholarly rigor. Adds 2 native PowerPoint charts verified at 0.0 px drift (P05 9-Canon interval staircase column chart climbing 1→9 with g-minor highlights; P07 opening 8-note G-major descending bass contour line chart), 2 native copperplate semantic tables (P10 verifiable Glenn Gould 1955 vs. 1981 comparison; P11 zero-theory listening ledger), 39 Office preset musical/architectural shapes, 3 clickable archive hyperlinks (IMSLP BWV 988 score, Bach-Archiv Leipzig, Library of Congress National Recording Registry essay), full-spectrum musical motion (4 deterministic cross-slide Morph pairs, left-to-right score wipes, P08 first-half dim highlight, and 5 click-to-inspect triggers for 3-voice canon layers & listening routes), Chinese listening-guide notes, and dual standard and native-chart/table PPTX exports.",
+      "tags": [
+        "Education",
+        "Music",
+        "Chinese",
+        "Antigravity",
+        "Gemini 4 Neon",
+        "Default Route",
+        "Copperplate",
+        "Native Charts",
+        "Native Tables",
+        "Hyperlinks",
+        "Morph",
+        "Full Motion"
+      ],
+      "isNew": true,
+      "folder": "ppt169_goldberg_variations/svg_final",
+      "generatedAt": "2026-12-12",
+      "cover": "01_cover.svg",
+      "pptx": "examples/ppt169_goldberg_variations/exports/ppt169_goldberg_variations.pptx",
+      "pptxNative": "examples/ppt169_goldberg_variations/exports/ppt169_goldberg_variations_native_charts_tables.pptx",
+      "sourceUrl": "https://imslp.org/wiki/Goldberg_Variations,_BWV_988_%28Bach,_Johann_Sebastian%29",
+      "sourceLabel": "Score: IMSLP BWV 988",
+      "sourceLabelZh": "公开总谱：IMSLP BWV 988",
+      "sourceTitle": "IMSLP — Goldberg Variations, BWV 988 (1741 Original Print)",
+      "sourceTitleZh": "IMSLP — 《哥德堡变奏曲》BWV 988 公开总谱与 1741 初版影印",
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "cover",
+          "desc": "封面：哥德堡变奏曲——一座对称的建筑（BWV 988 · 1741）"
+        },
+        {
+          "file": "02_origin.svg",
+          "title": "origin",
+          "desc": "1741 年：一部写给双键盘羽管键琴的练习曲与书名由来考辨"
+        },
+        {
+          "file": "03_architecture.svg",
+          "title": "architecture",
+          "desc": "全景：1 + 30 + 1 = 32 段对称拱形建筑"
+        },
+        {
+          "file": "04_groups_of_three.svg",
+          "title": "groups of three",
+          "desc": "每三首一组：10×3 变奏循环矩阵与第 30 首集腔曲例外"
+        },
+        {
+          "file": "05_canon_stairs.svg",
+          "title": "canon stairs",
+          "desc": "卡农的音程：从同度升到九度（1→9 原生柱状阶梯图）"
+        },
+        {
+          "file": "06_canon_zoom.svg",
+          "title": "canon zoom",
+          "desc": "放大一级：三度卡农双声部追逐与三枚点击声部演示"
+        },
+        {
+          "file": "07_bass_line.svg",
+          "title": "bass line",
+          "desc": "地基：开头八音下行轮廓原生折线图与 32 小节和声地图"
+        },
+        {
+          "file": "08_turning_point.svg",
+          "title": "turning point",
+          "desc": "第 16 首法国序曲翻开后半与三首 g 小调阴影"
+        },
+        {
+          "file": "09_return.svg",
+          "title": "return",
+          "desc": "终点回到起点：第 30 首集腔曲民歌玩笑后咏叹调原样再现"
+        },
+        {
+          "file": "10_gould.svg",
+          "title": "gould",
+          "desc": "古尔德 1955 与 1981：同一间录音室、两种时间感原生考据表"
+        },
+        {
+          "file": "11_listening_map.svg",
+          "title": "listening map",
+          "desc": "带着地图去听：零乐理导赏原生速查表与双锦囊点击展开"
+        },
+        {
+          "file": "12_closing.svg",
+          "title": "closing",
+          "desc": "收尾：地基·梁柱·回环与 IMSLP / 巴赫档案馆 / 国会图书馆直达"
+        }
+      ]
+    },
     {
       "id": "ppt169_bauhaus_1919_1933",
       "title": "包豪斯 1919–1933",
@@ -676,7 +1348,7 @@
       "description": "建筑艺术专刊画册 15 页（Agent：Antigravity，Gemini 4 Neon XHigh；默认三阶段流程、全 AI 默认推荐；零 AI 生图，100% 真实建筑摄影 + image_treat 语义底版）— 完整转译公众号长文《2026“普利兹克奖大师季”：8座新作，8种深耕》（https://mp.weixin.qq.com/s/_ahpUeyo-L7tc9fSpT9-qw），以三幕策展结构呈现跨越 37 年（1989–2023）九位普利兹克奖得主的 8 座 2026 落成新作：安藤忠雄苏州 H+ 美术馆、诺曼·福斯特上海嘉艺术、奇普菲尔德米兰圣朱利亚冰球馆、扎哈遗作淡江大桥（920m）、OMA × SANAA 纽约新美术馆扩建、卒姆托洛杉矶 LACMA 大卫·格芬画廊、盖里阿布扎比古根海姆博物馆与凯雷塞内加尔歌德学院；暖雪花石膏纸底交替深画廊炭黑与赤陶砖红建筑专刊美学（衬线大标题 + 建筑原型几何裁切视口 + 5 张语义处理底版含古罗马剧场暖棕单色与纽约新美术馆扩建前去饱和度 Before/After 对照），含 1 组 0.0 px 精校 37 年代际跨度原生条形图、1 组 8 座新作 6 维全景原生对照表、27 枚 Office 预设形状、19 处细线图标、克制画册动效（fade/morph/reveal + 5 组跨页确定性 Morph + 920m 微强调）、全 15 页建筑导赏讲稿及标准/原生图表表格双版 PPTX",
       "icon": "🏛️",
       "color": "#B55436",
-      "style": "design",
+      "style": "benchmark",
       "styleName": "Architectural Monograph Gallery",
       "desc": "A fifteen-page Simplified Chinese architectural monograph gallery translating the feature article \"2026 Pritzker Laureates Season: 8 New Works, 8 Forms of Devotion\" (https://mp.weixin.qq.com/s/_ahpUeyo-L7tc9fSpT9-qw) — authored by Agent: Antigravity (Gemini 4 Neon XHigh) on the Default 3-stage route using AI-recommended defaults with zero AI image generation (100% authentic architectural photography plus five image_treat.py tonal/monochrome/mist plates). Structured as a three-act curatorial exhibition spanning 37 years of laureates (1989–2023) across eight 2026 openings: Tadao Ando's Suzhou H+ Museum, Norman Foster's Shanghai Jia Art, David Chipperfield's Milan Santa Giulia Arena, Zaha Hadid's 920 m Danjiang Bridge, OMA × SANAA's New Museum expansion, Peter Zumthor's LACMA David Geffen Galleries, Frank Gehry's Guggenheim Abu Dhabi, and Francis Kéré's Goethe-Institut Dakar. Styled in warm alabaster paper alternating with gallery charcoal dark anchors, terracotta and blueprint-slate accents, serif display typography, and architectural clipPath viewports (including warm monochrome Roman-amphitheater heritage pairing and desaturated Before/After New Museum streetscapes). Includes 1 native PowerPoint horizontal bar chart verified at 0.0 px error, 1 native 6-column panoramic archive semantic table, 27 Office preset shapes, 19 tabler-outline icon placements, restrained monograph motion (fade/morph/reveal transitions, 5 deterministic cross-slide Morph pairs, and subtle 920 m emphasis), 15 pages of Chinese gallery-docent speaker notes, and dual standard and native-chart/table PPTX exports.",
       "tags": [
@@ -696,8 +1368,8 @@
       "folder": "ppt169_pritzker_2026_masters/svg_final",
       "generatedAt": "2026-12-10",
       "cover": "01_cover.svg",
-      "pptx": "examples/ppt169_pritzker_2026_masters/exports/ppt169_pritzker_2026_masters.pptx",
-      "pptxNative": "examples/ppt169_pritzker_2026_masters/exports/ppt169_pritzker_2026_masters_native_charts_tables.pptx",
+      "pptx": "benchmarks/ppt169_pritzker_2026_masters/exports/ppt169_pritzker_2026_masters.pptx",
+      "pptxNative": "benchmarks/ppt169_pritzker_2026_masters/exports/ppt169_pritzker_2026_masters_native_charts_tables.pptx",
       "sourceUrl": "https://mp.weixin.qq.com/s/_ahpUeyo-L7tc9fSpT9-qw",
       "sourceTitle": "2026 Pritzker Laureates Season: 8 New Works (Phoenix Space)",
       "sourceTitleZh": "2026“普利兹克奖大师季”：8座新作，8种深耕（凤凰空间）",
@@ -777,7 +1449,10 @@
           "title": "epilogue",
           "desc": "结语：所有传世的经典，皆源于日复一日的坚守（时间的耐心 / 土地的温度 / 边界的勇气）"
         }
-      ]
+      ],
+      "root": "benchmarks",
+      "benchmarkCase": "pritzker_2026",
+      "benchmarkRoute": "default"
     },
     {
       "id": "ppt169_cloudflare_outage_postmortem",
@@ -1938,91 +2613,6 @@
       ]
     },
     {
-      "id": "ppt169_goldberg_variations",
-      "title": "哥德堡变奏曲:一座对称的建筑",
-      "description": "音乐导赏 deck 12 页 — 给零乐理听众讲巴赫《哥德堡变奏曲》的结构:1+30+1 拱形全景、每三首一组第三首为卡农、卡农音程从同度升到九度的阶梯、双声部谱表、32 小节低音线、第 16 首分界与三处小调阴影、集腔曲后咏叹调再现,古尔德 1955/1981 原生表格对比;米色铜版画风,AI 铜版插图 + Wikimedia 公有领域巴赫像与 1741 扉页,事实逐页标出处;拱形→网格、卡农行→阶梯 Morph,Default 路线纯题目生成",
-      "icon": "🎼",
-      "color": "#9E2B25",
-      "style": "education",
-      "styleName": "Copperplate Engraving",
-      "desc": "A twelve-page listening guide in Chinese that explains the architecture of Bach's Goldberg Variations to listeners with no music theory. The structure is drawn rather than listed: the 1 + 30 + 1 arch with the aria at both ends, ten groups of three with every third variation a canon, a staircase of canon intervals rising from the unison to the ninth, a two-voice stave showing how a canon at the third chases itself, the 32-bar bass line every variation shares, the Variation 16 overture that opens the second half with the three minor-key shadows, and the quodlibet before the aria returns. A native table compares Glenn Gould's 1955 and 1981 recordings, with durations left out because no authoritative source was found. The custom copperplate engraving style pairs cream paper with crimson and navy; two AI engraving illustrations sit beside Haussmann's 1746 portrait and the 1741 title page from Wikimedia, with facts cited on every page. Generated on the Default runtime from a bare topic with topic research; Morph turns the arch into the group grid and the canon row into the staircase, with speaker notes throughout.",
-      "tags": [
-        "Education",
-        "Chinese",
-        "Music",
-        "Structure Diagrams",
-        "Native Table",
-        "Morph"
-      ],
-      "isNew": true,
-      "folder": "ppt169_goldberg_variations/svg_final",
-      "generatedAt": "2026-09-23",
-      "cover": "01_cover.svg",
-      "pptx": "examples/ppt169_goldberg_variations/exports/ppt169_goldberg_variations.pptx",
-      "slides": [
-        {
-          "file": "01_cover.svg",
-          "title": "cover",
-          "desc": "封面:哥德堡变奏曲,一座对称的建筑"
-        },
-        {
-          "file": "02_origin.svg",
-          "title": "origin",
-          "desc": "1741 年,一部写给双键盘羽管键琴的练习曲"
-        },
-        {
-          "file": "03_architecture.svg",
-          "title": "architecture",
-          "desc": "全景:首尾同一首咏叹调,中间 30 个变奏"
-        },
-        {
-          "file": "04_groups_of_three.svg",
-          "title": "groups of three",
-          "desc": "每三首一组,每组第三首是卡农"
-        },
-        {
-          "file": "05_canon_stairs.svg",
-          "title": "canon stairs",
-          "desc": "卡农的音程:从同度一级级升到九度"
-        },
-        {
-          "file": "06_canon_zoom.svg",
-          "title": "canon zoom",
-          "desc": "放大一级:三度卡农是怎么追的"
-        },
-        {
-          "file": "07_bass_line.svg",
-          "title": "bass line",
-          "desc": "地基:所有变奏共用一条低音线"
-        },
-        {
-          "file": "08_turning_point.svg",
-          "title": "turning point",
-          "desc": "第 16 首翻开后半,三首小调是三处阴影"
-        },
-        {
-          "file": "09_return.svg",
-          "title": "return",
-          "desc": "终点回到起点:集腔曲之后咏叹调再现"
-        },
-        {
-          "file": "10_gould.svg",
-          "title": "gould",
-          "desc": "古尔德 1955 与 1981:两种时间感"
-        },
-        {
-          "file": "11_listening_map.svg",
-          "title": "listening map",
-          "desc": "带着地图去听:四个小任务"
-        },
-        {
-          "file": "12_closing.svg",
-          "title": "closing",
-          "desc": "收尾:同一条低音线,撑起 32 段音乐"
-        }
-      ]
-    },
-    {
       "id": "ppt169_sub2_marathon_quick",
       "title": "1:59:40:人类跑进两小时的那一天",
       "description": "体育科学 deck 12 页 — 基普乔格 2019 维也纳 1:59:40 背后的配速、领跑阵型与激光、跟跑挡风、跑鞋、补给、赛道天气;只有跟跑与跑鞋有研究估算并标注\"不能相加\",其余如实写定性,讲清为何不算世界纪录与当前官方纪录;深底荧光绿体育数据风,Wikimedia 实拍 + AI 跑鞋剖面示意,1 张原生图表 + 2 张原生表格(另附原生版),环节导航条 Morph 贯穿 04→08,Quick 路线纯题目生成",
@@ -2229,92 +2819,6 @@
       ]
     },
     {
-      "id": "ppt169_container_shipping_editorial",
-      "title": "集装箱如何改变世界",
-      "description": "出血大图杂志感 deck 12 页 — 首个套用内置 `editorial_bleed` 版式模板的示例(10 个原型全部用上,结构化 Master/Layout 导出),也是首个跑过 visual-review 阶段的示例:1956 年 Ideal X 首航、装卸费从每吨 5.83 美元到 0.16 美元、ISO 标准化的三件事、越战把箱子推到亚洲、+248% 的贸易增量、从纽约码头到 24346 TEU 巨轮;整幅 AI 纪实风照片压深色 scrim,橙色只点在数字上,两张 4K 拼版母版切出七格填满三联页与四宫格;事实取自 Levinson《The Box》、Bernhofen/El-Sahli/Kneller(2016)、ISO 668/1161 等已发布来源并逐页标出处;章节导轨 6 对 Morph,备注面向读书会",
-      "icon": "🚢",
-      "color": "#0B1220",
-      "style": "business",
-      "styleName": "Editorial Bleed · 出血大图版式模板",
-      "desc": "A twelve-page magazine-style deck in Chinese on how the shipping container changed the world — the first example built on the bundled editorial_bleed Layout template (all ten prototypes used, exported as a structured Master/Layout package) and the first to go through the visual-review stage, which caught ten text-over-photo contrast failures the static checker cannot see. It runs from the Ideal X's first voyage in 1956 and stevedoring costs falling from $5.83 to $0.16 a ton, through the three things ISO standardisation settled and the Vietnam supply runs that carried the box to Asia, to the +248% trade effect and the jump from Manhattan piers to a 24,346-TEU ship. Full-bleed documentary-style AI photographs sit under dark scrims with orange reserved for figures; two 4K contact sheets were sliced into seven cells for the triptych and four-up grid. Facts come from Levinson's The Box, Bernhofen, El-Sahli and Kneller (2016) and the ISO 668 / 1161 catalogue entries, cited on every page; six Morph pairs carry a chapter rail, and speaker notes are written for a company reading group.",
-      "tags": [
-        "Business",
-        "Chinese",
-        "Layout Template",
-        "Full-bleed Photography",
-        "Visual Review",
-        "AI Images",
-        "Morph"
-      ],
-      "isNew": true,
-      "folder": "ppt169_container_shipping_editorial/svg_final",
-      "generatedAt": "2026-09-18",
-      "cover": "01_cover.svg",
-      "pptx": "examples/ppt169_container_shipping_editorial/exports/ppt169_container_shipping_editorial.pptx",
-      "slides": [
-        {
-          "file": "01_cover.svg",
-          "title": "cover",
-          "desc": "封面:集装箱如何改变世界"
-        },
-        {
-          "file": "02_chapter_one.svg",
-          "title": "chapter one",
-          "desc": "章节一:一艘油轮改装的船"
-        },
-        {
-          "file": "03_old_world.svg",
-          "title": "old world",
-          "desc": "旧世界:装一吨货 5.83 美元"
-        },
-        {
-          "file": "04_ideal_x.svg",
-          "title": "ideal x",
-          "desc": "那一船:不到 8 小时"
-        },
-        {
-          "file": "05_unquantifiable.svg",
-          "title": "unquantifiable",
-          "desc": "引语:究竟有多重要,无法量化"
-        },
-        {
-          "file": "06_not_the_box.svg",
-          "title": "not the box",
-          "desc": "改变世界的不是铁盒子,是同一个盒子"
-        },
-        {
-          "file": "07_chapter_two.svg",
-          "title": "chapter two",
-          "desc": "章节二:让所有人用同一个箱子"
-        },
-        {
-          "file": "08_three_things.svg",
-          "title": "three things",
-          "desc": "让标准成立的三件事(三联页)"
-        },
-        {
-          "file": "09_war_to_asia.svg",
-          "title": "war to asia",
-          "desc": "战争把箱子推到亚洲"
-        },
-        {
-          "file": "10_the_number.svg",
-          "title": "the number",
-          "desc": "那个数字:+248%"
-        },
-        {
-          "file": "11_cost_and_scale.svg",
-          "title": "cost and scale",
-          "desc": "成本与规模(四宫格)"
-        },
-        {
-          "file": "12_next_box.svg",
-          "title": "next box",
-          "desc": "收尾:下一个集装箱,会是什么?"
-        }
-      ]
-    },
-    {
       "id": "story_art_of_war_reading_cards",
       "title": "孙子兵法 · 英译读书卡",
       "description": "竖版 story 读书卡 11 张 — 首个 EPUB 源示例,也是首个套用内置 `story_vertical` 版式模板的 Quick 示例(结构化 1 Master / 9 Layout):源是 Project Gutenberg #132 的 Lionel Giles 1910 年英译本,每张一句中文讲解配一句英文原句,英文逐字取自译文正文(不取译者方括号评注与导言)并标篇名与节号,中文讲解标「整理」;宣纸底、朱红印章篇号与重点词、楷体标题,两张水墨 AI 插画;引语板与篇章印做 Slide 本地组承接 2 对 Morph",
@@ -2393,113 +2897,6 @@
           "file": "11_ending.svg",
           "title": "ending",
           "desc": "收尾:能不打,就不打"
-        }
-      ]
-    },
-    {
-      "id": "ppt169_sanxingdui_kiosk_zh",
-      "title": "三星堆博物馆自助导览",
-      "description": "触摸屏自助导览 deck 16 页 — 仓库首个原生超链接示例:首页是可点菜单,四个展区各自跳转,每页底部导航条带「回首页 / 上一页 / 下一页」,文物页多一个「文物目录」按钮,末页参观信息挂官网外链,导出后同卷跳转落在每个叶子形状的 hlinkClick 上(按钮自带底矩形作命中区);事实经 topic-research 取自三星堆博物馆官网、国家文物局、四川省文物考古研究院与新华社等来源,每页标出处与年份;青铜大立人、一号神树、纵目面具、金杖、大面具、龟背形网格状器各一页,固定同序写年代、坑号、尺寸、看点,五号坑黄金面具因候选照片无法确证身份改为无照片页;近黑墨绿暗场承托 Wikimedia Commons 文物实拍,细金线与低透明度巨大编号浮在内容层后,等宽体只用于尺寸与坑号;1 张原生表格速查,带链接的组同时作 Morph 端点与进场动画,共 3 组 Morph;zh-CN,全卷中文讲者备注",
-      "icon": "🏺",
-      "color": "#0E1512",
-      "style": "culture",
-      "styleName": "Bronze & Gold Dark Kiosk · 青铜金线暗场导览",
-      "desc": "A sixteen-page Chinese self-guided museum deck for a touch screen — the first native-hyperlink example: the cover is a clickable menu, each of four galleries jumps to its own section, every page carries a bottom navigation bar (home / previous / next, artifact pages add a catalogue button), and the closing visitor-information page links out to the official site. Exported same-deck jumps land on every leaf shape's hlinkClick, so each button paints its own background rectangle as the hit area. Facts came through topic research from the Sanxingdui Museum, the National Cultural Heritage Administration, the Sichuan Provincial Institute of Archaeology and Xinhua, each page citing source and year; the standing bronze figure, sacred tree no. 1, protruding-eye mask, gold sceptre, large mask and turtle-shell grid vessel get one page each in a fixed order of date, pit, dimensions and what to look for, while the pit-5 gold mask became a photo-free page when no candidate image could be verified. A near-black bronze-green stage carries Wikimedia Commons photographs, hairline gold rules and huge low-opacity numerals sit behind the content layer, monospace is reserved for dimensions and pit numbers; one native quick-reference table, linked groups doubling as Morph endpoints and entrance animations across three Morph pairs, zh-CN, Chinese speaker notes throughout.",
-      "tags": [
-        "Culture",
-        "Chinese",
-        "Hyperlinks",
-        "Kiosk",
-        "Topic Research",
-        "Web Photos",
-        "Native Tables",
-        "Morph"
-      ],
-      "isNew": true,
-      "folder": "ppt169_sanxingdui_kiosk_zh/svg_final",
-      "generatedAt": "2026-09-17",
-      "cover": "01_menu.svg",
-      "pptx": "examples/ppt169_sanxingdui_kiosk_zh/exports/ppt169_sanxingdui_kiosk_zh.pptx",
-      "slides": [
-        {
-          "file": "01_menu.svg",
-          "title": "menu",
-          "desc": "首页菜单:三星堆博物馆自助导览(四条可点路径)"
-        },
-        {
-          "file": "02_chapter_century.svg",
-          "title": "chapter century",
-          "desc": "章节:世纪逐梦"
-        },
-        {
-          "file": "03_discovery_timeline.svg",
-          "title": "discovery timeline",
-          "desc": "百年发现:从一条水沟到八座祭祀坑"
-        },
-        {
-          "file": "04_pits_and_dating.svg",
-          "title": "pits and dating",
-          "desc": "八座祭祀坑与年代:公元前 1131—前 1012 年"
-        },
-        {
-          "file": "05_chapter_capital.svg",
-          "title": "chapter capital",
-          "desc": "章节:巍然王都"
-        },
-        {
-          "file": "06_capital_city.svg",
-          "title": "capital city",
-          "desc": "十二平方公里的王都"
-        },
-        {
-          "file": "07_artifact_index.svg",
-          "title": "artifact index",
-          "desc": "文物目录:天地人神,七件重点文物(可点)"
-        },
-        {
-          "file": "08_standing_figure.svg",
-          "title": "standing figure",
-          "desc": "青铜大立人像"
-        },
-        {
-          "file": "09_sacred_tree.svg",
-          "title": "sacred tree",
-          "desc": "一号青铜神树"
-        },
-        {
-          "file": "10_protruding_mask.svg",
-          "title": "protruding mask",
-          "desc": "青铜纵目面具:138 厘米的两耳间距"
-        },
-        {
-          "file": "11_gold_scepter.svg",
-          "title": "gold scepter",
-          "desc": "金杖"
-        },
-        {
-          "file": "12_gold_mask.svg",
-          "title": "gold mask",
-          "desc": "五号坑黄金面具:280 克(无照片页)"
-        },
-        {
-          "file": "13_large_mask.svg",
-          "title": "large mask",
-          "desc": "青铜大面具:131 厘米"
-        },
-        {
-          "file": "14_grid_vessel.svg",
-          "title": "grid vessel",
-          "desc": "龟背形网格状器"
-        },
-        {
-          "file": "15_quick_table.svg",
-          "title": "quick table",
-          "desc": "七件重点文物速查(原生表格)"
-        },
-        {
-          "file": "16_visit_info.svg",
-          "title": "visit info",
-          "desc": "参观信息与官网链接"
         }
       ]
     },
@@ -2664,102 +3061,6 @@
           "file": "09_master_table.svg",
           "title": "master table",
           "desc": "一张总表,长按保存(原生表格)"
-        }
-      ]
-    },
-    {
-      "id": "ppt169_dujiangyan_zh_sparse",
-      "title": "都江堰：一座还在上班的两千岁工程",
-      "description": "科普讲解 deck 14 页 — 仓库首个「稀疏输入」示例:用户原话只有一句「帮我做一个介绍都江堰的PPT」,受众、页数、画幅、方向全部由 Strategist 自行决定并在 design_spec 写明依据;事实经 topic-research 取自 UNESCO 世界遗产中心、人民网、四川在线、中新网等 7 个来源,每页标出处;两张网络实景图(Pixabay 免署名 / Wikimedia Commons CC BY-SA 带署名)满幅压暗;鱼嘴、飞沙堰、宝瓶口三页并列拆解后合回一张总图讲一次洪水中的动作顺序;深底图纸式版面(细线框、引线、尺寸括号、淡网格),灌溉面积与岁修 2 张原生图表、1 张原生表格,chevron / plaque / snip2DiagRect 共 6 个原生预设;SimHei / Microsoft YaHei / Consolas,zh-CN;主角数字跨页 3 组 Morph,全卷中文讲者备注",
-      "icon": "🌊",
-      "color": "#0B1B2E",
-      "style": "culture",
-      "styleName": "Blueprint Explainer · 图纸式科普",
-      "desc": "A fourteen-page Chinese explainer on the Dujiangyan irrigation system — the first sparse-input example: the whole user request was one sentence (\"make me a PPT introducing Dujiangyan\"), so audience, page count, canvas and direction were all decided by the Strategist and justified in the design spec. Facts came through topic research from the UNESCO World Heritage Centre, People's Daily, Sichuan Online and China News among seven sources, each page carrying its citation; two web photos (Pixabay no-attribution, Wikimedia Commons CC BY-SA with credit) run full-bleed and darkened. The Yuzui levee, Feishayan spillway and Baopingkou inlet get one page each before a single overview page walks through their sequence in a flood. A dark blueprint layout (hairline frames, leader lines, dimension brackets, faint grid), two native charts and one native table, six preset shapes (chevron, plaque, snip2DiagRect), SimHei / Microsoft YaHei / Consolas with zh-CN tags, three Morph pairs carrying the hero figure between pages, and Chinese speaker notes throughout.",
-      "tags": [
-        "Culture",
-        "Chinese",
-        "Sparse Input",
-        "Topic Research",
-        "Web Photos",
-        "Native Charts",
-        "Morph"
-      ],
-      "isNew": true,
-      "folder": "ppt169_dujiangyan_zh_sparse/svg_final",
-      "generatedAt": "2026-09-12",
-      "cover": "01_cover.svg",
-      "pptx": "examples/ppt169_dujiangyan_zh_sparse/exports/ppt169_dujiangyan_zh_sparse.pptx",
-      "slides": [
-        {
-          "file": "01_cover.svg",
-          "title": "cover",
-          "desc": "封面：一座还在上班的两千岁工程"
-        },
-        {
-          "file": "02_agenda.svg",
-          "title": "agenda",
-          "desc": "本讲的四段路（整理）"
-        },
-        {
-          "file": "03_problem.svg",
-          "title": "problem",
-          "desc": "问题：一条出山就发脾气的江"
-        },
-        {
-          "file": "04_overview.svg",
-          "title": "overview",
-          "desc": "分水—排沙—引水：三件一套（整理）"
-        },
-        {
-          "file": "05_yuzui.svg",
-          "title": "yuzui",
-          "desc": "鱼嘴：把一条江分成会看季节的两条"
-        },
-        {
-          "file": "06_feishayan.svg",
-          "title": "feishayan",
-          "desc": "飞沙堰：让弯道替人排沙"
-        },
-        {
-          "file": "07_baopingkou.svg",
-          "title": "baopingkou",
-          "desc": "宝瓶口：一道不会关上的闸门"
-        },
-        {
-          "file": "08_sequence.svg",
-          "title": "sequence",
-          "desc": "一次洪水里，三件工程的动作顺序（整理）"
-        },
-        {
-          "file": "09_maxim.svg",
-          "title": "maxim",
-          "desc": "六个字，管了两千年"
-        },
-        {
-          "file": "10_annual_repair.svg",
-          "title": "annual repair",
-          "desc": "岁修：把维护变成每年都要做的事"
-        },
-        {
-          "file": "11_area_growth.svg",
-          "title": "area growth",
-          "desc": "灌溉面积：一条走了两千年的上升线（整理）"
-        },
-        {
-          "file": "12_today.svg",
-          "title": "today",
-          "desc": "今天的都江堰灌区：全国第一大"
-        },
-        {
-          "file": "13_heritage.svg",
-          "title": "heritage",
-          "desc": "两块牌子：2000 与 2018"
-        },
-        {
-          "file": "14_closing.svg",
-          "title": "closing",
-          "desc": "它给出的答案不是更高的坝"
         }
       ]
     },
@@ -3031,108 +3332,6 @@
       ]
     },
     {
-      "id": "ppt169_nev_export_bilingual_zh_en",
-      "title": "中国新能源汽车出海 2025 / China's NEV Exports 2025",
-      "description": "行业简报 deck 15 页 — 仓库首个同页中英双语示例;输入只有题目,事实经 topic-research 取自中汽协、乘联分会、欧盟委员会反补贴决定、USTR 关税公告与企业公开披露(2024–2026),每个数字标出处与年份,两个统计口径并列标注,自建框架标「整理」;每页中文行与英文行成对出现(标题+英文副标题、成对要点、双语图表类别与表头),上下堆叠不左右分栏;同一批次 AI 插画 3 张(滚装码头封面、充电阵列、海外工厂),出口量、四年台阶与目的国 3 张原生图表,出口企业与海外基地 2 张原生表格,7 个原生预设形状;SimSun / Cambria 与 Microsoft YaHei / Cambria 配对,中文 run 标 zh-CN、英文 run 标 en-US;中英要点成对同时进场,3 组 Morph,双语讲者备注",
-      "icon": "🚢",
-      "color": "#1B3A5C",
-      "style": "business",
-      "styleName": "Bilingual Briefing · 中英对照简报",
-      "desc": "A fifteen-page bilingual industry briefing on China's 2025 new-energy-vehicle exports — the first example with Chinese and English together on every page. The only input was the topic: facts came through topic research from CAAM and CPCA releases, the European Commission's anti-subsidy decision, USTR tariff notices and company disclosures (2024–2026), with every figure carrying its source and year, both statistical calibres labelled where they differ, and compiled framings marked 整理. Each page pairs its Chinese line with its English line (title and English subtitle, paired bullets, bilingual chart categories and table headers), stacked rather than split into columns; three AI illustrations from one batch (ro-ro port cover, charging array, overseas plant), three native charts and two native tables, seven preset shapes, SimSun / Cambria and Microsoft YaHei / Cambria pairings with zh-CN and en-US run tags, Chinese/English pairs entering together, three Morph pairs, and bilingual speaker notes.",
-      "tags": [
-        "Business",
-        "Bilingual",
-        "Automotive",
-        "Native Charts",
-        "Native Tables",
-        "Morph",
-        "AI Illustration"
-      ],
-      "isNew": true,
-      "folder": "ppt169_nev_export_bilingual_zh_en/svg_final",
-      "generatedAt": "2026-09-12",
-      "cover": "01_cover.svg",
-      "pptx": "examples/ppt169_nev_export_bilingual_zh_en/exports/ppt169_nev_export_bilingual_zh_en.pptx",
-      "pptxNative": "examples/ppt169_nev_export_bilingual_zh_en/exports/ppt169_nev_export_bilingual_zh_en_native_charts_tables.pptx",
-      "slides": [
-        {
-          "file": "01_cover.svg",
-          "title": "cover",
-          "desc": "中国新能源汽车出海 2025 — 出口翻倍,但增长方式变了"
-        },
-        {
-          "file": "02_agenda.svg",
-          "title": "agenda",
-          "desc": "本次简报的四个部分"
-        },
-        {
-          "file": "03_calibres.svg",
-          "title": "calibres",
-          "desc": "先说口径:同一年有两个数字"
-        },
-        {
-          "file": "04_volumes.svg",
-          "title": "volumes",
-          "desc": "总量 709.8 万辆,增量全部来自新能源"
-        },
-        {
-          "file": "05_four_year_step.svg",
-          "title": "four year step",
-          "desc": "不是匀速,是两级台阶"
-        },
-        {
-          "file": "06_two_calibres.svg",
-          "title": "two calibres",
-          "desc": "261.5 还是 343 万辆,取决于谁在统计"
-        },
-        {
-          "file": "07_destinations.svg",
-          "title": "destinations",
-          "desc": "第一目的国换成了墨西哥"
-        },
-        {
-          "file": "08_exporters.svg",
-          "title": "exporters",
-          "desc": "量第一与增速第一不是同一家"
-        },
-        {
-          "file": "09_localization.svg",
-          "title": "localization",
-          "desc": "建厂不是扩张动作,是回答三个问题"
-        },
-        {
-          "file": "10_overseas_plants.svg",
-          "title": "overseas plants",
-          "desc": "四个已落地的海外基地"
-        },
-        {
-          "file": "11_charging_network.svg",
-          "title": "charging network",
-          "desc": "充电与售后网络"
-        },
-        {
-          "file": "12_tariff_walls.svg",
-          "title": "tariff walls",
-          "desc": "一道按企业分级,一道一刀切"
-        },
-        {
-          "file": "13_price_undertaking.svg",
-          "title": "price undertaking",
-          "desc": "框架已达成,生效日还没有"
-        },
-        {
-          "file": "14_outlook.svg",
-          "title": "outlook",
-          "desc": "总量增速回落,重心转向海外生产"
-        },
-        {
-          "file": "15_takeaway.svg",
-          "title": "takeaway",
-          "desc": "下一阶段比什么"
-        }
-      ]
-    },
-    {
       "id": "ppt169_russia_demography_ru",
       "title": "Россия в цифрах: 30 лет демографии, 1991–2024",
       "description": "数据简报 deck 15 页 — 仓库首个俄文示例,也是首个以 CSV 为唯一数据源的示例:10 个世界银行指标 CSV(人口、出生率、死亡率、总和生育率、分性别预期寿命、老龄化、城市化、净移民)从 API 下载后切片读取,每个数字标指标代码与年份,不引用 CSV 之外的事实;人口曲线、出生/死亡交叉、自然增减与移民柱状、生育率、分性别预期寿命、老龄化、城市化、五国对照共 9 张原生图表,2 张原生表格,1 条原生公式,AI 图 2 张(封面田野、结尾色带),wedge callout 注记;Times New Roman / Arial / Consolas,ru-RU;俄式数字(空格千分位、小数逗号)只放在文字与表格里,图表刻度取整;主角数字与时期标记跨页 3 组 Morph,全卷俄文讲者备注",
@@ -3232,107 +3431,6 @@
           "file": "15_conclusions.svg",
           "title": "conclusions",
           "desc": "Что следует из данных"
-        }
-      ]
-    },
-    {
-      "id": "ppt43_fourier_transform_formulas_zh",
-      "title": "傅里叶变换:把信号拆成频率",
-      "description": "公开课 deck 15 页,4:3 画布 — 仓库首个以原生公式为主角的示例;输入只有题目,历史与应用事实(傅里叶 1807/1822、Cooley–Tukey 1965、JPEG T.81、802.11a)标出处,推导为本 deck 整理;「讲义」方向:通栏公式带配黄铜细线、发丝分隔线、封面 1 张 AI 插画;48 条 PowerPoint 原生可编辑公式(17 条展示式、31 条行内式,其中 8 条在变换对表格内),Cambria Math 公式字体,SimSun / Microsoft YaHei 中文字体;谐波幅度原生柱状图 1 张,21 个原生预设形状;2 组 Morph,其中一组把级数系数式推成变换积分式,说明文字随公式之后进场,全卷中文讲者备注",
-      "icon": "∫",
-      "color": "#1F3A5F",
-      "style": "education",
-      "styleName": "Lecture Handout · 讲义",
-      "desc": "A fifteen-page Chinese lecture deck on the Fourier transform on a 4:3 canvas — the first example built around native formulas. The only input was the topic: historical and application facts (Fourier 1807/1822, Cooley–Tukey 1965, JPEG T.81, 802.11a) carry their sources and the derivations are the deck's own compilation. Free design in a lecture-handout look: full-width formula bands with a brass rule, hairline dividers, one AI illustration on the cover; forty-eight editable Office Math formulas (seventeen display blocks, thirty-one inline runs, eight of them inside the transform-pair grid) set in Cambria Math beside SimSun and Microsoft YaHei, one native column chart of harmonic amplitudes, twenty-one preset shapes, two Morph pairs — one morphs the series coefficient into the transform integral — with reading lines entering after the formulas they explain, and Chinese speaker notes throughout.",
-      "tags": [
-        "Education",
-        "Mathematics",
-        "Native Formulas",
-        "4:3",
-        "Native Charts",
-        "Morph"
-      ],
-      "isNew": true,
-      "folder": "ppt43_fourier_transform_formulas_zh/svg_final",
-      "generatedAt": "2026-09-12",
-      "cover": "01_cover.svg",
-      "pptx": "examples/ppt43_fourier_transform_formulas_zh/exports/ppt43_fourier_transform_formulas_zh.pptx",
-      "pptxNative": "examples/ppt43_fourier_transform_formulas_zh/exports/ppt43_fourier_transform_formulas_zh_native_charts_tables.pptx",
-      "slides": [
-        {
-          "file": "01_cover.svg",
-          "title": "cover",
-          "desc": "傅里叶变换 把信号拆成频率 — 一个和弦里有几个正弦波?"
-        },
-        {
-          "file": "02_chord.svg",
-          "title": "chord",
-          "desc": "听到的是一条波,里面是好几条"
-        },
-        {
-          "file": "03_series_origin.svg",
-          "title": "series origin",
-          "desc": "级数不是技巧,是热方程解出来的"
-        },
-        {
-          "file": "04_coefficients.svg",
-          "title": "coefficients",
-          "desc": "想知道某个频率有多少,就与它做积分"
-        },
-        {
-          "file": "05_square_wave.svg",
-          "title": "square wave",
-          "desc": "一条方波的频率清单"
-        },
-        {
-          "file": "06_series_to_integral.svg",
-          "title": "series to integral",
-          "desc": "周期越长,频率排得越密"
-        },
-        {
-          "file": "07_transform_pair.svg",
-          "title": "transform pair",
-          "desc": "同一条式子,换成积分"
-        },
-        {
-          "file": "08_transform_pairs_table.svg",
-          "title": "transform pairs table",
-          "desc": "四对变换,记住就能用"
-        },
-        {
-          "file": "09_properties.svg",
-          "title": "properties",
-          "desc": "会用性质,就不用重算积分"
-        },
-        {
-          "file": "10_convolution.svg",
-          "title": "convolution",
-          "desc": "时域卷积,频域相乘"
-        },
-        {
-          "file": "11_dft.svg",
-          "title": "dft",
-          "desc": "采样让积分变成有限求和"
-        },
-        {
-          "file": "12_cost.svg",
-          "title": "cost",
-          "desc": "每个频点都要遍历所有样本"
-        },
-        {
-          "file": "13_cooley_tukey.svg",
-          "title": "cooley tukey",
-          "desc": "拆成奇偶两半,再递归下去"
-        },
-        {
-          "file": "14_applications.svg",
-          "title": "applications",
-          "desc": "图像、医学、无线、声音"
-        },
-        {
-          "file": "15_closing.svg",
-          "title": "closing",
-          "desc": "三句话,和两条继续走的路"
         }
       ]
     },
@@ -5970,7 +6068,7 @@
       "description": "2026 普利兹克大师季 — 8 座新作深读,实景摄影全用 + 每座建筑专属几何语言,Quick 路线生成",
       "icon": "🏛️",
       "color": "#594A3C",
-      "style": "design",
+      "style": "benchmark",
       "styleName": "Architecture Editorial",
       "desc": "Long-read on the eight Pritzker-laureate buildings opening in 2026, from Ando's Suzhou museum to Kéré's Goethe-Institut in Dakar. Photography-forward editorial layout built entirely from the source article's real photographs, with a bespoke geometric motif per building. Generated on the Quick runtime with speaker notes and transition animations.",
       "tags": [
@@ -6049,7 +6147,13 @@
           "desc": "所有传世的经典,皆源于日复一日的坚守"
         }
       ],
-      "pptx": "examples/ppt169_pritzker_2026_quick/exports/pritzker_2026_quick.pptx"
+      "pptx": "benchmarks/ppt169_pritzker_2026_quick/exports/pritzker_2026_quick.pptx",
+      "root": "benchmarks",
+      "benchmarkCase": "pritzker_2026",
+      "benchmarkRoute": "quick",
+      "sourceUrl": "https://mp.weixin.qq.com/s/_ahpUeyo-L7tc9fSpT9-qw",
+      "sourceTitle": "2026 Pritzker Laureates Season: 8 New Works (Phoenix Space)",
+      "sourceTitleZh": "2026“普利兹克奖大师季”：8座新作，8种深耕（凤凰空间）"
     },
     {
       "id": "ppt169_kubernetes_blueprint_2026",
