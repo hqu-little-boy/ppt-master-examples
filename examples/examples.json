@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "stats": {
     "examples": 67,
-    "pages": 880,
+    "pages": 884,
     "templates": 67
   },
   "benchmarks": {
@@ -31,6 +31,1676 @@
     }
   },
   "projects": [
+    {
+      "id": "ppt169_jilin_geohazard_rules_beautify",
+      "title": "吉林省地质灾害治理工程项目管理办法 · 政策解读(美化)",
+      "description": "美化前后对照 20 页（v6.11.0 全面重制）— 仓库首个 Strict 1:1 Beautify 美化示例：原稿是吉林省自然资源厅公开的政策解读 PPTX（随示例附在 sources/，可直接下载原稿对照），页数页序 1:1、全部 5,797 个非空白字符双通道回读 0 缺 0 多；完整继承原稿 157 处红/蓝/绿/金行内强调至现代化政务蓝视觉体系；七章主体框架、入库四步与验收四阶段重画为 15 个可编辑 homePlate / chevron 流程轨，P16 参建单位资料清单升级为 12×2 原生可编辑语义表格（双版本 PPTX 均仅约 634 KB）；8 张真实源图（厅徽、三级政府门户截图、原配图）全部无裁切复用，6 组厅徽与章节胶囊 Morph 及 20 份政务宣贯备注",
+      "icon": "🏔️",
+      "color": "#0B5CAD",
+      "style": "business",
+      "styleName": "Beautify · 政务蓝",
+      "desc": "A twenty-page before-and-after showcase rebuilt on v6.11.0 — the first deck created with the Strict 1:1 Beautify profile. The source is a public policy-briefing PPTX from the Jilin Department of Natural Resources (shipped under sources/ for direct before/after download). Page count and order remain strictly 1:1 and a two-channel read-back verifies all 5,797 non-whitespace characters verbatim (0 missing, 0 added), carrying 157 inline emphases into a refined institutional blue-and-vermilion palette. The 7-chapter framework, 4 intake steps, and 4 acceptance stages become editable homePlate/chevron tracks; Slide 16 upgrades the submission checklist into a native editable 12×2 semantic table; all 8 authentic source images (emblem, government portal screenshots, diagrams) are preserved uncropped; six focal-subject Morph pairs and 20 official briefing notes complete dual ~634 KB PPTX exports.",
+      "tags": [
+        "Government",
+        "Beautify",
+        "Before/After",
+        "Policy Briefing",
+        "Native Tables",
+        "Morph",
+        "Presets"
+      ],
+      "isNew": true,
+      "folder": "ppt169_jilin_geohazard_rules_beautify/svg_final",
+      "generatedAt": "2026-12-13",
+      "cover": "01_cover.svg",
+      "pptx": "examples/ppt169_jilin_geohazard_rules_beautify/exports/ppt169_jilin_geohazard_rules_beautify.pptx",
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "封面",
+          "desc": "封面：吉林省地质灾害治理工程项目管理办法 · 政策解读"
+        },
+        {
+          "file": "02_toc.svg",
+          "title": "目录",
+          "desc": "目录（五大部分）"
+        },
+        {
+          "file": "03_background.svg",
+          "title": "一、出台背景",
+          "desc": "一、出台背景"
+        },
+        {
+          "file": "04_policy_basis.svg",
+          "title": "二、政策依据",
+          "desc": "二、政策依据（11 项法规文件）"
+        },
+        {
+          "file": "05_framework.svg",
+          "title": "三、主体框架",
+          "desc": "三、主体框架（七章 28 条）"
+        },
+        {
+          "file": "06_project_repository.svg",
+          "title": "第六条 项目入库流程",
+          "desc": "第六条 项目入库流程（四步动态轨）"
+        },
+        {
+          "file": "07_dept_duties_principles.svg",
+          "title": "第七条、第八条 主管部门职责与原则",
+          "desc": "第七条、第八条 主管部门职责与管理原则"
+        },
+        {
+          "file": "08_survey_duties.svg",
+          "title": "第九条 勘查单位职责",
+          "desc": "第九条 勘查单位职责"
+        },
+        {
+          "file": "09_design_duties.svg",
+          "title": "第十条 设计单位职责",
+          "desc": "第十条 设计单位职责"
+        },
+        {
+          "file": "10_design_other_rules.svg",
+          "title": "第 11–13 条 设计其它要求",
+          "desc": "第 11–13 条 对项目设计的其它要求"
+        },
+        {
+          "file": "11_construction_duties.svg",
+          "title": "第十四条 施工单位职责",
+          "desc": "第十四条 施工单位职责"
+        },
+        {
+          "file": "12_construction_other_rules.svg",
+          "title": "第十五、十六条 施工其它要求",
+          "desc": "第十五、十六条 对施工单位的其它要求"
+        },
+        {
+          "file": "13_supervision_duties.svg",
+          "title": "第十七条 监理单位职责",
+          "desc": "第十七条 监理单位职责"
+        },
+        {
+          "file": "14_implementation_general.svg",
+          "title": "第十八至二十条",
+          "desc": "第十八至二十条 技术文件、档案与实施期限"
+        },
+        {
+          "file": "15_acceptance_stages.svg",
+          "title": "第四章 项目验收四阶段",
+          "desc": "第四章 项目验收（第二十一条）四阶段"
+        },
+        {
+          "file": "16_acceptance_checklist.svg",
+          "title": "项目验收提交资料清单",
+          "desc": "项目验收参建单位提交资料清单（原生 12×2 语义表）"
+        },
+        {
+          "file": "17_operation_maintenance.svg",
+          "title": "第五章 工程运行管护",
+          "desc": "第五章 工程运行管护（第二十二条）"
+        },
+        {
+          "file": "18_supplementary.svg",
+          "title": "第七章 附则",
+          "desc": "第七章 附则（第二十七、二十八条）"
+        },
+        {
+          "file": "19_key_features.svg",
+          "title": "五、主要特点",
+          "desc": "五、主要特点（精准化 / 规范化 / 常态化）"
+        },
+        {
+          "file": "20_closing.svg",
+          "title": "封底",
+          "desc": "封底：吉林省自然资源厅"
+        }
+      ],
+      "pptxSource": "examples/ppt169_jilin_geohazard_rules_beautify/sources/jilin_geohazard_project_rules_policy.pptx",
+      "pptxNative": "examples/ppt169_jilin_geohazard_rules_beautify/exports/ppt169_jilin_geohazard_rules_beautify_native_charts_tables.pptx"
+    },
+    {
+      "id": "ppt169_solar_terms_year",
+      "title": "二十四节气·全年手账",
+      "description": "全年手账 31 页（v6.11.0 全面重制）— 封面、年轮总览、四季分隔页、二十四节气各一页与末页全景索引及真超链接：NB3 全新绘制 1 枚四季年轮花环 + 4 套 2×3 透明水彩物候母表精切 24 枚独立节气插画（全原生楷体标题杜绝生图错字，精控双版 PPTX 仅 1.89 MB）；每季 6 节气采用 6 种差异化手账版式节奏与专属四季色板（春青瓷 / 夏荷绿 / 秋柿赭 / 冬松烟青蓝），搭配 106 个原生 Office 预设形状；新增香港天文台 2026 十二中气太阳上中天仰角校准原生折线图、末页四季总览原生语义表与 6 条权威外部真超链接，5 组年轮/章印跨页 Morph 与 31 份完整中文演讲备注",
+      "icon": "🗓️",
+      "color": "#2F6B5E",
+      "style": "culture",
+      "styleName": "Soft-rounded Journal",
+      "desc": "A thirty-one-page 2026 journal of the twenty-four solar terms (rebuilt on v6.11.0): cover, year-ring overview, four season dividers, one curated journal page per solar term (exact 2026交节 date/minute, three 候 lines from 《月令七十二候集解》, seasonal customs and a mindful action), and a closing index with six live external hyperlinks. Twenty-five fresh transparent botanical watercolor illustrations (one year-ring wreath plus four 2×3 seasonal sheets strictly alpha-sliced into 24 crisp term motifs, with native KaiTi titles keeping both 31-slide PPTXs compact at 1.89 MB). Six varied journal layouts per season across four seasonal palettes, 106 native Office preset shapes, a calibrated native line chart of 2026 Hong Kong Observatory solar-elevation angles, a native semantic 4-season summary table, five focal-subject Morph arcs, full 31-page speaker notes, and dual PPTX exports.",
+      "tags": [
+        "Culture",
+        "Chinese",
+        "Soft Rounded",
+        "AI Illustration",
+        "Long Deck",
+        "Native Charts",
+        "Native Tables",
+        "Hyperlinks",
+        "Morph"
+      ],
+      "isNew": true,
+      "folder": "ppt169_solar_terms_year/svg_final",
+      "generatedAt": "2026-12-13",
+      "cover": "01_cover.svg",
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "cover",
+          "desc": "封面 · 二十四节气全年手账"
+        },
+        {
+          "file": "02_overview.svg",
+          "title": "overview",
+          "desc": "全年总览 · 太阳高度角原生折线图与四季脉络"
+        },
+        {
+          "file": "03_spring.svg",
+          "title": "spring",
+          "desc": "春 · 草木蔓发，春山可望"
+        },
+        {
+          "file": "04_lichun.svg",
+          "title": "lichun",
+          "desc": "立春 · 2026年2月4日 04:02"
+        },
+        {
+          "file": "05_yushui.svg",
+          "title": "yushui",
+          "desc": "雨水 · 2026年2月18日 23:52"
+        },
+        {
+          "file": "06_jingzhe.svg",
+          "title": "jingzhe",
+          "desc": "惊蛰 · 2026年3月5日 21:59"
+        },
+        {
+          "file": "07_chunfen.svg",
+          "title": "chunfen",
+          "desc": "春分 · 2026年3月20日 22:46"
+        },
+        {
+          "file": "08_qingming.svg",
+          "title": "qingming",
+          "desc": "清明 · 2026年4月5日 02:40"
+        },
+        {
+          "file": "09_guyu.svg",
+          "title": "guyu",
+          "desc": "谷雨 · 2026年4月20日 09:39"
+        },
+        {
+          "file": "10_summer.svg",
+          "title": "summer",
+          "desc": "夏 · 绿树阴浓，荷风送香"
+        },
+        {
+          "file": "11_lixia.svg",
+          "title": "lixia",
+          "desc": "立夏 · 2026年5月5日 19:49"
+        },
+        {
+          "file": "12_xiaoman.svg",
+          "title": "xiaoman",
+          "desc": "小满 · 2026年5月21日 08:37"
+        },
+        {
+          "file": "13_mangzhong.svg",
+          "title": "mangzhong",
+          "desc": "芒种 · 2026年6月5日 23:48"
+        },
+        {
+          "file": "14_xiazhi.svg",
+          "title": "xiazhi",
+          "desc": "夏至 · 2026年6月21日 16:25"
+        },
+        {
+          "file": "15_xiaoshu.svg",
+          "title": "xiaoshu",
+          "desc": "小暑 · 2026年7月7日 09:57"
+        },
+        {
+          "file": "16_dashu.svg",
+          "title": "dashu",
+          "desc": "大暑 · 2026年7月23日 03:13"
+        },
+        {
+          "file": "17_autumn.svg",
+          "title": "autumn",
+          "desc": "秋 · 清风入怀，稻熟柿红"
+        },
+        {
+          "file": "18_liqiu.svg",
+          "title": "liqiu",
+          "desc": "立秋 · 2026年8月7日 19:43"
+        },
+        {
+          "file": "19_chushu.svg",
+          "title": "chushu",
+          "desc": "处暑 · 2026年8月23日 10:19"
+        },
+        {
+          "file": "20_bailu.svg",
+          "title": "bailu",
+          "desc": "白露 · 2026年9月7日 22:41"
+        },
+        {
+          "file": "21_qiufen.svg",
+          "title": "qiufen",
+          "desc": "秋分 · 2026年9月23日 08:05"
+        },
+        {
+          "file": "22_hanlu.svg",
+          "title": "hanlu",
+          "desc": "寒露 · 2026年10月8日 14:29"
+        },
+        {
+          "file": "23_shuangjiang.svg",
+          "title": "shuangjiang",
+          "desc": "霜降 · 2026年10月23日 17:38"
+        },
+        {
+          "file": "24_winter.svg",
+          "title": "winter",
+          "desc": "冬 · 万物静藏，岁暮盼春"
+        },
+        {
+          "file": "25_lidong.svg",
+          "title": "lidong",
+          "desc": "立冬 · 2026年11月7日 17:52"
+        },
+        {
+          "file": "26_xiaoxue.svg",
+          "title": "xiaoxue",
+          "desc": "小雪 · 2026年11月22日 15:23"
+        },
+        {
+          "file": "27_daxue.svg",
+          "title": "daxue",
+          "desc": "大雪 · 2026年12月7日 10:53"
+        },
+        {
+          "file": "28_dongzhi.svg",
+          "title": "dongzhi",
+          "desc": "冬至 · 2026年12月22日 04:50"
+        },
+        {
+          "file": "29_xiaohan.svg",
+          "title": "xiaohan",
+          "desc": "小寒 · 2026年1月5日 16:23"
+        },
+        {
+          "file": "30_dahan.svg",
+          "title": "dahan",
+          "desc": "大寒 · 2026年1月20日 09:45"
+        },
+        {
+          "file": "31_sources.svg",
+          "title": "sources",
+          "desc": "全年索引（原生语义表）与 6 条权威出处真超链接"
+        }
+      ],
+      "pptx": "examples/ppt169_solar_terms_year/exports/ppt169_solar_terms_year.pptx",
+      "pptxNative": "examples/ppt169_solar_terms_year/exports/ppt169_solar_terms_year_native_charts_tables.pptx"
+    },
+    {
+      "id": "wechat_typst_series_banners",
+      "title": "Typst 入门 · 公众号系列横幅",
+      "description": "公众号横幅一组 6 张（900×383，v6.11.0 重制）— 系列头图、四篇章节横幅（导引 / 标记语法 / 数学公式 / 中文排版）与文末关注图，首个从 Typst 源（Apache-2.0 typst-doc-cn 教程 5 个 .typ）生成的示例；纯矢量零位图「校样台」瑞士网格工艺（裁切线、十字规矩线、校对红插入光标、墨黑逐字源码条对照排版结果），双版 PPTX 仅约 50 KB；第 4 张编译为 PowerPoint 真原生可编辑 OMML 公式，第 6 张新增 5×3 原生语义系列索引表，系列名与红色光标跨全部 6 页形成 10 对 Morph",
+      "icon": "✒️",
+      "color": "#CF3B2A",
+      "style": "technology",
+      "styleName": "Proof Table Series Banners",
+      "desc": "A set of six WeChat article header banners (900×383, rebuilt on v6.11.0) introducing Typst from five Apache-2.0 typst-doc-cn .typ chapters. Pure vector Swiss \"proof table\" typography with zero raster images (~50 KB dual PPTXs): crop marks, registration crosshairs, proofreader-red insert cursor, and ink-black verbatim Typst code strips paired with their typeset results. Banner 4 compiles its math expression into a true native editable PowerPoint OMML equation, Banner 6 adds a crisp 5×3 native semantic series index table, and 10 matched Morph pairs glide the series title into the running head while advancing the red proof cursor along the chapter rail.",
+      "tags": [
+        "Technology",
+        "Chinese",
+        "WeChat",
+        "Series",
+        "Native Formula",
+        "Native Tables",
+        "Morph"
+      ],
+      "isNew": true,
+      "folder": "wechat_typst_series_banners/svg_final",
+      "generatedAt": "2026-12-13",
+      "cover": "01_series_cover.svg",
+      "pptx": "examples/wechat_typst_series_banners/exports/wechat_typst_series_banners.pptx",
+      "slides": [
+        {
+          "file": "01_series_cover.svg",
+          "title": "series cover",
+          "desc": "系列头图：Typst 入门"
+        },
+        {
+          "file": "02_ch1_intro.svg",
+          "title": "ch1 intro",
+          "desc": "01 导引：从文档到即时预览"
+        },
+        {
+          "file": "03_ch2_markup.svg",
+          "title": "ch2 markup",
+          "desc": "02 标记语法：语义先行"
+        },
+        {
+          "file": "04_ch3_math.svg",
+          "title": "ch3 math",
+          "desc": "03 数学公式：原生 PowerPoint OMML 公式"
+        },
+        {
+          "file": "05_ch4_chinese.svg",
+          "title": "ch4 chinese",
+          "desc": "04 中文排版：五类常见问题"
+        },
+        {
+          "file": "06_follow_cta.svg",
+          "title": "follow cta",
+          "desc": "文末：关注本号，跟完四篇（原生索引表）"
+        }
+      ],
+      "pptxNative": "examples/wechat_typst_series_banners/exports/wechat_typst_series_banners_native_charts_tables.pptx"
+    },
+    {
+      "id": "ppt169_muelltrennung_de_quick",
+      "title": "Mülltrennung in Deutschland",
+      "description": "Quick 路线德文物业信息会演示 13 页（v6.11.0 重制）— 仓库首个德文示例（de-DE，Segoe UI / Cambria）：面向新迁入住户，涵盖 KrWG / VerpackG 两部核心法规与五级废弃物层级、7 条分类路线原生语义总表、Restmüll / Biotonne / Gelbe Tonne / Altpapier & Altglas / Pfand 25 Cent / ElektroG & BattDG / Sperrmüll & Wertstoffhof 逐页指引、UBA 2023 包装材料回收率校准原生水平条形图（86,8 % 等德式小数逗号走图表伴随注记）、5 类典型误投纠错与末页 5 条日常规则；深 Petrol 市政信息单配色，2 张 NB3 新绘德式垃圾站与回收站编辑插画，28 个 Office 原生预设形状，横贯 P05–P10 的 6 站分类高亮胶囊 Morph 链，全德文演讲备注与双版本 PPTX 导出（约 575 KB）",
+      "icon": "♻️",
+      "color": "#12525C",
+      "style": "education",
+      "styleName": "Municipal Info Sheet · 市政信息单",
+      "desc": "A thirteen-page German Quick deck for a housing-association information evening (rebuilt on v6.11.0) — the first German example (de-DE, Segoe UI / Cambria). Covers KrWG and VerpackG with the 5-tier waste hierarchy, a 7×4 native semantic overview table, route-by-route guides (Restmüll, Biotonne, Gelbe Tonne, paper & glass, 25-cent Pfand, ElektroG & BattDG, bulky waste & Wertstoffhof), a calibrated UBA 2023 packaging recycling-quota native horizontal bar chart (German decimal commas like 86,8 % carried cleanly in chart annotations), five typical mis-sorts, and five everyday kitchen rules. Deep petrol municipal info-sheet palette, two fresh editorial AI illustrations, 28 native Office preset shapes, a 6-stop active route-pill Morph chain across slides 05–10, full German presenter notes, and dual PPTX exports (~575 KB).",
+      "tags": [
+        "Education",
+        "German",
+        "Quick",
+        "Topic Research",
+        "AI Illustration",
+        "Native Charts",
+        "Native Tables",
+        "Morph"
+      ],
+      "isNew": true,
+      "folder": "ppt169_muelltrennung_de_quick/svg_final",
+      "generatedAt": "2026-12-13",
+      "cover": "01_titel.svg",
+      "pptx": "examples/ppt169_muelltrennung_de_quick/exports/ppt169_muelltrennung_de_quick.pptx",
+      "slides": [
+        {
+          "file": "01_titel.svg",
+          "title": "titel",
+          "desc": "Titel: Mülltrennung in Deutschland"
+        },
+        {
+          "file": "02_ueberblick.svg",
+          "title": "ueberblick",
+          "desc": "Was Sie heute mitnehmen (Programm)"
+        },
+        {
+          "file": "03_rechtsgrundlagen.svg",
+          "title": "rechtsgrundlagen",
+          "desc": "Zwei Gesetze – in je einem Satz (KrWG & VerpackG)"
+        },
+        {
+          "file": "04_wege_ueberblick.svg",
+          "title": "wege ueberblick",
+          "desc": "Wohin gehört was? Die Wege im Überblick (Native Table)"
+        },
+        {
+          "file": "05_restmuell_biotonne.svg",
+          "title": "restmuell biotonne",
+          "desc": "Restmüll und Biotonne"
+        },
+        {
+          "file": "06_gelbe_tonne.svg",
+          "title": "gelbe tonne",
+          "desc": "Gelbe Tonne und Gelber Sack"
+        },
+        {
+          "file": "07_altpapier_altglas.svg",
+          "title": "altpapier altglas",
+          "desc": "Altpapier und Altglas"
+        },
+        {
+          "file": "08_pfand.svg",
+          "title": "pfand",
+          "desc": "Pfand: 25 Cent und Mehrweg"
+        },
+        {
+          "file": "09_elektro_batterien.svg",
+          "title": "elektro batterien",
+          "desc": "Elektrogeräte und Batterien (ElektroG & BattDG)"
+        },
+        {
+          "file": "10_sperrmuell_wertstoffhof.svg",
+          "title": "sperrmuell wertstoffhof",
+          "desc": "Sperrmüll und Wertstoffhof"
+        },
+        {
+          "file": "11_quoten.svg",
+          "title": "quoten",
+          "desc": "Recyclingquoten in Zahlen (UBA 2023 Native Chart)"
+        },
+        {
+          "file": "12_fehlwuerfe.svg",
+          "title": "fehlwuerfe",
+          "desc": "Fünf typische Verwechslungen"
+        },
+        {
+          "file": "13_merkseite.svg",
+          "title": "merkseite",
+          "desc": "Fünf Regeln für den Alltag"
+        }
+      ],
+      "pptxNative": "examples/ppt169_muelltrennung_de_quick/exports/ppt169_muelltrennung_de_quick_native_charts_tables.pptx"
+    },
+    {
+      "id": "moments_midautumn_moon_quick",
+      "title": "十五的月亮十六圆?",
+      "description": "朋友圈方卡 8 张（1080×1080，v6.11.0 重制）— 2026 年中秋为何要到八月十七凌晨 0:49 才最圆：首个套用内置 `moments_square` 版式模板的 Quick 结构化示例（8 套原型各用一次，整体重绘为深靛蓝月夜星图，导出 1 Master / 8 Layouts 结构化包）；NB3 3×3 透明母表精确切出 8 枚北半球月相与金桂枝，配广州珠江月出插画与满月星环特写；新增八月十五/十六/十七三夜对比原生语义表与北京古观象台 2026–2035 十年最圆落点校准原生柱状图；全部天文数据逐卡标明紫金山天文台、五羊天象馆、北京古观象台与 NASA 出处；Slide-local 月亮星图徽章 Morph 串联前 4 张，双版本结构化 PPTX 导出（1.50 MB）",
+      "icon": "🌕",
+      "color": "#0B1026",
+      "style": "education",
+      "styleName": "Moonlit Star Chart · moments_square 版式模板",
+      "desc": "Eight square cards (1080×1080) in Chinese for WeChat Moments on why the 2026 Mid-Autumn moon reaches true full phase at 0:49 on the seventeenth lunar day (rebuilt on v6.11.0) — the first Quick deck built on the bundled moments_square Layout template, using all eight prototypes once in a deep midnight-indigo star-chart palette and exporting a structured 1 Master / 8 Layouts package. Features a freshly sliced 3×3 transparent sheet of eight northern-hemisphere moon phases plus a watercolor osmanthus sprig, a Canton Tower Pearl River twilight moonrise illustration, and a high-res full-moon close-up; adds a native semantic three-night comparison table and a calibrated native bar chart of 2026–2035 full-moon dates. Every card cites Purple Mountain Observatory, Guangzhou Wuyang Planetarium, Beijing Ancient Observatory, and NASA; a Slide-local moon-beacon Morph glides across cards 1–4, with speaker notes and dual structured PPTX exports (1.50 MB).",
+      "tags": [
+        "Education",
+        "Chinese",
+        "Quick",
+        "Layout Template",
+        "AI Images",
+        "Square",
+        "Native Charts",
+        "Native Tables",
+        "Morph"
+      ],
+      "isNew": true,
+      "folder": "moments_midautumn_moon_quick/svg_final",
+      "generatedAt": "2026-12-13",
+      "cover": "01_cover.svg",
+      "pptx": "examples/moments_midautumn_moon_quick/exports/moments_midautumn_moon_quick.pptx",
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "cover",
+          "desc": "封面：十五的月亮十六圆？今年要等到八月十七"
+        },
+        {
+          "file": "02_statement.svg",
+          "title": "statement",
+          "desc": "结论：今年最圆在八月十七凌晨 0:49"
+        },
+        {
+          "file": "03_phase_cycle.svg",
+          "title": "phase cycle",
+          "desc": "月相一轮：朔望月 29.53 天（八月相透明切片）"
+        },
+        {
+          "file": "04_fifteen_vs_seventeen.svg",
+          "title": "fifteen vs seventeen",
+          "desc": "十五夜已亮 98% vs 十七的真正「望」（原生对照表）"
+        },
+        {
+          "file": "05_why_late.svg",
+          "title": "why late",
+          "desc": "为什么满月经常迟到？（2026–2035 原生柱状图）"
+        },
+        {
+          "file": "06_moonrise.svg",
+          "title": "moonrise",
+          "desc": "中秋夜几点看：广州 17:24 月出"
+        },
+        {
+          "file": "07_supermoon.svg",
+          "title": "supermoon",
+          "desc": "今年不是超级月亮（NASA 口径澄清）"
+        },
+        {
+          "file": "08_ending.svg",
+          "title": "ending",
+          "desc": "收尾：十五、十六、十七都值得抬头看月亮"
+        }
+      ],
+      "pptxNative": "examples/moments_midautumn_moon_quick/exports/moments_midautumn_moon_quick_native_charts_tables.pptx"
+    },
+    {
+      "id": "xiaohongshu_first_aid_kit_zh",
+      "title": "家用急救包怎么配",
+      "description": "小红书 3:4 竖版图文 10 张（v6.11.0 重制）— 仓库首个 xiaohongshu 画布示例（1242×1660，导出 sldSz 精确 3:4）：封面抓人、四类清单（止血包扎 / 消毒 / 常用药 / 工具）逐类展开、「今天就清出去」避坑纠偏（过期药、红药水紫药水、国家药监局破坏包装弃药口径）、存放与每 3 个月自查节奏、新增校准原生水平条形图对比 6 类常备物资保质期参考下限、割伤出血与烫伤「冲脱泡盖送」两张拓扑装配流程图（导出为真箭头连接符与 Office 预设形状）、末张可长按保存的原生语义总表；9 张透明手绘感编辑插画由 NB3 统一风格新绘；Microsoft YaHei，zh-CN，3 组语义主体 Morph（含插画跨页滑入与每 3 个月自查徽章停靠），双版本 PPTX 导出（含原生可编辑图表/表格版）与社区讲解备注",
+      "icon": "🩹",
+      "color": "#FBF6EC",
+      "style": "culture",
+      "styleName": "Sketch-notes × Editorial · 手绘竖版图文",
+      "desc": "A ten-card Xiaohongshu 3:4 carousel in Chinese (rebuilt on v6.11.0) — the first example on the xiaohongshu canvas (1242×1660, exact 3:4): scroll-stopping cover, four-category kit guide (bleeding control, disinfection, everyday medicines, tools), clear-out card for expired drugs and mercurochrome/gentian violet with NMPA disposal guidance, storage & 3-month inspection cadence, a new calibrated native horizontal bar chart comparing shelf-life lower bounds across six item groups, two topology-assembled flowcharts for cuts and burns (cool–remove–soak–cover–send) exported with real arrow connectors and Office preset shapes, and a closing native semantic master table to long-press and save. Nine fresh transparent sketch-note editorial illustrations on warm paper; Microsoft YaHei (zh-CN), three focal-subject Morph transitions, community-talk speaker notes, and dual PPTX exports including native editable chart & table output.",
+      "tags": [
+        "Culture",
+        "Chinese",
+        "Social Carousel",
+        "3:4",
+        "AI Illustration",
+        "Topology Assembly",
+        "Native Charts",
+        "Native Tables",
+        "Morph"
+      ],
+      "isNew": true,
+      "folder": "xiaohongshu_first_aid_kit_zh/svg_final",
+      "generatedAt": "2026-12-13",
+      "cover": "01_cover.svg",
+      "pptx": "examples/xiaohongshu_first_aid_kit_zh/exports/xiaohongshu_first_aid_kit_zh.pptx",
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "cover",
+          "desc": "封面：家用急救包怎么配"
+        },
+        {
+          "file": "02_four_categories.svg",
+          "title": "four categories",
+          "desc": "记住四类，比记数量有用"
+        },
+        {
+          "file": "03_bandage_antiseptic.svg",
+          "title": "bandage antiseptic",
+          "desc": "止血包扎与消毒，买什么"
+        },
+        {
+          "file": "04_medicine_tools.svg",
+          "title": "medicine tools",
+          "desc": "常用药与工具，怎么备"
+        },
+        {
+          "file": "05_clear_out.svg",
+          "title": "clear out",
+          "desc": "这几样，今天就清出去"
+        },
+        {
+          "file": "06_where_and_when.svg",
+          "title": "where and when",
+          "desc": "放哪儿、多久查一次：每 3 个月自查"
+        },
+        {
+          "file": "07_shelf_life_chart.svg",
+          "title": "shelf life chart",
+          "desc": "常见物资能放几年？（原生水平条形图）"
+        },
+        {
+          "file": "08_cut_bleeding.svg",
+          "title": "cut bleeding",
+          "desc": "割伤出血怎么处理（双轨拓扑流程图）"
+        },
+        {
+          "file": "09_burn_five_steps.svg",
+          "title": "burn five steps",
+          "desc": "烫伤五步：冲·脱·泡·盖·送（拓扑流程图）"
+        },
+        {
+          "file": "10_master_table.svg",
+          "title": "master table",
+          "desc": "一张总表，长按保存（原生语义表格）"
+        }
+      ],
+      "pptxNative": "examples/xiaohongshu_first_aid_kit_zh/exports/xiaohongshu_first_aid_kit_zh_native_charts_tables.pptx"
+    },
+    {
+      "id": "story_art_of_war_reading_cards",
+      "title": "孙子兵法 · 英译读书卡",
+      "description": "竖版 story 读书卡 12 张（v6.11.0 重制）— 首个 EPUB 源示例，也是首个套用内置 `story_vertical` 版式模板的 Quick 示例（结构化 1 Master / 9 Layout）：源是 Project Gutenberg #132 的 Lionel Giles 1910 年英译本，10 处英文摘录与 5 项五事译词均 100% 逐字校验自编号译文正文（不含译者方括号评注与导言）并标篇名节号，中文读解显式标「整理」；宣纸底、朱砂印章、楷体标题配 Georgia 英文，3 张全新水墨留白 AI 插画；新增十三篇 385 节篇幅分布校准原生条形图与五事双语原生对照表，3 组 6 对 Slide-local 引语板/篇号印 Morph，双版本结构化 PPTX 导出（约 1.02 MB）",
+      "icon": "📜",
+      "color": "#F4F0E6",
+      "style": "culture",
+      "styleName": "Ink-wash Reading Cards · 水墨读书卡",
+      "desc": "Twelve vertical story cards (1080×1920) in Chinese on Sun Tzu's Art of War translated by Lionel Giles in 1910 (rebuilt on v6.11.0) — the first EPUB-source example (Project Gutenberg #132) and the first Quick deck built on the bundled story_vertical Layout template, exported as a structured 1 Master / 9 Layouts package. All ten English excerpts and five core factor terms are verified verbatim against Giles's numbered translation body (excluding bracketed commentary) with chapter and section citations, while Chinese readings are marked as editorial glosses. Rice-paper ground, vermilion chapter seals, KaiTi + Georgia typography, three fresh ink-wash AI plates, a new calibrated native bar chart of all 13 chapters (385 sections), a native semantic Five-Factors comparison table, three Slide-local Morph arcs (6 matched pairs), and dual structured PPTX exports (~1.02 MB).",
+      "tags": [
+        "Culture",
+        "Chinese",
+        "Story 9:16",
+        "Quick",
+        "Layout Template",
+        "EPUB Source",
+        "Verbatim Quotes",
+        "Native Charts",
+        "Native Tables",
+        "Morph"
+      ],
+      "isNew": true,
+      "folder": "story_art_of_war_reading_cards/svg_final",
+      "generatedAt": "2026-12-13",
+      "cover": "01_cover.svg",
+      "pptx": "examples/story_art_of_war_reading_cards/exports/story_art_of_war_reading_cards.pptx",
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "cover",
+          "desc": "封面：孙子兵法 · 英译读书卡"
+        },
+        {
+          "file": "02_life_and_death.svg",
+          "title": "life and death",
+          "desc": "先问存亡，再问胜负"
+        },
+        {
+          "file": "03_five_factors.svg",
+          "title": "five factors",
+          "desc": "五事：道天地将法（原生语义对照表）"
+        },
+        {
+          "file": "04_deception.svg",
+          "title": "deception",
+          "desc": "兵者，诡道也"
+        },
+        {
+          "file": "05_calculations.svg",
+          "title": "calculations",
+          "desc": "多算者胜"
+        },
+        {
+          "file": "06_prolonged_war.svg",
+          "title": "prolonged war",
+          "desc": "久战无利"
+        },
+        {
+          "file": "07_win_without_fighting.svg",
+          "title": "win without fighting",
+          "desc": "不战而屈人之兵（水墨配图）"
+        },
+        {
+          "file": "08_know_both_sides.svg",
+          "title": "know both sides",
+          "desc": "知彼知己"
+        },
+        {
+          "file": "09_invincible_first.svg",
+          "title": "invincible first",
+          "desc": "先立于不败"
+        },
+        {
+          "file": "10_like_water.svg",
+          "title": "like water",
+          "desc": "兵形象水（水墨配图）"
+        },
+        {
+          "file": "11_thirteen_chapters.svg",
+          "title": "thirteen chapters",
+          "desc": "十三篇节数全览（385 节原生条形图）"
+        },
+        {
+          "file": "12_ending.svg",
+          "title": "ending",
+          "desc": "收尾：能不打，就不打"
+        }
+      ],
+      "pptxNative": "examples/story_art_of_war_reading_cards/exports/story_art_of_war_reading_cards_native_charts_tables.pptx"
+    },
+    {
+      "id": "ppt169_qianli_jiangshan_scroll",
+      "title": "千里江山图 · 十八岁的青绿",
+      "description": "北宋王希孟《千里江山图》博物馆展陈导赏 14 页（Default 完整流程 · 内置 narrative-keynote 风格工作区全面重制）— 100% 保留 6 幅 Wikimedia Commons 公有领域故宫真迹长卷高清扫描（零 AI 伪造画作），辅以 6 枚定制透明矿物颜料与画具标本切片（蓝铜矿石青、孔雀石石绿、赭石、毛笔、寿山石印与绢本卷轴）；暖古绢浅底与暗室展柜墨底节奏交替，严格依据 19 条故宫与权威史料区分蔡京题跋原典与梁清标外签定名，补齐 2 张 0.00 px 精校原生图表（904 年六阶段递藏跨度条形图 + 2017 午门特展 46 天/45 天圆环图）与 2 张原生语义表（五遍设色工艺表 + 文献影像溯源表）、3 条主体长卷 Morph（25:1 全卷定位条自右向左推演、长桥细部推镜、烟波卷轴与石印收官）、全 14 页策展讲稿，双版 PPTX 体积压缩至 2.4/2.5 MB",
+      "icon": "🏞️",
+      "color": "#1B5E78",
+      "style": "culture",
+      "styleName": "故宫暗室展柜 · 青绿绢本长卷",
+      "desc": "A fourteen-page 16:9 Simplified Chinese museum exhibition keynote on Wang Ximeng's A Thousand Li of Rivers and Mountains (1113, Palace Museum) — rebuilt on PPT Master v6.11.0 Default Generate with the bundled narrative-keynote Style workspace. Preserves 6 authentic public-domain Palace Museum / Wikimedia Commons handscroll scans (zero AI-forged paintings) paired with 6 transparent mineral-pigment and studio specimen slices (azurite, malachite, ochre dish, Song brush, carved seal, silk scroll). Alternates aged-silk parchment with dark-room gallery obsidian; grounded strictly in 19 verified art-history facts (distinguishing Cai Jing's 1113 colophon from Liang Qingbiao's Qing attribution); adds 2 calibrated native PowerPoint charts (904-year provenance span bar and 2017 exhibition 46/45-day doughnut), 2 native semantic tables (five-layer pigment craft and archival provenance), 3 focal-subject scroll Morph arcs (right-to-left panoramic locator glide, bridge detail zoom, and closing scroll-and-seal finale), full curator speaker notes, and compact 2.4/2.5 MB dual PPTX exports.",
+      "tags": [
+        "Culture",
+        "Chinese",
+        "Narrative Keynote",
+        "Style Template",
+        "Public Domain Scan",
+        "Native Charts",
+        "Native Tables",
+        "Morph",
+        "Default Route"
+      ],
+      "isNew": true,
+      "folder": "ppt169_qianli_jiangshan_scroll/svg_final",
+      "generatedAt": "2026-12-13",
+      "cover": "01_cover.svg",
+      "pptx": "examples/ppt169_qianli_jiangshan_scroll/exports/ppt169_qianli_jiangshan_scroll.pptx",
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "封面 · 千里江山图",
+          "desc": "暗室展柜光束下的故宫卷首真迹扫描与青绿朱砂竖印"
+        },
+        {
+          "file": "02_boy_and_colophon.svg",
+          "title": "十八岁“希孟”与唯一孤本",
+          "desc": "北宋政和三年蔡京题跋原典考据与半年成画四步轨迹"
+        },
+        {
+          "file": "03_scale_1191cm.svg",
+          "title": "十一米九的尺幅震撼",
+          "desc": "纵 51.5 × 横 1191.5 cm、25:1 全卷缩略图与传统自右向左展卷序"
+        },
+        {
+          "file": "04_act1_scroll_start.svg",
+          "title": "第一幕 · 卷首入画",
+          "desc": "暗室展柜细读卷首真迹与底部 25:1 朱砂定位条右端起势"
+        },
+        {
+          "file": "05_act2_peaks_and_bridge.svg",
+          "title": "第二幕 · 重峦与长桥",
+          "desc": "中段双联真迹展柜呈现石青石绿浑厚主高潮与阔水跨江轻盈"
+        },
+        {
+          "file": "06_five_layer_pigments.svg",
+          "title": "五遍设色矿物工艺",
+          "desc": "原生语义五层工艺表与蓝铜矿石青、孔雀石石绿、赭石、毛笔透明标本"
+        },
+        {
+          "file": "07_scroll_rhythm_panorama.svg",
+          "title": "自右至左展卷韵律",
+          "desc": "长卷疏密浑厚四大支点与长桥细部红框推镜预演"
+        },
+        {
+          "file": "08_life_in_landscape.svg",
+          "title": "画中人烟与元代溥光跋",
+          "desc": "双联细部放大跨江长桥与山坳村舍瀑布，引元僧溥光“众星之孤月”评语"
+        },
+        {
+          "file": "09_act3_scroll_end.svg",
+          "title": "终幕 · 卷尾归寂与题跋",
+          "desc": "末段孤峰烟波与蔡京、溥光纸本题跋真迹，定位条抵达 1191.5 cm 终章"
+        },
+        {
+          "file": "10_provenance_900_years.svg",
+          "title": "九百零四年九手递藏",
+          "desc": "1113–2017 六大阶段跨度 0.00 px 原生条形图与确切九手年表"
+        },
+        {
+          "file": "11_rare_exhibitions.svg",
+          "title": "为何展出 46 天便休养三年",
+          "desc": "2017 故宫午门特展 91 天全期中 46 天在展 vs 45 天撤展原生圆环图"
+        },
+        {
+          "file": "12_contemporary_resonance.svg",
+          "title": "从展柜到舞台 · 只此青绿",
+          "desc": "2021 国家大剧院首演、2022 春晚到 50 城 400 场当代文化传扬"
+        },
+        {
+          "file": "13_closing.svg",
+          "title": "结语 · 跨越九百年的约定",
+          "desc": "暗室烟波卷轴与寿山石印 Morph 升华：留出一下午慢慢看完"
+        },
+        {
+          "file": "14_sources_attribution.svg",
+          "title": "权威文献与影像溯源",
+          "desc": "F001–F019 文献档案与 Wikimedia Commons 公版真迹版权原生语义表"
+        }
+      ],
+      "pptxNative": "examples/ppt169_qianli_jiangshan_scroll/exports/ppt169_qianli_jiangshan_scroll_native_charts_tables.pptx"
+    },
+    {
+      "id": "ppt169_teachers_day_chalkboard",
+      "title": "粉笔写下的节日 · 教师节黑板报",
+      "description": "教师节教室黑板报中文专题 13 页（Default 完整流程全面升级）— 严格溯源教育部官网、《2025 年全国教育事业发展统计公报》、UNESCO 与《论语》《师说》《宋史》等 36 条已核事实，梳理 1931–1985 四次寻日与 44 天立法接力、1,870.10 万专任教师学段分布与学历结构（明示七学段合计差额、学前专科与中职双师型独立单列）、世界五国设节渊源及程门立雪/师说考据（「受业」不误作「授业」）；深板岩绿黑板肌理配全套新生成 6 枚透明手绘粉笔插画切片、2 张 0.0 px 精校原生图表、2 张原生语义表、33 枚 Office 预设、35 处细线图标、3 组语义主角 Morph（年代丝带、1,870.10 万指标牌、「师道·典源」粉笔方章）、全 13 页讲稿及 2.6 MB 双版 PPTX",
+      "icon": "🧑‍🏫",
+      "color": "#1B3127",
+      "style": "culture",
+      "styleName": "教室黑板报 · 手绘粉笔专题",
+      "desc": "A thirteen-page 16:9 Simplified Chinese classroom chalkboard wall-newspaper on Teachers' Day — rebuilt on PPT Master v6.11.0 Default Generate from 36 verified facts (Ministry of Education 2025 Statistical Bulletin, UNESCO, and primary classical texts). Traces the 1931–1985 four historical dates and 44-day legislative relay, China's 18.70M full-time teachers across seven tiers (explicitly separating the 0.68M tier-sum residual and non-comparable preschool/vocational degree definitions), World Teachers' Day across six nations/bodies, and primary classical texts. Features a tactile slate-green chalkboard field with 6 fresh transparent chalk-drawn vignettes, 2 calibrated native PowerPoint charts, 2 native semantic tables, 33 Office preset shapes, 35 tabler-outline icons, 3 focal-subject Morph arcs, complete Chinese speaker notes, and dual 2.6 MB PPTX exports.",
+      "tags": [
+        "Culture",
+        "Chinese",
+        "Chalkboard",
+        "AI Illustration",
+        "Native Charts",
+        "Native Tables",
+        "Morph",
+        "Default Route"
+      ],
+      "isNew": true,
+      "folder": "ppt169_teachers_day_chalkboard/svg_final",
+      "generatedAt": "2026-12-13",
+      "cover": "01_cover.svg",
+      "pptx": "examples/ppt169_teachers_day_chalkboard/exports/ppt169_teachers_day_chalkboard.pptx",
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "封面 · 粉笔写下的节日",
+          "desc": "第 42 个教师节教室黑板报专题总版头与手绘粉笔讲台"
+        },
+        {
+          "file": "02_why_sep10.svg",
+          "title": "为何定在 9 月 10 日",
+          "desc": "新生入学伊始与九月节稀两大考量、三大行业节日与不放假口径"
+        },
+        {
+          "file": "03_four_dates_early.svg",
+          "title": "四次寻日（上）",
+          "desc": "1931「六·六」教育界自发倡议与 1939「八·二七」孔子诞辰暂行办法"
+        },
+        {
+          "file": "04_four_dates_modern.svg",
+          "title": "四次寻日（下）与总表",
+          "desc": "1951「五·一」兼设到 1985 人大立法定格 —— 原生语义沿革总表"
+        },
+        {
+          "file": "05_1984_motion_chain.svg",
+          "title": "44 天立法接力",
+          "desc": "从王梓坤清晨灵感、北师大七教授联名到 1985.1.21 决议落槌"
+        },
+        {
+          "file": "06_first_teachers_day_1985.svg",
+          "title": "首届教师节三幕实景",
+          "desc": "1985 年首届慰问信、万人大会、11,871 项省级表彰与 2026 官方主题"
+        },
+        {
+          "file": "07_board_turn_divider.svg",
+          "title": "今天有多少老师",
+          "desc": "教育部 2025 公报三大宏观基数：1,870.10 万专任教师托举 2.80 亿学子"
+        },
+        {
+          "file": "08_teacher_scale_by_tier.svg",
+          "title": "1,870.10 万教师学段分布",
+          "desc": "七学段专任教师规模原生柱状图（明示分学段合计与总数 0.68 万差额）"
+        },
+        {
+          "file": "09_education_degree_ratio.svg",
+          "title": "学历结构与生师比",
+          "desc": "四学段「本科及以上」同口径原生条形图，学前专科与中职双师型独立单列"
+        },
+        {
+          "file": "10_world_teachers_day.svg",
+          "title": "放眼全球：世界教师日",
+          "desc": "UNESCO 世界教师日与中印韩美泰五国设节渊源原生语义对照表"
+        },
+        {
+          "file": "11_chengmen_snow_story.svg",
+          "title": "程门立雪 · 宋史典故",
+          "desc": "手绘粉笔雪门意象与《宋史·杨时传》四十仍拜师、门外雪深一尺原典"
+        },
+        {
+          "file": "12_classical_teacher_quotes.svg",
+          "title": "墙角摘抄栏 · 师道四句",
+          "desc": "《论语》与韩愈《师说》四则原典（考据保留「受业」不改作「授业」）"
+        },
+        {
+          "file": "13_chalkboard_tribute_closing.svg",
+          "title": "写给老师的黑板寄语",
+          "desc": "不放假的 9 月 10 日三件致谢小事与全卷 36 条权威资料溯源"
+        }
+      ],
+      "pptxNative": "examples/ppt169_teachers_day_chalkboard/exports/ppt169_teachers_day_chalkboard_native_charts_tables.pptx"
+    },
+    {
+      "id": "ppt169_night_shelf_creative_pitch",
+      "title": "The Night Shelf",
+      "description": "英文独立书店创意战役提案 14 页（Default 完整流程 · 内置 creative-pitch 风格工作区全面升级）— 为虚构独立书店 Fog & Fern Books 策划深秋夜读仪式战役「The Night Shelf」（虚构客户、预算与创意物料全程透明标注），受众洞察严格引自美国 BLS 时间使用调查（2025）、Pew 阅读调研、NEA、英国 NLT 与随机对照睡眠试验（不跨国混算）；深夜海军蓝与暖羊皮纸节奏交替，含 4 幅定制台灯/候车亭/床头书签/暮色橱窗实景概念图与 1 幅柔暗收官底版、2 张 0.0 px 精校原生图表、2 张原生语义表（六周投放排期与 $16,000 预算明细）、3 组语义主角 Morph（新月徽标转页、裁切图推镜展开全幅主视觉、暮色时间信标跨 3 页滑行）、全 14 页创意总监讲稿及 1.6 MB 双版 PPTX",
+      "icon": "🌙",
+      "color": "#141A26",
+      "style": "business",
+      "styleName": "Creative Pitch · Nocturnal Lamplight",
+      "desc": "A fourteen-page 16:9 English creative agency campaign pitch for fictional independent bookstore Fog & Fern Books — rebuilt on PPT Master v6.11.0 Default Generate with the bundled creative-pitch Style workspace. Grounds audience truth strictly in separate national studies (U.S. BLS ATUS 2025, Pew Oct 2025, NEA SPPA, UK NLT, Norwegian SHOT2022, and a randomised bedtime-reading trial) while disclosing fictional client, budget ($16,000), and AI concept visuals throughout. Alternates nocturnal midnight navy with warm reading-lamp parchment; includes 4 bespoke campaign artworks plus 1 image_treat dimmed closing plate, 2 calibrated native PowerPoint charts, 2 native semantic tables (6-week rollout and budget), 17 Office presets (including the signature crescent moon emblem), 3 focal-subject Morph arcs (emblem transition, cropped-to-cinema hero push-in, and 3-slide time-beacon glide), full creative-director notes, and dual 1.6 MB PPTX exports.",
+      "tags": [
+        "Business",
+        "Creative Pitch",
+        "Style Template",
+        "English",
+        "AI Illustration",
+        "Illustrative Data",
+        "Native Charts",
+        "Native Tables",
+        "Morph",
+        "Default Route"
+      ],
+      "isNew": true,
+      "folder": "ppt169_night_shelf_creative_pitch/svg_final",
+      "generatedAt": "2026-12-13",
+      "cover": "01_cover.svg",
+      "pptx": "examples/ppt169_night_shelf_creative_pitch/exports/ppt169_night_shelf_creative_pitch.pptx",
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "The Night Shelf",
+          "desc": "Nocturnal brass-lamp cover pitching Fog & Fern Books' late-autumn print ritual (Fictional client)"
+        },
+        {
+          "file": "02_audience_truth_night.svg",
+          "title": "The Night Is Spoken For",
+          "desc": "AASM 83% bedtime screen habit and Norway +59% insomnia / −24m sleep dose-response cost"
+        },
+        {
+          "file": "03_time_gap_chart.svg",
+          "title": "A Time Problem (BLS ATUS)",
+          "desc": "9.7× daily TV vs. personal reading gap across age groups (U.S. 2025) — native grouped bar chart"
+        },
+        {
+          "file": "04_reading_format_decline.svg",
+          "title": "Print Still Leads (Pew / NEA)",
+          "desc": "64% U.S. print reach alongside thinning daily habit and UK youth low — native horizontal bar chart"
+        },
+        {
+          "file": "05_sleep_proof_and_task.svg",
+          "title": "Reading in Bed Works",
+          "desc": "Randomised +14 pp self-reported sleep benefit and 3,700+ ABA independent member stores"
+        },
+        {
+          "file": "06_the_idea.svg",
+          "title": "The Creative Idea",
+          "desc": "Give the night back to reading — cropped lamplight preview introducing the campaign ritual"
+        },
+        {
+          "file": "07_hero_execution.svg",
+          "title": "Hero Key Visual",
+          "desc": "Full-width 1280×548 lamplight key visual expanding via Morph: One hour. One lamp. One chapter."
+        },
+        {
+          "file": "08_ooh_transit_poster.svg",
+          "title": "OOH · Dusk Commute",
+          "desc": "5:30 PM illuminated neighborhood bus-shelter vitrine concept mockup"
+        },
+        {
+          "file": "09_social_bookmark_ritual.svg",
+          "title": "Social & Bedside Bookmark",
+          "desc": "9:30 PM phone-down social ritual and 7-night letterpress tally bookmark specimen"
+        },
+        {
+          "file": "10_instore_dusk_window.svg",
+          "title": "In-Store · Friday Shelf",
+          "desc": "5:00 PM dusk window display and 7–9 PM Friday Night Shelf community browse"
+        },
+        {
+          "file": "11_touchpoint_rollout_matrix.svg",
+          "title": "6-Week Rollout Matrix",
+          "desc": "Integrated five-touchpoint production cadence from press check to final Friday night — native table"
+        },
+        {
+          "file": "12_budget_measurement.svg",
+          "title": "Budget & Neighborhood Proof",
+          "desc": "Illustrative $16,000 6-week budget alongside four observable store-register signals — native table"
+        },
+        {
+          "file": "13_closing_approval.svg",
+          "title": "Next Steps · Light the Shelf",
+          "desc": "Three pre-launch sign-off gates over dimmed nocturnal hero backdrop"
+        },
+        {
+          "file": "14_appendix_sources_disclosure.svg",
+          "title": "Provenance & Disclosure",
+          "desc": "Complete F001–F013 separate-study ledger and fictional/AI rights disclosure"
+        }
+      ],
+      "pptxNative": "examples/ppt169_night_shelf_creative_pitch/exports/ppt169_night_shelf_creative_pitch_native_charts_tables.pptx"
+    },
+    {
+      "id": "ppt169_every_day_counts_proposal",
+      "title": "Every Day Counts",
+      "description": "英文学区出勤率恢复方案提案 14 页（Default 完整流程 · 内置 solution-proposal 风格工作区全面升级）— 基于 NYC DOE 2016–2023 两份公开出勤 CSV（按学生人数加权汇总）、ERIC ED617466 ESSA 指南与英国 GOV.UK 出勤治理规范，以「以支持替代指责」的三级干预体系回应学区慢性缺勤难题（虚构咨询方 Lantern Education Partners、客户 Riverbend Unified 及报价/人员/模拟恢复幅度全程标注 Illustrative）；含 4 张 0.0 px 精校原生图表（含 7 年趋势折线、分年级对比柱图、学校严重度堆叠柱图与模拟恢复 ChartEx 瀑布图）、3 张原生语义表、3 幅定制校园晨光氛围图、3 组语义主角 Morph（核心卡片、三级金字塔色带、四阶段箭头）、全 14 页提案讲稿及极轻量 636/656 KB 双版 PPTX",
+      "icon": "🏫",
+      "color": "#173B47",
+      "style": "business",
+      "styleName": "Solution Proposal · Civic Attendance Plan",
+      "desc": "A fourteen-page 16:9 English school-district solution proposal — rebuilt on PPT Master v6.11.0 Default Generate with the bundled solution-proposal Style workspace. Grounded in student-weighted aggregates from two NYC Open Data attendance CSVs (2016–2023), ERIC ED617466 ESSA guidance, and UK DfE GOV.UK policy, while explicitly marking fictional parties (Lantern Education Partners, Riverbend Unified), fees ($185K/$390K/$540K), and modeled Year-1 recovery (−11.5 pp) as Illustrative throughout. Features 4 calibrated native PowerPoint charts (7-year line, grade-band clustered column, severity-tier stacked column, and ChartEx recovery waterfall), 3 native semantic tables, 3 bespoke sunlit-campus photos, 21 Office preset shapes, 28 tabler-outline icons, 3 focal-subject Morph arcs, complete board-presenter speaker notes, and ultra-lean 636/656 KB standard + native-chart/table PPTX exports.",
+      "tags": [
+        "Business",
+        "Solution Proposal",
+        "Style Template",
+        "English",
+        "CSV Data",
+        "Illustrative Data",
+        "Native Charts",
+        "Native Tables",
+        "Morph",
+        "Default Route"
+      ],
+      "isNew": true,
+      "folder": "ppt169_every_day_counts_proposal/svg_final",
+      "generatedAt": "2026-12-13",
+      "cover": "01_cover.svg",
+      "pptx": "examples/ppt169_every_day_counts_proposal/exports/ppt169_every_day_counts_proposal.pptx",
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "Every Day Counts",
+          "desc": "Sunlit classroom cover framing the 12-month attendance recovery proposal (Illustrative)"
+        },
+        {
+          "file": "02_executive_summary.svg",
+          "title": "Executive Summary",
+          "desc": "Verified NYC/U.S. chronic absence reality paired with illustrative $390K Option B three-tier plan"
+        },
+        {
+          "file": "03_nyc_multiyear_trend.svg",
+          "title": "Multi-Year Urban Trend",
+          "desc": "7-year NYC student-weighted chronic absence trend (25.7%→40.2%→36.3%) — native line chart"
+        },
+        {
+          "file": "04_grade_risk_profile.svg",
+          "title": "Grade-Band Risk Profile",
+          "desc": "Pre-K through Grade 12 pre- vs. post-pandemic shift and 3-stage dropout cascade — native column chart"
+        },
+        {
+          "file": "05_school_equity_dispersion.svg",
+          "title": "School Severity & Equity",
+          "desc": "NYC school severity-tier distribution shift (48.7% at 40%+) and 3.1× inter-district spread — native stacked column"
+        },
+        {
+          "file": "06_root_causes_essa.svg",
+          "title": "Four Root Causes & ESSA Fit",
+          "desc": "Health barriers, aversions, disengagement, and myths aligned to zero-burden ESSA reporting"
+        },
+        {
+          "file": "07_three_tier_pivot.svg",
+          "title": "Three-Tier System Architecture",
+          "desc": "Welcoming morning threshold paired with staggered Tier 1–3 support pyramid"
+        },
+        {
+          "file": "08_tiered_intervention_matrix.svg",
+          "title": "Three-Tier Intervention Matrix",
+          "desc": "Matching risk triggers to ESSA/GOV.UK health and family actions — native semantic table"
+        },
+        {
+          "file": "09_shared_governance.svg",
+          "title": "Shared Governance Ecosystem",
+          "desc": "Four-stage operating cadence uniting parents, schools, district board, and health partners"
+        },
+        {
+          "file": "10_delivery_roadmap.svg",
+          "title": "12-Month Delivery Roadmap",
+          "desc": "Four gated phases (Baseline → EWS/Tier 1 → Tier 2/3 Hubs → District Scale) — native semantic table"
+        },
+        {
+          "file": "11_commercial_options.svg",
+          "title": "Commercial Options & Scope",
+          "desc": "Three costed options ($185K / $390K Rec. / $540K Illustrative) with explicit exclusions — native table"
+        },
+        {
+          "file": "12_modeled_recovery_bridge.svg",
+          "title": "Modeled Year-1 Recovery Bridge",
+          "desc": "Illustrative chronic absence reduction bridge (36.0% → 24.5%, −11.5 pp) — native ChartEx waterfall"
+        },
+        {
+          "file": "13_risks_and_dependencies.svg",
+          "title": "Delivery Risks & Safeguards",
+          "desc": "Four operational risks paired with safeguards, client obligations, and scope exclusions"
+        },
+        {
+          "file": "14_decision_next_step.svg",
+          "title": "Board Decision & Next Steps",
+          "desc": "Option B authorization motion and Week 1 / Day 15 / Day 45 launch milestones"
+        }
+      ],
+      "pptxNative": "examples/ppt169_every_day_counts_proposal/exports/ppt169_every_day_counts_proposal_native_charts_tables.pptx"
+    },
+    {
+      "id": "a4_tea_six_classes",
+      "title": "中国茶六大类",
+      "description": "A4 竖版新中式水墨茶谱手账 10 页（Default 完整流程全面升级）— 严格依据 GB/T 30766-2014 与中国茶叶博物馆等 36 条公开事实，沿发酵度由浅入深拆解绿、白、黄、青（乌龙）、红、黑六大茶类的核心工序、代表名茶、汤色特征、冲泡水温与选购避坑，诚实保留所有 NO DATA 边界并并列明示水温/时长两说冲突；暖宣纸松烟墨配六类专属茶汤语义色，含 1 幅全出血水墨封面与 6 枚透明植物茶器切片、2 张 0.0 px 精校原生图表（水温上下限分组柱图 + 第 1–4 泡出汤递进折线图）、1 张 6×7 全景速查原生语义表、89 枚 Office 预设、50 处细线图标、P02→P08 连续跨页发酵轴 Morph、全 10 页茶席讲稿及双版 PPTX（5.4 MB）",
+      "icon": "🍵",
+      "color": "#3D6B4F",
+      "style": "culture",
+      "styleName": "新中式水墨茶谱 · A4 打印手账",
+      "desc": "A ten-page A4 portrait (1240×1754) Simplified Chinese ink-wash tea manual — rebuilt on PPT Master v6.11.0 Default Generate from 36 verified facts (GB/T 30766-2014, China National Tea Museum, and reference guides). Maps green, white, yellow, oolong, black, and dark teas along a continuous fermentation axis that Morphs across P02–P08, pairing warm xuan-paper minimalism with six authentic tea-liquor colors and transparent NO DATA / temperature-conflict disclosures. Includes 1 ink-wash cover and 6 transparent sliced botanical/teaware PNGs, 2 calibrated native PowerPoint charts (brewing temperature bounds and 4-steep gongfu timing progression), 1 six-by-seven panoramic semantic comparison table, 89 Office preset shapes, 50 tabler-outline icon placements, full Chinese tea-docent speaker notes, and dual 5.4 MB standard + native-chart/table PPTX exports.",
+      "tags": [
+        "Culture",
+        "Chinese",
+        "A4 Print",
+        "Ink Notes",
+        "AI Illustration",
+        "Native Charts",
+        "Native Tables",
+        "Morph",
+        "Default Route"
+      ],
+      "isNew": true,
+      "folder": "a4_tea_six_classes/svg_final",
+      "generatedAt": "2026-12-13",
+      "cover": "01_cover.svg",
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "封面 · 中国茶六大类",
+          "desc": "新中式宣纸水墨封面与六类茶汤色标速览"
+        },
+        {
+          "file": "02_overview.svg",
+          "title": "六大茶类总览",
+          "desc": "发酵光谱坐标与六类常规冲泡建议水温上下限原生分组柱图"
+        },
+        {
+          "file": "03_green_tea.svg",
+          "title": "01 绿茶 · 杀青锁鲜",
+          "desc": "五步核心工艺、清汤绿叶特征、西湖龙井/碧螺春与冲泡避坑"
+        },
+        {
+          "file": "04_white_tea.svg",
+          "title": "02 白茶 · 不揉不炒",
+          "desc": "极简萎凋干燥两步法、白毫银针/白牡丹与新老白茶出汤节奏"
+        },
+        {
+          "file": "05_yellow_tea.svg",
+          "title": "03 黄茶 · 轻发酵闷黄",
+          "desc": "杀青后/毛火后闷黄双节点、黄叶黄汤与君山银针/蒙顶/霍山黄芽"
+        },
+        {
+          "file": "06_oolong_tea.svg",
+          "title": "04 青茶（乌龙茶）· 做青生香",
+          "desc": "8%–85% 氧化标尺、摇青做青工艺与武夷岩茶/铁观音/凤凰单丛/阿里山"
+        },
+        {
+          "file": "07_black_tea.svg",
+          "title": "05 红茶 · 红艳明亮",
+          "desc": "全发酵五步竖向流、祁门红茶与大杯/工夫水温两说对照"
+        },
+        {
+          "file": "08_dark_tea.svg",
+          "title": "06 黑茶 · 渥堆陈韵",
+          "desc": "微生物渥堆后发酵、普洱熟茶/茯砖/六堡茶与工夫泡/茶壶煮双法"
+        },
+        {
+          "file": "09_comparison_matrix.svg",
+          "title": "六大茶类全景对照矩阵",
+          "desc": "6 行 × 7 列全景速查原生语义表与三处冲突边界速记"
+        },
+        {
+          "file": "10_brewing_sources.svg",
+          "title": "工夫出汤曲线与权威来源",
+          "desc": "碧螺春/新白茶/武夷岩茶第 1–4 泡出汤递进原生折线图与 F001–F036 溯源"
+        }
+      ],
+      "pptx": "examples/a4_tea_six_classes/exports/a4_tea_six_classes.pptx",
+      "pptxNative": "examples/a4_tea_six_classes/exports/a4_tea_six_classes_native_charts_tables.pptx"
+    },
+    {
+      "id": "ppt169_how_color_works_workshop",
+      "title": "How Color Works",
+      "description": "90 分钟色彩原理实战工作坊英文课件 14 页（Default 完整流程 · 内置 workshop-teaching 风格工作区全面升级）— 故意采用完全中性的光学实验室暖纸底色，让整页唯一饱和像素全部留给被研究的光学与色彩标本；从 380–700 nm 光谱、S/M/L 视锥细胞峰值、RGB/CMYK 互补与 HSL 12.8× 亮度陷阱，一路讲到现场同时对比视错觉、大都会博物馆 CC0 葛饰北斋《神奈川冲浪里》实测像素面积占比拆解（73.5% 中性底色）、红绿色觉障碍、WCAG 对比度公式与两场限时 Studio Lab 修复演练；含 3 张 0.0 px 精校原生图表、2 张原生语义表、2 条原生 OMML 公式、6 张可点击实链工具卡、49 处细线图标、3 组语义 Morph、全 14 页讲师控场讲稿及双版 PPTX（仅 2.3 MB）",
+      "icon": "🎨",
+      "color": "#2563EB",
+      "style": "education",
+      "styleName": "Workshop Teaching · Optical Lab",
+      "desc": "A fourteen-page 16:9 English 90-minute hands-on color-science workshop — rebuilt on PPT Master v6.11.0 Default Generate with the bundled workshop-teaching Style workspace. Uses an optically neutral warm-paper laboratory grid so the only saturated pixels on any slide are the optical proofs, specimens, charts, and museum artwork under study. Covers the 380–700 nm spectrum, S/M/L cone peaks, additive RGB vs. subtractive CMYK, HSL's 12.8× luminance disparity, a live simultaneous-contrast optical illusion, a pixel-measured 5-color weight extraction of Hokusai's Great Wave (Met Museum CC0, 73.5% quiet neutral ground), red-green CVD prevalence, WCAG 2.1/2.2 contrast engineering, and two timed Studio Labs. Includes 3 calibrated native PowerPoint charts, 2 native semantic tables, 2 native OMML math formulas, 6 clickable live-tool cards, 49 tabler-outline icons, 3 semantic Morph pairs, facilitator speaker notes, and dual 2.3 MB standard + native-chart/table PPTX exports.",
+      "tags": [
+        "Education",
+        "Workshop Teaching",
+        "Style Template",
+        "English",
+        "Native Charts",
+        "Native Tables",
+        "Native Formulas",
+        "Hyperlinks",
+        "Morph",
+        "Default Route"
+      ],
+      "isNew": true,
+      "folder": "ppt169_how_color_works_workshop/svg_final",
+      "generatedAt": "2026-12-13",
+      "cover": "01_cover.svg",
+      "pptx": "examples/ppt169_how_color_works_workshop/exports/ppt169_how_color_works_workshop.pptx",
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "How Color Works",
+          "desc": "Quiet optical-lab cover with glass prism spectral dispersion"
+        },
+        {
+          "file": "02_roadmap_warmup.svg",
+          "title": "Workshop Roadmap",
+          "desc": "Four 90-minute modules, two timed Studio Labs, and warm-up poll"
+        },
+        {
+          "file": "03_visible_spectrum.svg",
+          "title": "Visible Light (380–700 nm)",
+          "desc": "Continuous electromagnetic spectrum and soft-edge reference comparison"
+        },
+        {
+          "file": "04_human_eye_cones.svg",
+          "title": "Retinal Cones (S/M/L)",
+          "desc": "Transparent eye anatomy paired with calibrated cone peak wavelength chart (420/534/563 nm)"
+        },
+        {
+          "file": "05_additive_subtractive.svg",
+          "title": "Additive RGB vs. Subtractive CMYK",
+          "desc": "Venn optics paired with native 5-column color-systems comparison matrix"
+        },
+        {
+          "file": "06_perceptual_spaces.svg",
+          "title": "The HSL 12.8× Brightness Gap",
+          "desc": "Calibrated WCAG relative luminance chart across HSL L=50% hues + native OMML formula"
+        },
+        {
+          "file": "07_simultaneous_contrast.svg",
+          "title": "Live Optical Illusion",
+          "desc": "Simultaneous contrast proof demonstrating pixel-identical #8A857C squares"
+        },
+        {
+          "file": "08_palette_harmony_specimen.svg",
+          "title": "Hokusai Palette Weight Study",
+          "desc": "Met Museum CC0 Great Wave with pixel-measured 5-color area proportion bar (73.5% neutral)"
+        },
+        {
+          "file": "09_exercise_1_palette_repair.svg",
+          "title": "Studio Lab 1 · Palette Repair",
+          "desc": "Timed before/after dashboard repair fixing rainbow ramp, yellow contrast, and hue-only dots"
+        },
+        {
+          "file": "10_color_vision_deficiency.svg",
+          "title": "Color Vision Deficiency (CVD)",
+          "desc": "Calibrated prevalence chart (8% men vs. 0.5% women) and deuteranopia dual-coding proof"
+        },
+        {
+          "file": "11_wcag_contrast.svg",
+          "title": "WCAG Contrast Engineering",
+          "desc": "Native OMML contrast ratio formula, live verified swatches, and WCAG 2.1/2.2 threshold table"
+        },
+        {
+          "file": "12_exercise_2_wcag_audit.svg",
+          "title": "Studio Lab 2 · Accessible UI Audit",
+          "desc": "Timed before/after billing-card audit resolving four measured WCAG/CVD violations"
+        },
+        {
+          "file": "13_rules_60_30_10.svg",
+          "title": "60-30-10 & Uniform Ramps",
+          "desc": "Spatial allocation ratio, rainbow vs. perceptually uniform ramps, and 4 pre-ship checks"
+        },
+        {
+          "file": "14_toolkit_takeaways.svg",
+          "title": "Takeaways & Free Toolkit",
+          "desc": "Three daily studio habits paired with six clickable live color/contrast tools"
+        }
+      ],
+      "pptxNative": "examples/ppt169_how_color_works_workshop/exports/ppt169_how_color_works_workshop_native_charts_tables.pptx"
+    },
+    {
+      "id": "ppt169_brutalism_field_guide",
+      "title": "Brutalism: An Architectural Field Guide",
+      "description": "粗野主义建筑实地指南英文专刊 15 页（Default 完整流程全面升级）— 严格取材自维基百科《Brutalist architecture》词条，系统梳理从 1950 瑞典 nybrutalism、史密森夫妇与班纳姆宣言，到 1960 年代全球市政与校园浪潮、五大洲地域分布、气候风化与 2005 英国拆除公投争议、正反辩论、保护胜利（含 2026 伦敦南岸中心获二级保护）与 2015 后新粗野主义复兴（王澍宁波博物馆）及便携五步实地识别清单；暖清水混凝土纸底配碳黑块面与朱红结构线，收录 7 幅经 image_treat 混凝土单色/双色调处理的 Wikimedia Commons 真实地标摄影（均带清晰署名与来源台账）、3 张 0.0 px 精校原生图表、2 张原生语义表、32 枚 Office 预设形状、35 处实心图标、3 组跨页 Morph、全 15 页策展讲稿及 2.4 MB 标准/原生图表表格双版 PPTX",
+      "icon": "🏢",
+      "color": "#141210",
+      "style": "design",
+      "styleName": "Brutalist Architectural Monograph",
+      "desc": "A fifteen-page 16:9 English architectural monograph and field guide to Brutalism — rebuilt on PPT Master v6.11.0 Default Generate from the English Wikipedia Brutalist architecture article. Traces the movement from 1950 Swedish nybrutalism, the Smithsons, and Reyner Banham through the 1960s civic and campus boom, eight global regions, transatlantic and socialist monuments, maritime weathering, the 2005 UK Demolition poll, critics vs. defenders, heritage battles culminating in 2026 Southbank Centre Grade II listing, post-2015 Neobrutalism (Wang Shu's Ningbo Museum), and a five-point field checklist. Features 7 authentic Wikimedia Commons landmark photographs processed via image_treat.py (Barbican, Boston City Hall, National Theatre, Geisel Library, Genex Tower, Preston Bus Station, Ningbo Museum) with inline credits and provenance ledger, 3 calibrated native PowerPoint charts, 2 native semantic tables, 32 Office preset shapes, 35 chunk-filled icons, 3 cross-slide Morph pairs, full curator speaker notes, and dual 2.4 MB standard + native-chart/table PPTX exports.",
+      "tags": [
+        "Design",
+        "Architecture",
+        "Brutalist",
+        "English",
+        "Real Photography",
+        "Photo Treatment",
+        "Native Charts",
+        "Native Tables",
+        "Morph",
+        "Default Route"
+      ],
+      "isNew": true,
+      "folder": "ppt169_brutalism_field_guide/svg_final",
+      "generatedAt": "2026-12-13",
+      "cover": "01_cover.svg",
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "Brutalism: Field Guide",
+          "desc": "Monolithic split cover featuring Barbican Estate (London) and the raw-structure thesis"
+        },
+        {
+          "file": "02_etymology_lineage.svg",
+          "title": "From Nybrutalism to Béton Brut",
+          "desc": "1950–1966 etymological arc from Hans Asplund and the Smithsons to Reyner Banham"
+        },
+        {
+          "file": "03_chronological_wave.svg",
+          "title": "Peak Concrete (1960s Boom)",
+          "desc": "Chronological wave across 37 dated Wikipedia works peaking in the 1960s (49%) — native column chart"
+        },
+        {
+          "file": "04_formal_anatomy.svg",
+          "title": "Banham's Triad & Anatomy",
+          "desc": "Formal legibility, exhibited structure, as-found materials, modular volumes, and brickalism"
+        },
+        {
+          "file": "05_section_global.svg",
+          "title": "Part 02 · Civic Monuments",
+          "desc": "Monumental numeral divider indexing the global survey plates (06–10)"
+        },
+        {
+          "file": "06_regional_footprint.svg",
+          "title": "Global Footprint (8 Regions)",
+          "desc": "Distribution of 81 named built works across UK, US, Canada, Eastern Bloc, Asia, and beyond — native bar chart"
+        },
+        {
+          "file": "07_civic_diptych.svg",
+          "title": "Transatlantic Civic Diptych",
+          "desc": "Boston City Hall and London's Royal National Theatre photographed and analyzed side-by-side"
+        },
+        {
+          "file": "08_campus_brutalism.svg",
+          "title": "The Concrete University",
+          "desc": "UC San Diego's Geisel Library paired with UK and North American campus patronage"
+        },
+        {
+          "file": "09_eastern_bloc_global.svg",
+          "title": "Socialist Equality & Global Reach",
+          "desc": "Belgrade's Western City Gate (Genex Tower) vertical duotone alongside Eastern Bloc, Latin America & Vietnam"
+        },
+        {
+          "file": "10_canonical_dossier.svg",
+          "title": "Seven Canonical Landmarks",
+          "desc": "58-year archival field dossier from Villa Göth (1950) to Ningbo Museum (2008) — native table"
+        },
+        {
+          "file": "11_public_backlash.svg",
+          "title": "Why the Public Turned",
+          "desc": "2005 UK Demolition poll (8 of 12 Brutalist, 66.7%) and maritime weathering diagnostics — native donut chart"
+        },
+        {
+          "file": "12_critics_vs_defenders.svg",
+          "title": "Critics vs. Defenders",
+          "desc": "Five-dimension architectural dialectic contrasting cultural indictment against structural ethic — native table"
+        },
+        {
+          "file": "13_demolition_preservation.svg",
+          "title": "Saved or Razed",
+          "desc": "Preston Bus Station & 2026 Southbank Centre Grade II listing vs. the 1993–2019 demolished registry"
+        },
+        {
+          "file": "14_neobrutalism_revival.svg",
+          "title": "Post-2015 Neobrutalism Revival",
+          "desc": "Publishing resurgence, softer ecological palettes, and Wang Shu's Ningbo Museum (2008)"
+        },
+        {
+          "file": "15_field_checklist.svg",
+          "title": "How to Spot Brutalism",
+          "desc": "Portable five-point architectural field identification checklist and monograph colophon"
+        }
+      ],
+      "pptx": "examples/ppt169_brutalism_field_guide/exports/ppt169_brutalism_field_guide.pptx",
+      "pptxNative": "examples/ppt169_brutalism_field_guide/exports/ppt169_brutalism_field_guide_native_charts_tables.pptx"
+    },
+    {
+      "id": "a4_four_day_week_decision_memo",
+      "title": "Should We Pilot a 100-80-100 Four-Day Week?",
+      "description": "A4 竖版英文董事会咨询决策备忘录 11 页（Default 完整流程 · 内置 consulting-decision 风格工作区全面升级）— 基于 27 份公开研究与 72 条实证事实（英国 2022 试点及 2024 随访、葡萄牙与德国对照试点、冰岛 2015–19、比利时 2022 压缩工时法、南剑桥郡审计与学界反驳），以结论先行的金字塔结构评估 200 人咨询公司是否应推行「100-80-100」四天工作制，完整呈现统计不显著边界、冰岛/比利时宣传误区与咨询业 5 天客户覆盖风险，提出「先流程重构、再 6 个月轮班制阶段门控试点、设硬性熔断红线」的可逆方案；瑞士极简印刷网格零配图设计，含 4 张 0.0 px 精校原生图表、3 张原生语义对照表（国际试验台账、四方案矩阵、熔断红线记分卡）、20 枚 Office 预设形状、33 处双色图标、4 组跨页 Morph、全 11 页董事会讲稿，以及仅 135/154 KB 的标准/原生图表表格双版 PPTX",
+      "icon": "📄",
+      "color": "#102A43",
+      "style": "business",
+      "styleName": "Consulting Decision · A4 Board Memo",
+      "desc": "An eleven-page A4 portrait (1240×1754) English executive board decision memorandum — rebuilt on PPT Master v6.11.0 Default Generate with the bundled consulting-decision Style workspace and zero raster images. Grounded in 72 sourced facts across 27 reports (UK 2022 pilot & 2024 follow-up, Portugal and Germany controlled trials, Iceland 2015–19, Belgium 2022 compressed-hours law, South Cambridgeshire audit, and critical counter-evidence), it separates empirical findings from illustrative pilot scenarios and recommends a reversible, stage-gated 6-month staggered pilot after workflow redesign rather than firm-wide adoption or hour compression. Crafted in Swiss-minimal print typography (24 px read-close body) with 4 calibrated native PowerPoint charts, 3 native semantic tables (international ledger, option matrix, binding kill-criteria scorecard), 20 Office preset shapes, 33 phosphor-duotone icons, 4 deterministic cross-slide Morph pairs, complete boardroom speaker notes, and ultra-lean 135/154 KB standard + native-chart/table PPTX exports.",
+      "tags": [
+        "Business",
+        "Consulting Decision",
+        "Style Template",
+        "A4 Print",
+        "English",
+        "Native Charts",
+        "Native Tables",
+        "Morph",
+        "Default Route"
+      ],
+      "isNew": true,
+      "folder": "a4_four_day_week_decision_memo/svg_final",
+      "generatedAt": "2026-12-13",
+      "cover": "01_cover.svg",
+      "pptx": "examples/a4_four_day_week_decision_memo/exports/a4_four_day_week_decision_memo.pptx",
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "Executive Decision Memorandum",
+          "desc": "Should We Pilot a 100-80-100 Four-Day Week? — A4 print brief cover and central consultancy tension"
+        },
+        {
+          "file": "02_executive_summary.svg",
+          "title": "Executive Synthesis",
+          "desc": "Answer-first recommendation: reject firm-wide rollout or compressed hours; fund a gated 6-month staggered pilot"
+        },
+        {
+          "file": "03_uk_anchor_evidence.svg",
+          "title": "UK Anchor Study (2022–2024)",
+          "desc": "89% continuation vs. non-significant revenue/turnover caveats and revocable gift terms — native column chart"
+        },
+        {
+          "file": "04_wellbeing_retention.svg",
+          "title": "Wellbeing & Retention Economics",
+          "desc": "Replicated burnout and fatigue improvements (71% lower burnout) alongside 22% higher-burnout caveat — native horizontal bar"
+        },
+        {
+          "file": "05_international_ledger.svg",
+          "title": "International Evidence Ledger",
+          "desc": "Five European models compared (UK, Portugal, Germany, Iceland, Belgium) exposing two advocacy traps — native table"
+        },
+        {
+          "file": "06_critical_counter_evidence.svg",
+          "title": "Controlled Trials & Stress-Tests",
+          "desc": "Portugal controlled before/during shifts alongside Germany 2024, South Cambs audit, and macro ceilings — native grouped bar"
+        },
+        {
+          "file": "07_sector_execution_levers.svg",
+          "title": "Sector Reality & Survival Levers",
+          "desc": "Workflow redesign drives reversion down from 38% to 8%, paired with four commercial precedents — native horizontal bar"
+        },
+        {
+          "file": "08_option_evaluation_matrix.svg",
+          "title": "Option Evaluation Matrix",
+          "desc": "Status quo, Belgium compressed hours, firm-wide rollout, and gated staggered pilot scored side-by-side — native table"
+        },
+        {
+          "file": "09_risk_coverage_assessment.svg",
+          "title": "Risk & Role-Coverage Architecture",
+          "desc": "Mapping empirical failure modes to 50/50 Mon/Fri pods, realisation KPIs, and three-tier eligibility"
+        },
+        {
+          "file": "10_pilot_roadmap_kill_criteria.svg",
+          "title": "Pilot Roadmap & Kill Criteria",
+          "desc": "Phase 0 workflow redesign + Month-3/Month-6 stage-gate scorecard and auto-pause governance — native table"
+        },
+        {
+          "file": "11_board_decision.svg",
+          "title": "Board Decision Agenda",
+          "desc": "Three ballot-ready committee motions (R1–R3) funding preparation without committing to permanence"
+        }
+      ],
+      "pptxNative": "examples/a4_four_day_week_decision_memo/exports/a4_four_day_week_decision_memo_native_charts_tables.pptx"
+    },
+    {
+      "id": "ppt169_heatline_seed_pitch",
+      "title": "Heatline — Seed Round",
+      "description": "英文种子轮融资路演 15 页（Default 完整流程 · 内置 investor-pitch 风格工作区全面升级）— 虚构欧洲热泵安装商产能排程 SaaS 公司 Heatline（公司、产品、团队、ARR 与财务数字全程透明标注 Illustrative），所有外部市场、政策与安装工短缺证据严格引自 IEA、欧盟 EPBD、EHPA、Nesta、Ofgem/MCS 与 IRS 公开数据；暖建筑纸底配普鲁士深蓝封面/收官、赤橙证据强调与松绿增量对比，含 5 张 0.0 px 精校原生图表（含 ChartEx 瀑布图）、4 张原生语义对照表（含公开证据台账与资金用途表）、8 周产能排班矢量蓝图、20 枚 Office 预设形状、19 处细线图标、4 幅定制实景光影图、3 组跨页确定性 Morph、全 15 页英文路演讲稿，以及标准/原生图表表格双版 PPTX（仅 1.2 MB）",
+      "icon": "🔥",
+      "color": "#142238",
+      "style": "business",
+      "styleName": "Investor Pitch · Warm Architectural Ledger",
+      "desc": "A fifteen-page English seed-round investor pitch for Heatline — rebuilt on PPT Master v6.11.0 Default Generate with the bundled investor-pitch Style workspace. Heatline, its product, team, traction, and financials are explicitly disclosed as illustrative throughout, while every external market, policy, and installer-workforce figure is rigorously cited from IEA, European Commission EPBD, EHPA, Nesta, Ofgem/MCS, and IRS public records (including both the 2024 EU contraction / 2025 rebound and Nesta ICP nuances). Styled in warm architectural paper with Prussian-ink dark bookends, ember accents, and alpine green contrasts; includes 5 calibrated native PowerPoint charts (including a ChartEx waterfall), 4 native semantic tables (competition, bottom-up sizing, public evidence ledger, use of funds), an editable 8-week capacity-ledger vector blueprint, 20 Office preset shapes, 19 tabler-outline icons, 4 bespoke AI visuals, 3 deterministic cross-slide Morph pairs, full founder pitch speaker notes, and dual 1.2 MB standard + native-chart/table PPTX exports.",
+      "tags": [
+        "Business",
+        "Investor Pitch",
+        "Style Template",
+        "English",
+        "Illustrative Data",
+        "Native Charts",
+        "Native Tables",
+        "Morph",
+        "Default Route"
+      ],
+      "isNew": true,
+      "folder": "ppt169_heatline_seed_pitch/svg_final",
+      "generatedAt": "2026-12-12",
+      "cover": "01_cover.svg",
+      "pptx": "examples/ppt169_heatline_seed_pitch/exports/ppt169_heatline_seed_pitch.pptx",
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "Cover",
+          "desc": "Heatline — Capacity Operating System for Europe's Heat-Pump Rollout (£4.2M Seed, Illustrative)"
+        },
+        {
+          "file": "02_why_now.svg",
+          "title": "Why Now",
+          "desc": "Europe's 2025 heat-pump rebound (+11% EU, +55% DE H1) vs US Sec. 25C sunset — native column chart"
+        },
+        {
+          "file": "03_problem.svg",
+          "title": "The Bottleneck",
+          "desc": "UK qualified engineer gap (3k→27k→62k) and Nesta survey ICP nuance (41% staffing barrier, 81% hiring)"
+        },
+        {
+          "file": "04_solution.svg",
+          "title": "The Solution",
+          "desc": "Multi-month crew capacity, reskilling pairing, and grant-gating architecture"
+        },
+        {
+          "file": "05_product_evidence.svg",
+          "title": "Product Evidence",
+          "desc": "Illustrative Bristol South 8-week Capacity Ledger vector blueprint linking surveys, DNO/BUS gates, and crews"
+        },
+        {
+          "file": "06_traction.svg",
+          "title": "Traction (Illustrative)",
+          "desc": "Quarterly Live ARR (£45k→£540k, 3.4x YoY) cleanly separated from pilots and pipeline — native line chart"
+        },
+        {
+          "file": "07_unit_economics.svg",
+          "title": "Unit Economics (Illustrative)",
+          "desc": "Per-branch £16k ACV to £13.3k gross margin (83%) and 7.4-month payback — native ChartEx waterfall"
+        },
+        {
+          "file": "08_market_opportunity.svg",
+          "title": "Market Opportunity",
+          "desc": "Bottom-up UK + DACH £460M SAM / £46M SOM derivation grounded in public workforce data — native table"
+        },
+        {
+          "file": "09_competition.svg",
+          "title": "Competition",
+          "desc": "Honest category comparison across spreadsheets, small-trade dispatch, enterprise FSM, and Heatline — native table"
+        },
+        {
+          "file": "10_go_to_market.svg",
+          "title": "Go-To-Market",
+          "desc": "OEM training academies (48%), wholesaler referrals (30%), and targeted 6+-staff outbound (22%)"
+        },
+        {
+          "file": "11_team.svg",
+          "title": "Team & Earned Insight",
+          "desc": "Illustrative founding team spanning UK heating ops, German optimization engineering, and trade channels"
+        },
+        {
+          "file": "12_financials_risks.svg",
+          "title": "Financials & Diligence Risks",
+          "desc": "24-month cohort ARR build to £3.2M across 180 branches with three explicit diligence risks — native stacked bar"
+        },
+        {
+          "file": "13_the_ask.svg",
+          "title": "The Ask",
+          "desc": "£4.2M Seed allocation (50% Eng / 30% GTM / 20% Ops & Buffer) and Series A milestone gates"
+        },
+        {
+          "file": "14_appendix_evidence.svg",
+          "title": "Appendix A · Public Evidence",
+          "desc": "Ten-row verified external evidence ledger citing IEA, EC, EHPA, Nesta, Ofgem, MCS, and IRS — native table"
+        },
+        {
+          "file": "15_appendix_funds_kpis.svg",
+          "title": "Appendix B · Use of Funds & KPIs",
+          "desc": "Illustrative capital allocation, hiring gates, and fixed metric definitions — native table"
+        }
+      ],
+      "pptxNative": "examples/ppt169_heatline_seed_pitch/exports/ppt169_heatline_seed_pitch_native_charts_tables.pptx"
+    },
+    {
+      "id": "ppt43_sleep_science_explainer",
+      "title": "Why Do We Sleep?",
+      "description": "4:3 英文公共科学科普 15 页（Default 完整流程 · 内置 science-explainer 风格工作区全面升级）— 从「人生约三分之一在睡眠中度过」切入，系统拆解睡眠稳态压力（Process S / 腺苷）、咖啡因受体阻断与 5 小时半衰期、昼夜节律钟（Process C / SCN / 褪黑素）、双过程模型（含类比失效边界声明）、4 大睡眠阶段与 5 周期示意睡眠图、慢波记忆巩固、大脑代谢清除小鼠研究前沿争论（Science 2013 vs Nature Neuroscience 2024）、疲劳驾驶与慢性病风险、常见睡眠误区及 4 级科学确定性图谱；暖象牙纸艺叠层质感配全卷固定语义色编码，含 4 张精校原生图表、2 张原生语义表、48 枚 Office 预设形状、36 处双色图标、3 幅定制纸艺透明插画、3 组跨页 Morph、全 15 页科普讲稿及双版 PPTX",
+      "icon": "🌙",
+      "color": "#1F3A5F",
+      "style": "education",
+      "styleName": "Science Explainer · Paper-Cut Night",
+      "desc": "A fifteen-page 4:3 (1024×768) English public-science explainer on why humans spend roughly a third of life asleep — rebuilt on PPT Master v6.11.0 Default Generate with the bundled science-explainer Style workspace. Traces recommended sleep across life stages, the U.S. CDC short-sleep puzzle, adenosine sleep pressure (Process S), caffeine A2a blockade and ~5-hr half-life decay, the daylight-driven SCN/melatonin clock (Process C), Borbély's Two-Process Model with an explicit analogy breaking point, four sleep stages and a 5-cycle schematic hypnogram, slow-wave memory consolidation, the active Xie 2013 vs. Miao 2024 mouse clearance debate, NHTSA drowsy-driving stakes, lab-tested myths, and a four-tier scientific certainty map. Crafted in warm ivory tactile paper-cut styling with fixed deck-wide semantic color roles; includes 4 calibrated native PowerPoint charts, 2 native semantic tables, 48 Office preset shapes, 36 phosphor-duotone icon placements, 3 bespoke cut-paper illustrations, 3 cross-slide Morph pairs, complete speaker notes, and dual standard + native-chart/table PPTX exports.",
+      "tags": [
+        "Science",
+        "Science Explainer",
+        "Style Template",
+        "4:3",
+        "English",
+        "Paper-cut",
+        "AI Illustration",
+        "Native Charts",
+        "Native Tables",
+        "Morph",
+        "Default Route"
+      ],
+      "isNew": true,
+      "folder": "ppt43_sleep_science_explainer/svg_final",
+      "generatedAt": "2026-12-12",
+      "cover": "01_cover.svg",
+      "pptx": "examples/ppt43_sleep_science_explainer/exports/ppt43_sleep_science_explainer.pptx",
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "Why Do We Sleep?",
+          "desc": "Tactile paper-cut night-to-dawn cover framing a third of life in active biological craft"
+        },
+        {
+          "file": "02_sleep_by_age.svg",
+          "title": "Sleep Need Across Life",
+          "desc": "Recommended daily sleep hours from infants (12–16h) to adults (7+h floor) — native horizontal bar chart"
+        },
+        {
+          "file": "03_sleep_gap_puzzle.svg",
+          "title": "The Short-Sleep Puzzle",
+          "desc": "Why 30%–46% of U.S. adults sleep under 7 hours (CDC 2022, unchanged 2013–2022) — native column chart"
+        },
+        {
+          "file": "04_process_s_adenosine.svg",
+          "title": "Engine 1 · Sleep Pressure",
+          "desc": "How waking neural activity builds extracellular adenosine and Process S homeostatic drive"
+        },
+        {
+          "file": "05_caffeine_half_life.svg",
+          "title": "Caffeine Blockade",
+          "desc": "Adenosine A2a receptor antagonism and modeled ~5-hr caffeine half-life decay — native line chart"
+        },
+        {
+          "file": "06_process_c_circadian.svg",
+          "title": "Engine 2 · Circadian Clock",
+          "desc": "Cut-paper circadian dial explaining daylight eyes → SCN master clock → evening melatonin"
+        },
+        {
+          "file": "07_two_process_analogy.svg",
+          "title": "Two-Process Model",
+          "desc": "Borbély's Filling Tank (Process S) meets Daily Tide (Process C) with explicit analogy breaking point"
+        },
+        {
+          "file": "08_sleep_stages_mix.svg",
+          "title": "Four Biological Stages",
+          "desc": "Approximate adult night proportions across N1 (~5%), N2 (~45%), N3 (~25%), and REM (~25%) — native doughnut"
+        },
+        {
+          "file": "09_night_cycles_hypnogram.svg",
+          "title": "Overnight Stage Profile",
+          "desc": "Illustrative 5-cycle schematic showing early-night deep N3 dominance and late-night REM expansion"
+        },
+        {
+          "file": "10_memory_consolidation.svg",
+          "title": "Systems Consolidation",
+          "desc": "Cut-paper layered brain diagram tracing hippocampus encoding → slow-wave replay → neocortex storage"
+        },
+        {
+          "file": "11_clearance_debate.svg",
+          "title": "Brain Clearance Debate",
+          "desc": "Balanced side-by-side comparison of Xie et al. (Science 2013) vs Miao et al. (Nat Neurosci 2024) mouse studies"
+        },
+        {
+          "file": "12_real_world_stakes.svg",
+          "title": "Real-World Stakes",
+          "desc": "Immediate NHTSA drowsy-driving toll (~91k crashes, 795 lives) alongside chronic <7 hr health risks"
+        },
+        {
+          "file": "13_myths_vs_evidence.svg",
+          "title": "Sleep Myths Tested",
+          "desc": "Weekend catch-up sleep and 'thriving on 5 hours' (rare DEC2 P384R) vs controlled evidence — native table"
+        },
+        {
+          "file": "14_certainty_map.svg",
+          "title": "Scientific Certainty Map",
+          "desc": "Four-tier epistemic synthesis separating Settled Consensus, Mainstream Model, Rare Exception, and Active Debate — native table"
+        },
+        {
+          "file": "15_closing_return.svg",
+          "title": "Tonight, Sleep Goes to Work",
+          "desc": "Three evidence-backed habits paired with curated primary public-science sources"
+        }
+      ],
+      "pptxNative": "examples/ppt43_sleep_science_explainer/exports/ppt43_sleep_science_explainer_native_charts_tables.pptx"
+    },
     {
       "id": "ppt169_dujiangyan_zh_sparse",
       "title": "都江堰：一座还在上班的两千岁工程",
@@ -2699,372 +4369,6 @@
       ]
     },
     {
-      "id": "moments_midautumn_moon_quick",
-      "title": "十五的月亮十六圆?",
-      "description": "朋友圈方卡 8 张(1080×1080)— 2026 年中秋为什么要到八月十七才最圆:首个套用内置 `moments_square` 版式模板的示例(8 个原型各用一次,整体重绘成深色夜空,结构化 Master/Layout 导出),Quick 路线纯题目生成;AI 色键拼版切出八个月相与桂花,城市月出插画与满月特写,事实取自紫金山天文台、五羊天象馆、NASA 并逐卡标出处;月亮 Morph 串联前四张",
-      "icon": "🌕",
-      "color": "#0B1026",
-      "style": "education",
-      "styleName": "Moonlit Star Chart · moments_square 版式模板",
-      "desc": "Eight square cards (1080×1080) in Chinese for WeChat Moments on why the 2026 Mid-Autumn moon is not fullest until the seventeenth of the eighth lunar month — the first example built on the bundled moments_square Layout template, with all eight prototypes used once and redrawn as a dark night sky, exported as a structured Master/Layout package. Generated on the Quick runtime from a bare topic with topic research: the exact full-moon minute, the 29.53-day synodic month across eight moon phases, a 98%-lit festival night against the true full moon two days later, the elliptical orbit that makes new-to-full vary from 13.9 to 15.6 days, Guangzhou's moonrise time, and why this year is not a supermoon. A 3×3 AI colour-key sheet was sliced into eight transparent phases and an osmanthus sprig, beside an illustrated city moonrise and a full-moon close-up; warm moon-gold is reserved for key figures. Facts cite Purple Mountain Observatory, Guangzhou Wuyang Planetarium and NASA on each card; a moon Morph carries through the first four cards, with speaker notes throughout.",
-      "tags": [
-        "Education",
-        "Chinese",
-        "Layout Template",
-        "AI Images",
-        "Square",
-        "Morph"
-      ],
-      "isNew": true,
-      "folder": "moments_midautumn_moon_quick/svg_final",
-      "generatedAt": "2026-09-23",
-      "cover": "01_cover.svg",
-      "pptx": "examples/moments_midautumn_moon_quick/exports/moments_midautumn_moon_quick.pptx",
-      "slides": [
-        {
-          "file": "01_cover.svg",
-          "title": "cover",
-          "desc": "封面:十五的月亮十六圆?"
-        },
-        {
-          "file": "02_statement.svg",
-          "title": "statement",
-          "desc": "结论:今年最圆在八月十七凌晨 0:49"
-        },
-        {
-          "file": "03_phase_cycle.svg",
-          "title": "phase cycle",
-          "desc": "月相一轮:朔望月 29.53 天"
-        },
-        {
-          "file": "04_fifteen_vs_seventeen.svg",
-          "title": "fifteen vs seventeen",
-          "desc": "十五夜已亮 98% vs 十七的真正望"
-        },
-        {
-          "file": "05_why_late.svg",
-          "title": "why late",
-          "desc": "为什么迟到:椭圆轨道与朔望间隔"
-        },
-        {
-          "file": "06_moonrise.svg",
-          "title": "moonrise",
-          "desc": "中秋夜几点看:广州 17:24 月出"
-        },
-        {
-          "file": "07_supermoon.svg",
-          "title": "supermoon",
-          "desc": "今年不是超级月亮"
-        },
-        {
-          "file": "08_ending.svg",
-          "title": "ending",
-          "desc": "收尾:十五十六十七都值得抬头"
-        }
-      ]
-    },
-    {
-      "id": "wechat_typst_series_banners",
-      "title": "Typst 入门 · 公众号系列横幅",
-      "description": "公众号横幅一组 6 张(900×383)— 系列头图、四篇章节横幅(导引 / 标记语法 / 数学公式 / 中文排版)与文末关注图,首个从 Typst 源(typst-doc-cn 教程 5 个 .typ)生成的示例;「校样台」风格:Swiss 网格上的裁切线、基线网格、校对红插入光标,墨黑排字条放逐字源码对照排版结果,数学页公式为原生 PowerPoint 公式;系列名与红色光标 Morph 10 对,Default 路线,无图",
-      "icon": "✒️",
-      "color": "#CF3B2A",
-      "style": "technology",
-      "styleName": "Proof Table Series Banners",
-      "desc": "A set of six WeChat article banners (900×383) for a Chinese series introducing Typst — the first example generated from Typst sources, five .typ chapters of the Apache-2.0 typst-doc-cn tutorial. A series cover is followed by one banner per chapter (introduction, markup, math, Chinese typesetting), each pairing a verbatim snippet from the tutorial in an ink-black monospace strip with its typeset result, and a closing follow call-to-action that lays out the four-part route. The custom 'proof table' style sits on a strict Swiss grid with crop marks, a hairline baseline grid, a proofreader-red insert cursor and serif display titles — flat, with no images. The math banner carries its formula as a native PowerPoint equation. Built on the Default runtime with a design spec and lock; ten Morph pairs on two keys shrink the series name into a running head and move the red cursor along the chapter rail, with speaker notes on every banner.",
-      "tags": [
-        "Technology",
-        "Chinese",
-        "WeChat",
-        "Series",
-        "Native Formula",
-        "Morph"
-      ],
-      "isNew": true,
-      "folder": "wechat_typst_series_banners/svg_final",
-      "generatedAt": "2026-09-23",
-      "cover": "01_series_cover.svg",
-      "pptx": "examples/wechat_typst_series_banners/exports/wechat_typst_series_banners.pptx",
-      "slides": [
-        {
-          "file": "01_series_cover.svg",
-          "title": "series cover",
-          "desc": "系列头图:Typst 入门"
-        },
-        {
-          "file": "02_ch1_intro.svg",
-          "title": "ch1 intro",
-          "desc": "01 导引"
-        },
-        {
-          "file": "03_ch2_markup.svg",
-          "title": "ch2 markup",
-          "desc": "02 标记语法:语义先行"
-        },
-        {
-          "file": "04_ch3_math.svg",
-          "title": "ch3 math",
-          "desc": "03 数学公式:用一对 $ 进入"
-        },
-        {
-          "file": "05_ch4_chinese.svg",
-          "title": "ch4 chinese",
-          "desc": "04 中文排版:五类常见问题"
-        },
-        {
-          "file": "06_follow_cta.svg",
-          "title": "follow cta",
-          "desc": "文末:关注本号,跟完四篇"
-        }
-      ]
-    },
-    {
-      "id": "story_art_of_war_reading_cards",
-      "title": "孙子兵法 · 英译读书卡",
-      "description": "竖版 story 读书卡 11 张 — 首个 EPUB 源示例,也是首个套用内置 `story_vertical` 版式模板的 Quick 示例(结构化 1 Master / 9 Layout):源是 Project Gutenberg #132 的 Lionel Giles 1910 年英译本,每张一句中文讲解配一句英文原句,英文逐字取自译文正文(不取译者方括号评注与导言)并标篇名与节号,中文讲解标「整理」;宣纸底、朱红印章篇号与重点词、楷体标题,两张水墨 AI 插画;引语板与篇章印做 Slide 本地组承接 2 对 Morph",
-      "icon": "📜",
-      "color": "#F4F0E6",
-      "style": "culture",
-      "styleName": "Ink-wash Reading Cards · 水墨读书卡",
-      "desc": "Eleven vertical story cards (1080×1920) in Chinese on Sun Tzu's Art of War as translated by Lionel Giles in 1910 — the first example whose source is an EPUB (Project Gutenberg #132) and the first Quick deck on the bundled story_vertical Layout template, exported as a structured package with one Master and nine Layouts. Each card pairs a short Chinese reading with one English sentence taken verbatim from the numbered translation — never from Giles's bracketed commentary or introduction — and cites chapter and section, while the Chinese gloss is marked as the deck's own reading. Rice-paper ground, vermilion seal marks for chapter numbers and key words, KaiTi titles and two ink-wash AI illustrations; the quote plate and chapter seal are Slide-local groups so two Morph pairs survive the structured export.",
-      "tags": [
-        "Culture",
-        "Chinese",
-        "Story 9:16",
-        "Quick",
-        "Layout Template",
-        "EPUB Source",
-        "Verbatim Quotes",
-        "Morph"
-      ],
-      "isNew": true,
-      "folder": "story_art_of_war_reading_cards/svg_final",
-      "generatedAt": "2026-09-18",
-      "cover": "01_cover.svg",
-      "pptx": "examples/story_art_of_war_reading_cards/exports/story_art_of_war_reading_cards.pptx",
-      "slides": [
-        {
-          "file": "01_cover.svg",
-          "title": "cover",
-          "desc": "封面:孙子兵法 · 英译读书卡"
-        },
-        {
-          "file": "02_life_and_death.svg",
-          "title": "life and death",
-          "desc": "先问存亡,再问胜负"
-        },
-        {
-          "file": "03_five_factors.svg",
-          "title": "five factors",
-          "desc": "先比五件事:道天地将法"
-        },
-        {
-          "file": "04_deception.svg",
-          "title": "deception",
-          "desc": "打仗离不开误导对手"
-        },
-        {
-          "file": "05_calculations.svg",
-          "title": "calculations",
-          "desc": "多算者胜"
-        },
-        {
-          "file": "06_prolonged_war.svg",
-          "title": "prolonged war",
-          "desc": "久战无利"
-        },
-        {
-          "file": "07_win_without_fighting.svg",
-          "title": "win without fighting",
-          "desc": "最好的胜利:不战而屈人之兵"
-        },
-        {
-          "file": "08_know_both_sides.svg",
-          "title": "know both sides",
-          "desc": "先把双方看清楚"
-        },
-        {
-          "file": "09_invincible_first.svg",
-          "title": "invincible first",
-          "desc": "先立于不败"
-        },
-        {
-          "file": "10_like_water.svg",
-          "title": "like water",
-          "desc": "像水一样取形"
-        },
-        {
-          "file": "11_ending.svg",
-          "title": "ending",
-          "desc": "收尾:能不打,就不打"
-        }
-      ]
-    },
-    {
-      "id": "ppt169_muelltrennung_de_quick",
-      "title": "Mülltrennung in Deutschland",
-      "description": "Quick 路线德文信息会 deck 13 页 — 仓库首个德文示例,也是首个 Quick 修改回合示例:面向新迁入住户的物业信息会,先讲两部法律各一句(Kreislaufwirtschaftsgesetz / Verpackungsgesetz),再逐条讲 Restmüll、Biotonne、Gelbe Tonne、Altpapier/Altglas、Pfand、Elektro/Batterien、Sperrmüll/Wertstoffhof 去哪,配 Umweltbundesamt / Destatis / BMUV 的回收率数字与五个典型误投,末页五条日常规则;交付后按用户两轮改动完成——R1 在 Biotonne 页加一句、软化误投页标题、在 Pfand 后插入电器与电池页并重排目录页码,R2 全卷强调色换成深 petrol——旧页不重画,备注与 Morph 端点随页序跟上;德文长复合词在窄卡片内的断行、ä ö ü ß 与 „…“ 引号、86,8 % 小数逗号(原生 data_labels 不支持,改走图表注记)均为压测点;Segoe UI / Cambria,de-DE;1 张原生图表、1 张原生表格,横贯 7 页的分类色条与末页规则各成 Morph 链,共 7 对",
-      "icon": "♻️",
-      "color": "#12525C",
-      "style": "education",
-      "styleName": "Municipal Info Sheet · 市政信息单",
-      "desc": "A thirteen-page German Quick deck for a housing-association information evening — the first German example and the first to go through Quick revision rounds. Two laws in one sentence each (Kreislaufwirtschaftsgesetz, Verpackungsgesetz), then one page per route — residual waste, organic bin, yellow bin, paper and glass, deposit returns, electronics and batteries, bulky waste and recycling yard — with recycling-rate figures from the Umweltbundesamt, Destatis and BMUV, five typical mis-sorts, and a closing page of five everyday rules. After delivery the deck took two user rounds: R1 added a line to the organic-bin page, softened the mis-sorts title and inserted the electronics page after deposits with renumbered contents; R2 swapped the accent colour to a dark petrol across the deck — untouched pages were not redrawn, notes and Morph endpoints followed the new order. Long German compounds in narrow cards, ä ö ü ß and „…“ quotes, and 86,8 % decimal commas (unsupported in native data labels, so carried as chart notes) were the stress points; Segoe UI / Cambria with de-DE tags, one native chart and one native table, a route strip running seven pages and the closing rules each forming Morph chains, seven pairs in all.",
-      "tags": [
-        "Education",
-        "German",
-        "Quick",
-        "Revision Rounds",
-        "Topic Research",
-        "AI Illustration",
-        "Native Charts",
-        "Morph"
-      ],
-      "isNew": true,
-      "folder": "ppt169_muelltrennung_de_quick/svg_final",
-      "generatedAt": "2026-09-17",
-      "cover": "01_titel.svg",
-      "pptx": "examples/ppt169_muelltrennung_de_quick/exports/ppt169_muelltrennung_de_quick.pptx",
-      "slides": [
-        {
-          "file": "01_titel.svg",
-          "title": "titel",
-          "desc": "Titel: Mülltrennung in Deutschland"
-        },
-        {
-          "file": "02_ueberblick.svg",
-          "title": "ueberblick",
-          "desc": "Was Sie heute mitnehmen (Inhalt)"
-        },
-        {
-          "file": "03_rechtsgrundlagen.svg",
-          "title": "rechtsgrundlagen",
-          "desc": "Zwei Gesetze – in je einem Satz"
-        },
-        {
-          "file": "04_wege_ueberblick.svg",
-          "title": "wege ueberblick",
-          "desc": "Wohin gehört was? Die Wege im Überblick"
-        },
-        {
-          "file": "05_restmuell_biotonne.svg",
-          "title": "restmuell biotonne",
-          "desc": "Restmüll und Biotonne"
-        },
-        {
-          "file": "06_gelbe_tonne.svg",
-          "title": "gelbe tonne",
-          "desc": "Gelbe Tonne und Gelber Sack"
-        },
-        {
-          "file": "07_altpapier_altglas.svg",
-          "title": "altpapier altglas",
-          "desc": "Altpapier und Altglas"
-        },
-        {
-          "file": "08_pfand.svg",
-          "title": "pfand",
-          "desc": "Pfand: 25 Cent"
-        },
-        {
-          "file": "09_elektro_batterien.svg",
-          "title": "elektro batterien",
-          "desc": "Elektrogeräte und Batterien (in R1 eingefügt)"
-        },
-        {
-          "file": "10_sperrmuell_wertstoffhof.svg",
-          "title": "sperrmuell wertstoffhof",
-          "desc": "Sperrmüll und Wertstoffhof"
-        },
-        {
-          "file": "11_quoten.svg",
-          "title": "quoten",
-          "desc": "Recyclingquoten in Zahlen"
-        },
-        {
-          "file": "12_fehlwuerfe.svg",
-          "title": "fehlwuerfe",
-          "desc": "Fünf typische Verwechslungen"
-        },
-        {
-          "file": "13_merkseite.svg",
-          "title": "merkseite",
-          "desc": "Fünf Regeln für den Alltag"
-        }
-      ]
-    },
-    {
-      "id": "xiaohongshu_first_aid_kit_zh",
-      "title": "家用急救包怎么配",
-      "description": "小红书 3:4 竖版图文 9 张 — 仓库首个 xiaohongshu 画布示例(1242×1660,导出 sldSz 精确 3:4):封面抓人,四类清单(止血包扎 / 消毒 / 常用药 / 工具)逐类展开,一页「今天就清出去」纠错(过期药、红药水紫药水),放哪儿与多久检查一次,割伤出血与烫伤「冲脱泡盖送」两张拓扑装配流程图(导出为真连接符),末张可长按保存的原生总表;事实取自中国红十字会、北京急救中心家庭医疗应急物品指导目录、人民网科普中国、美国红十字会、Mayo Clinic 等已发布来源,每张标出处;9 张手绘感 AI 插画由两张 2×2 母版切片得到,暖米纸底、抖线黑墨轮廓、略溢出边线的柔和色块;眉题、发丝分隔线与纵向标尺给竖版层级;Microsoft YaHei,zh-CN;相邻页 3 对 Morph,备注面向社区讲解",
-      "icon": "🩹",
-      "color": "#FBF6EC",
-      "style": "culture",
-      "styleName": "Sketch-notes × Editorial · 手绘竖版图文",
-      "desc": "A nine-card Xiaohongshu 3:4 carousel in Chinese — the first example on the xiaohongshu canvas (1242×1660, exported slide size an exact 3:4): a cover built to stop the scroll, a four-category checklist (bleeding control, disinfection, everyday medicines, tools) opened one card at a time, a clear-out card for expired drugs and mercurochrome-era antiseptics, where to keep the kit and how often to check it, two topology-assembled flow charts for cuts and burns (cool–remove–soak–cover–send) exported as real connectors, and a closing master table to long-press and save. Facts come from the Red Cross Society of China, Beijing Emergency Medical Center's household emergency-supplies list, People's Daily Science, the American Red Cross and Mayo Clinic, each card citing its source; nine hand-drawn AI illustrations were sliced from two 2×2 sheets and sit on a warm paper ground with wobbly ink outlines and colour blocks that spill past the line, while kickers, hairline rules and a vertical scale give the portrait layout its hierarchy. Microsoft YaHei with zh-CN tags, three Morph pairs across adjacent cards, and speaker notes written for a community talk.",
-      "tags": [
-        "Culture",
-        "Chinese",
-        "Social Carousel",
-        "3:4",
-        "AI Illustration",
-        "Topology Assembly",
-        "Native Tables",
-        "Morph"
-      ],
-      "isNew": true,
-      "folder": "xiaohongshu_first_aid_kit_zh/svg_final",
-      "generatedAt": "2026-09-17",
-      "cover": "01_cover.svg",
-      "pptx": "examples/xiaohongshu_first_aid_kit_zh/exports/xiaohongshu_first_aid_kit_zh.pptx",
-      "slides": [
-        {
-          "file": "01_cover.svg",
-          "title": "cover",
-          "desc": "封面:家用急救包怎么配"
-        },
-        {
-          "file": "02_four_categories.svg",
-          "title": "four categories",
-          "desc": "记住四类,比记数量有用"
-        },
-        {
-          "file": "03_bandage_antiseptic.svg",
-          "title": "bandage antiseptic",
-          "desc": "止血包扎和消毒,买什么"
-        },
-        {
-          "file": "04_medicine_tools.svg",
-          "title": "medicine tools",
-          "desc": "常用药和工具,怎么备"
-        },
-        {
-          "file": "05_clear_out.svg",
-          "title": "clear out",
-          "desc": "这几样,今天就清出去"
-        },
-        {
-          "file": "06_where_and_when.svg",
-          "title": "where and when",
-          "desc": "放哪儿、多久查一次:3 个月"
-        },
-        {
-          "file": "07_cut_bleeding.svg",
-          "title": "cut bleeding",
-          "desc": "割伤出血怎么处理(流程图)"
-        },
-        {
-          "file": "08_burn_five_steps.svg",
-          "title": "burn five steps",
-          "desc": "烫伤五步:冲脱泡盖送(流程图)"
-        },
-        {
-          "file": "09_master_table.svg",
-          "title": "master table",
-          "desc": "一张总表,长按保存(原生表格)"
-        }
-      ]
-    },
-    {
       "id": "ppt169_china_rail_2024_zh",
       "title": "中国铁路 2024：数据与现场",
       "description": "国家铁路年度公报 14 页 — 深海军蓝 × 复兴号朱红 × 6 张 Wikimedia CC 纪实摄影，6 张原生图表（含 2000–2021 逐年完整世行国际对照曲线）+ 2 张原生表，含全光谱原生动画（7 种切换、2 处多对象 Morph、动车标头沿轨滑行、2 组口径点击展开）、全 14 页讲稿及压图优化后的双版 PPTX（2.35 MB）",
@@ -3640,132 +4944,6 @@
       ]
     },
     {
-      "id": "ppt169_jilin_geohazard_rules_beautify",
-      "title": "吉林省地质灾害治理工程项目管理办法 · 政策解读(美化)",
-      "description": "美化前后对照 20 页 — 仓库首个 Beautify 1:1 美化示例;原稿是吉林省自然资源厅公开的政策解读 PPTX(随示例附在 sources/,可直接下载原稿对照),页数页序 1:1、文字逐字不改(导出后双通道回读 0 缺 0 多),源稿 151 处红/蓝行内强调保留为本 deck 的主蓝与强调红;七章「主体框架」重画为 7 个可编辑 chevron,入库四步与验收四阶段做成编号轨道,8 张源图(厅徽、政府网站截图、剪贴画)全部复用并重新排版,91 个原生预设形状;69 条主角进场动画与章节标签跨页 4 组 Morph",
-      "icon": "🏔️",
-      "color": "#0B5CAD",
-      "style": "business",
-      "styleName": "Beautify · 政务蓝",
-      "desc": "A twenty-page before-and-after example — the first deck made with the Beautify 1:1 profile. The source is a public policy-briefing PPTX from the Jilin Department of Natural Resources (shipped under sources/ and offered as a download for comparison). Page count and order stay 1:1 and every word is kept (a two-channel read-back of the export finds nothing missing or added); the 151 red and blue run-level emphases carry over in the deck's own blue and accent red, the seven-chapter framework is redrawn as editable chevrons, the four intake steps and four acceptance stages become numbered tracks, all eight source pictures (emblem, government-site screenshots, clip art) are reused and re-laid-out, and 91 native preset shapes carry the structure. Hero entrances (69) and a chapter-tag Morph across four page pairs.",
-      "tags": [
-        "Government",
-        "Beautify",
-        "Before/After",
-        "Policy Briefing",
-        "Morph",
-        "Presets"
-      ],
-      "isNew": true,
-      "folder": "ppt169_jilin_geohazard_rules_beautify/svg_final",
-      "generatedAt": "2026-09-11",
-      "cover": "01_封面.svg",
-      "pptx": "examples/ppt169_jilin_geohazard_rules_beautify/exports/ppt169_jilin_geohazard_rules_beautify.pptx",
-      "slides": [
-        {
-          "file": "01_封面.svg",
-          "title": "封面",
-          "desc": "封面"
-        },
-        {
-          "file": "02_目录.svg",
-          "title": "目录",
-          "desc": "目录"
-        },
-        {
-          "file": "03_出台背景.svg",
-          "title": "一、出台背景",
-          "desc": "一、出台背景"
-        },
-        {
-          "file": "04_政策依据.svg",
-          "title": "二、政策依据",
-          "desc": "二、政策依据"
-        },
-        {
-          "file": "05_主体框架.svg",
-          "title": "三、主体框架",
-          "desc": "三、主体框架"
-        },
-        {
-          "file": "06_第六条_项目入库流程.svg",
-          "title": "第六条 项目入库流程",
-          "desc": "第六条 项目入库流程"
-        },
-        {
-          "file": "07_第七八条_职责与原则.svg",
-          "title": "第七条、第八条 主管部门职责与管理原则",
-          "desc": "第七条、第八条 主管部门职责与管理原则"
-        },
-        {
-          "file": "08_第九条_勘查单位职责.svg",
-          "title": "第九条 勘查单位职责",
-          "desc": "第九条 勘查单位职责"
-        },
-        {
-          "file": "09_第十条_设计单位职责.svg",
-          "title": "第十条 设计单位职责",
-          "desc": "第十条 设计单位职责"
-        },
-        {
-          "file": "10_第十一至十三条_设计要求.svg",
-          "title": "第11-13条 对项目设计的其它要求",
-          "desc": "第11-13条 对项目设计的其它要求"
-        },
-        {
-          "file": "11_第十四条_施工单位职责.svg",
-          "title": "第十四条 施工单位职责",
-          "desc": "第十四条 施工单位职责"
-        },
-        {
-          "file": "12_第十五十六条_施工其它要求.svg",
-          "title": "第十五、十六条 对施工单位的其它要求",
-          "desc": "第十五、十六条 对施工单位的其它要求"
-        },
-        {
-          "file": "13_第十七条_监理单位职责.svg",
-          "title": "第十七条 监理单位职责",
-          "desc": "第十七条 监理单位职责"
-        },
-        {
-          "file": "14_第十八至二十条.svg",
-          "title": "第十八至二十条 技术文件、档案与实施期限",
-          "desc": "第十八至二十条 技术文件、档案与实施期限"
-        },
-        {
-          "file": "15_第二十一条_验收四阶段.svg",
-          "title": "第四章 项目验收（第二十一条）四阶段",
-          "desc": "第四章 项目验收（第二十一条）四阶段"
-        },
-        {
-          "file": "16_验收资料清单.svg",
-          "title": "项目验收参建单位提交资料清单",
-          "desc": "项目验收参建单位提交资料清单"
-        },
-        {
-          "file": "17_第二十二条_运行管护.svg",
-          "title": "第五章 工程运行管护（第二十二条）",
-          "desc": "第五章 工程运行管护（第二十二条）"
-        },
-        {
-          "file": "18_第七章_附则.svg",
-          "title": "第七章 附则",
-          "desc": "第七章 附则"
-        },
-        {
-          "file": "19_主要特点.svg",
-          "title": "五、主要特点",
-          "desc": "五、主要特点"
-        },
-        {
-          "file": "20_封底.svg",
-          "title": "封底",
-          "desc": "封底"
-        }
-      ],
-      "pptxSource": "examples/ppt169_jilin_geohazard_rules_beautify/sources/jilin_geohazard_project_rules_policy.pptx"
-    },
-    {
       "id": "ppt169_taiwan_super_aged_society_zh_hant",
       "title": "臺灣進入超高齡社會",
       "description": "公开讲座 deck 15 页 — 仓库首个繁体中文(台湾)示例;主来源为国发会 2026-08-28 发布的《中華民國人口推估(2026年至2075年)》,报告与新闻稿以 PDF 直链经 source_to_md 转换(profile 记录来源 URL),另用国发会五岁组分性别开放数据与主题调研补充;每个数字标出处与年份,推估标中推估,民国年统一换算为西元,自建框架标「整理」;暖白纸面深蓝数据新闻版式,时间刻度尺为跨页母题,砖红只标门槛与老年人口;出生/死亡交叉折线、扶养比堆叠、工作年龄结构 3 张原生图表与各国门槛年份 1 张原生表格,时间刻度尺与 2026→2075 人口金字塔两段 Morph(金字塔 42 根柱逐一变形),同一批次 AI 插画 3 张(双色封面、圆形与拱形裁切),微軟正黑體,全卷繁中讲者备注,导出语言标签 zh-TW",
@@ -4182,475 +5360,6 @@
       ]
     },
     {
-      "id": "ppt169_every_day_counts_proposal",
-      "title": "Every Day Counts",
-      "description": "英文方案书 deck 14 页 — 首个 solution-proposal 方法模板示例，至此 13 个内置方法模板全部有示例；虚构咨询方 Lantern Education Partners 给虚构学区 Riverbend Unified 的两年期长期缺勤治理方案，报价、人力、排期、预测效果全部标 illustrative；问题证据来自混合真实源：ERIC ED617466 框架报告 PDF、纽约市开放数据两份出勤 CSV（直接读取并按学生数加权聚合，页面注明分组）、英国教育部出勤指南网页；市级趋势/学区分布/年级曲线/预测效果 4 张原生图表（含 ChartEx 瀑布图）+ 范围与报价 2 张原生表，三层干预与两年路线图跨页 Morph，30 个原生预设；soft-rounded 视觉，AI 教室插画 3 张",
-      "icon": "🏫",
-      "color": "#1F4B57",
-      "style": "business",
-      "styleName": "Solution Proposal · Soft Rounded",
-      "desc": "A fourteen-page English solution proposal from a fictional consultancy to a fictional mid-size US school district on reducing chronic absenteeism over two school years — the first example built on the bundled solution-proposal Style, which completes the set of bundled method templates. Both parties and every price, headcount, timeline commitment and projected effect are invented and marked illustrative on the page; the problem evidence is real and drawn from mixed sources bundled here: an ERIC framework report (PDF), two NYC Open Data attendance datasets (CSV, aggregated student-weighted with the grouping stated on each page) and the UK attendance guidance page. The deck moves from what chronic absence counts, through the citywide trend, the spread across districts, the grade curve and four kinds of causes, to a three-tier attendance system, a two-year roadmap with a board decision gate, scope, investment, a modeled effect and one next step. Four native charts of four families including a ChartEx waterfall, two native tables, thirty preset shapes, two Morph transitions carrying the tier stack and the roadmap, three AI classroom illustrations on a soft-rounded field, speaker notes throughout.",
-      "tags": [
-        "Business",
-        "Solution Proposal",
-        "Style Template",
-        "English",
-        "Mixed Sources",
-        "CSV Source",
-        "PDF Source",
-        "Native Charts",
-        "Native Tables",
-        "Morph"
-      ],
-      "isNew": true,
-      "folder": "ppt169_every_day_counts_proposal/svg_final",
-      "generatedAt": "2026-09-10",
-      "cover": "01_cover.svg",
-      "pptx": "examples/ppt169_every_day_counts_proposal/exports/ppt169_every_day_counts_proposal.pptx",
-      "slides": [
-        {
-          "file": "01_cover.svg",
-          "title": "cover",
-          "desc": "Every Day Counts — a two-year plan to reduce chronic absenteeism"
-        },
-        {
-          "file": "02_what_it_counts.svg",
-          "title": "what_it_counts",
-          "desc": "What chronic absence counts: 18 days"
-        },
-        {
-          "file": "03_citywide_trend.svg",
-          "title": "citywide_trend",
-          "desc": "The rate is still ten points above 2018-19 (NYC benchmark)"
-        },
-        {
-          "file": "04_district_spread.svg",
-          "title": "district_spread",
-          "desc": "One city, one year: 16% to 46% across districts"
-        },
-        {
-          "file": "05_grade_curve.svg",
-          "title": "grade_curve",
-          "desc": "Two peaks, and one of them is five-year-olds"
-        },
-        {
-          "file": "06_four_causes.svg",
-          "title": "four_causes",
-          "desc": "Four kinds of reasons, and only one is refusal"
-        },
-        {
-          "file": "07_recommendation.svg",
-          "title": "recommendation",
-          "desc": "Build one attendance system with three tiers"
-        },
-        {
-          "file": "08_tier_detail.svg",
-          "title": "tier_detail",
-          "desc": "Every tier has a trigger, an owner, and a limit"
-        },
-        {
-          "file": "09_year_one.svg",
-          "title": "year_one",
-          "desc": "Year one ends with a system Riverbend runs itself"
-        },
-        {
-          "file": "10_year_two_gate.svg",
-          "title": "year_two_gate",
-          "desc": "In June 2027 the board decides on year two"
-        },
-        {
-          "file": "11_scope.svg",
-          "title": "scope",
-          "desc": "The boundary of what we are proposing"
-        },
-        {
-          "file": "12_investment.svg",
-          "title": "investment",
-          "desc": "Investment: $312,000 (illustrative)"
-        },
-        {
-          "file": "13_projected_effect.svg",
-          "title": "projected_effect",
-          "desc": "A modeled nine-point reduction (illustrative)"
-        },
-        {
-          "file": "14_next_step.svg",
-          "title": "next_step",
-          "desc": "One vote, on 8 October 2026"
-        }
-      ]
-    },
-    {
-      "id": "ppt169_night_shelf_creative_pitch",
-      "title": "The Night Shelf",
-      "description": "英文创意提案 deck 13 页 — 首个 creative-pitch 方法模板示例：为虚构独立书店 Fog & Fern Books 做的秋夜阅读 campaign「The Night Shelf」（客户与 campaign 虚构并在封面/讲稿/附录明示，受众洞察数据引用 Pew、NEA、National Literacy Trust 与睡眠研究并带 URL）；按受众真相→任务→策略→一句话创意→满版主视觉→延展载体→视觉系统→语气工艺→真实尺度环境→制作现实→收尾的顺序展开；AI 生成主视觉/海报/社交图/店内场景，主视觉派生三种底版，海报切角、手机圆角、橱窗灯箱等 4 种裁切 mockup，6 处方向性渐变 scrim，一处辉光文字效果，月亮 campaign 标记原生预设 8 处，原生图 1 表 1 超链接 8，3 对 Morph；全卷标题实色、零文字图片填充",
-      "icon": "🌙",
-      "color": "#0E0E10",
-      "style": "business",
-      "styleName": "Creative Pitch · The Night Shelf",
-      "desc": "A thirteen-page English creative campaign pitch for Fog & Fern Books, a fictional independent bookstore, proposing a late-autumn campaign called The Night Shelf — the first example built on the bundled creative-pitch Style. The client and campaign are fictional and say so on the cover, in the notes and in the appendix; the audience truth it rests on is real and cited (evening screen time against minutes of reading, from Pew, the NEA survey, the National Literacy Trust and sleep research). The deck follows the Style's arc: audience truth, the task, the strategic thought, the idea on its own restrained page, the hero execution full frame, range across poster, social, in-store and bookmark surfaces, the identity in use, tone and craft, environment mockups at honest scale, production reality with an illustrative scope table, and a close. AI-rendered hero, poster, social and in-store artwork, three hero derivatives, six element slices, four nested-crop mockups of different shape, six directional gradient scrims, one glow effect, a crescent mark as a native preset on eight pages, one native chart, one native table, eight native source hyperlinks and three Morph pairs. Every title is solid-colour type; the deck uses no text picture fill.",
-      "tags": [
-        "Creative",
-        "Creative Pitch",
-        "Style Template",
-        "English",
-        "Campaign",
-        "AI Illustration",
-        "Mockups",
-        "Morph"
-      ],
-      "isNew": true,
-      "folder": "ppt169_night_shelf_creative_pitch/svg_final",
-      "generatedAt": "2026-09-10",
-      "cover": "01_cover.svg",
-      "pptx": "examples/ppt169_night_shelf_creative_pitch/exports/ppt169_night_shelf_creative_pitch.pptx",
-      "slides": [
-        {
-          "file": "01_cover.svg",
-          "title": "cover",
-          "desc": "The Night Shelf — give the night back to reading"
-        },
-        {
-          "file": "02_audience_truth.svg",
-          "title": "audience_truth",
-          "desc": "Audience truth: 2 h 37 m of evening screens against sixteen minutes of reading"
-        },
-        {
-          "file": "03_the_last_hour.svg",
-          "title": "the_last_hour",
-          "desc": "The last hour is already taken"
-        },
-        {
-          "file": "04_the_task.svg",
-          "title": "the_task",
-          "desc": "What the work has to do"
-        },
-        {
-          "file": "05_strategic_thought.svg",
-          "title": "strategic_thought",
-          "desc": "Reading is not competing with the day; it is competing with the last hour"
-        },
-        {
-          "file": "06_the_idea.svg",
-          "title": "the_idea",
-          "desc": "The idea: the last hour belongs to a book"
-        },
-        {
-          "file": "07_hero_execution.svg",
-          "title": "hero_execution",
-          "desc": "Hero execution — the finished piece, full frame"
-        },
-        {
-          "file": "08_range_and_extension.svg",
-          "title": "range_and_extension",
-          "desc": "It runs everywhere the hour is spent: poster, social, in-store, bookmark"
-        },
-        {
-          "file": "09_identity_in_use.svg",
-          "title": "identity_in_use",
-          "desc": "The identity, in use"
-        },
-        {
-          "file": "10_tone_and_craft.svg",
-          "title": "tone_and_craft",
-          "desc": "Tone and craft: Unhurried"
-        },
-        {
-          "file": "11_environment.svg",
-          "title": "environment",
-          "desc": "At real size, from the far pavement, the poster still reads"
-        },
-        {
-          "file": "12_production_reality.svg",
-          "title": "production_reality",
-          "desc": "What it takes to make: scope, timeline, budget (illustrative)"
-        },
-        {
-          "file": "13_close.svg",
-          "title": "close",
-          "desc": "How you will know it worked"
-        }
-      ]
-    },
-    {
-      "id": "a4_four_day_week_decision_memo",
-      "title": "Should We Move to a Four-Day Week?",
-      "description": "英文 A4 决策备忘录 10 页 — 首个 consulting-decision 方法模板示例，第二份 A4、首份英文 A4：为一家泛化的 200 人英国专业服务公司回答「是否转四天工作制」，证据全部来自英国 2022 试点及 2024 跟踪、冰岛 2015–2019 试验、比利时 2022 立法（压缩而非减时）、葡萄牙 2023–24 试点与批评来源，主张与反证同等分量；金字塔模式断言标题，事实/假设/含义/建议分开标注，3 张原生图表 + 2 张原生表（研究可比性、风险登记册）+ 27 条来源超链接的证据台账，驱动树与路线图预设，2 对 Morph；无图片的纯排版打印文档，正文 26px",
-      "icon": "📄",
-      "color": "#16232E",
-      "style": "business",
-      "styleName": "Consulting Decision · A4 Memo",
-      "desc": "A ten-page English decision memo on A4 (1240×1754 portrait, print) answering whether a generic 200-person professional-services firm should move to a four-day week at full pay — the first example built on the bundled consulting-decision Style, the second A4 deck and the first in English. Pyramid mode with assertion titles: executive synthesis, situation and complication, driver decomposition, evidence and diagnosis, cohort persistence, study comparability, recommendation, roadmap, risk and mitigation, and an appendix that is a working evidence ledger of twenty-seven native hyperlinks. Every figure comes from the UK 2022 pilot report and its 2024 follow-up, the Iceland trials, Belgium's law, Portugal's pilot and critical sources, with non-significant results shown at the same weight as the headline. Three native charts, two native tables, five preset shapes, two Morph pairs, a running masthead and footer that make the pages read as a document, and no images at all. Speaker notes throughout.",
-      "tags": [
-        "Business",
-        "Consulting Decision",
-        "Style Template",
-        "English",
-        "A4",
-        "Print",
-        "Native Charts",
-        "Native Tables",
-        "Evidence Ledger"
-      ],
-      "isNew": true,
-      "folder": "a4_four_day_week_decision_memo/svg_final",
-      "generatedAt": "2026-09-10",
-      "cover": "01_executive_synthesis.svg",
-      "pptx": "examples/a4_four_day_week_decision_memo/exports/a4_four_day_week_decision_memo.pptx",
-      "slides": [
-        {
-          "file": "01_executive_synthesis.svg",
-          "title": "executive_synthesis",
-          "desc": "Executive synthesis — 89% of pilot firms kept the four-day week"
-        },
-        {
-          "file": "02_situation_complication.svg",
-          "title": "situation_complication",
-          "desc": "Every pilot promised eight hours back and delivered four to five"
-        },
-        {
-          "file": "03_driver_decomposition.svg",
-          "title": "driver_decomposition",
-          "desc": "Three of the four drivers are ours; the one that stopped a consultancy is not"
-        },
-        {
-          "file": "04_evidence_diagnosis.svg",
-          "title": "evidence_diagnosis",
-          "desc": "The wellbeing result is established; the business result is unproven"
-        },
-        {
-          "file": "05_cohort_persistence.svg",
-          "title": "cohort_persistence",
-          "desc": "Persistence is high everywhere, and highest where the base is smallest"
-        },
-        {
-          "file": "06_study_comparability.svg",
-          "title": "study_comparability",
-          "desc": "Only two of these seven studies are evidence about a firm like ours"
-        },
-        {
-          "file": "07_recommendation.svg",
-          "title": "recommendation",
-          "desc": "Pilot 100-80-100 in two practice groups, after ten weeks of redesign"
-        },
-        {
-          "file": "08_roadmap.svg",
-          "title": "roadmap",
-          "desc": "Two gates, and the firm can stop at either one"
-        },
-        {
-          "file": "09_risk_mitigation.svg",
-          "title": "risk_mitigation",
-          "desc": "The risk that stopped the only comparable firm is the one we cannot mitigate away"
-        },
-        {
-          "file": "10_appendix_evidence.svg",
-          "title": "appendix_evidence",
-          "desc": "Every figure above is one link from its primary source"
-        }
-      ]
-    },
-    {
-      "id": "ppt169_heatline_seed_pitch",
-      "title": "Heatline — Seed Round",
-      "description": "英文种子轮路演 deck 15 页 — 首个 investor-pitch 方法模板示例：虚构的热泵安装商排程软件公司 Heatline（公司、产品、团队、traction 与财务数字全部标注 illustrative，12 页带固定位置的溯源提示片），而 why-now、安装工短缺、市场规模输入、竞争类别全部引用 IEA、英国 BUS、美国 IRA 等真实公开来源；5 张原生图表（含 ChartEx 瀑布图）+ 4 张原生表 + 13 条来源超链接，产品界面用原生可编辑形状画的 mockup，traction 曲线与 the ask 跨页 Morph；迄今原生数据最重的一份",
-      "icon": "🔥",
-      "color": "#0F2A44",
-      "style": "business",
-      "styleName": "Investor Pitch · Seed Deck",
-      "desc": "A fifteen-page English seed-round investor pitch for Heatline, a fictional company selling capacity-planning and scheduling software to residential heat-pump installers — the first example built on the bundled investor-pitch Style. The company, product, team and every traction, revenue, pipeline and financial figure are invented and marked illustrative on the page; the external evidence — heat-pump sales trends, the UK Boiler Upgrade Scheme, the US IRA 25C credit, installer-shortage data and market-sizing inputs — is real and cited. It follows the Style's build from why-now through problem, solution, an illustrative product mockup drawn as editable native geometry, traction, unit economics, a bottom-up market derivation, honest competition, go-to-market, team, financial drivers, the ask, use of funds and a diligence appendix. Five native charts across four types including a ChartEx waterfall, four native tables, thirteen native source hyperlinks, eleven preset shapes, two Morph pairs carrying the capacity gap and the ask into the next page, three AI atmosphere images, speaker notes throughout.",
-      "tags": [
-        "Business",
-        "Investor Pitch",
-        "Style Template",
-        "English",
-        "Illustrative Data",
-        "Native Charts",
-        "Native Tables",
-        "Morph"
-      ],
-      "isNew": true,
-      "folder": "ppt169_heatline_seed_pitch/svg_final",
-      "generatedAt": "2026-09-10",
-      "cover": "01_cover.svg",
-      "pptx": "examples/ppt169_heatline_seed_pitch/exports/ppt169_heatline_seed_pitch.pptx",
-      "slides": [
-        {
-          "file": "01_cover.svg",
-          "title": "cover",
-          "desc": "Heatline — Europe has legislated the demand. Nobody has staffed the supply."
-        },
-        {
-          "file": "02_why_now.svg",
-          "title": "why_now",
-          "desc": "Why now: heat-pump sales and policy (+11%)"
-        },
-        {
-          "file": "03_problem.svg",
-          "title": "problem",
-          "desc": "The problem: 750,000 installers short"
-        },
-        {
-          "file": "04_solution.svg",
-          "title": "solution",
-          "desc": "Raise throughput, not headcount"
-        },
-        {
-          "file": "05_product_evidence.svg",
-          "title": "product_evidence",
-          "desc": "Twelve weeks of capacity, one screen (illustrative mockup)"
-        },
-        {
-          "file": "06_traction.svg",
-          "title": "traction",
-          "desc": "430 seats live across 41 businesses (illustrative)"
-        },
-        {
-          "file": "07_business_model.svg",
-          "title": "business_model",
-          "desc": "Unit economics: 5.2× LTV/CAC waterfall (illustrative)"
-        },
-        {
-          "file": "08_market.svg",
-          "title": "market",
-          "desc": "Bottom-up market: £11.9M reachable"
-        },
-        {
-          "file": "09_competition.svg",
-          "title": "competition",
-          "desc": "Nobody else plans capacity months out"
-        },
-        {
-          "file": "10_go_to_market.svg",
-          "title": "go_to_market",
-          "desc": "The manufacturer channel is repeatable"
-        },
-        {
-          "file": "11_team.svg",
-          "title": "team",
-          "desc": "This rota ran by hand for nine years"
-        },
-        {
-          "file": "12_financials.svg",
-          "title": "financials",
-          "desc": "Expansion seats carry the plan (illustrative)"
-        },
-        {
-          "file": "13_the_ask.svg",
-          "title": "the_ask",
-          "desc": "The ask: £4.2M"
-        },
-        {
-          "file": "14_use_of_funds.svg",
-          "title": "use_of_funds",
-          "desc": "44p in every pound goes to the planner"
-        },
-        {
-          "file": "15_appendix.svg",
-          "title": "appendix",
-          "desc": "Definitions and every external source"
-        }
-      ]
-    },
-    {
-      "id": "ppt169_how_color_works_workshop",
-      "title": "How Color Works",
-      "description": "英文工作坊 deck 14 页 — 首个 workshop-teaching 方法模板示例，第二份英文 Default 路线示例：学习目标→三种锥细胞→加色/减色混合→色相/饱和度/明度三个旋钮→明度对比法则→WCAG 阈值原生表→从葛饰北斋《神奈川冲浪里》取五色的演示→测量与修复→12 分钟练习→两个常见错误（只靠饱和度对比、有序数据用彩虹色阶）→自测→下一步；色轮、色板、明度阶梯、对比对全部是原生可编辑几何与原生渐变，锥细胞峰值与色觉缺陷比例 2 张原生图表，6 条来源超链接；暖纸底严格栅格，页面上唯一饱和色就是被讨论的颜色；色轮跨页 Morph 原地褪色",
-      "icon": "🎨",
-      "color": "#B5451B",
-      "style": "education",
-      "styleName": "Workshop Teaching · Warm Paper Grid",
-      "desc": "A fourteen-page English hands-on workshop on how color works — the first example built on the bundled workshop-teaching Style. It moves the learner from objective to practice: how three cone types sample the spectrum (native line-to-column chart from tabulated peaks), additive versus subtractive mixing drawn as Boolean-fragmented native regions, hue, saturation and lightness as three dials with native gradient ramps, why lightness contrast does the heavy lifting, the WCAG 4.5:1 and 3:1 thresholds as a native reference table, a worked demonstration that pulls a five-color palette out of Hokusai's Under the Wave off Kanagawa and then measures and repairs the pair that fails, a twelve-minute guided exercise, two common mistakes (saturation-only contrast, a rainbow ramp for ordered data), a comprehension check, and where to go next with native source hyperlinks. Rule, convention, recommendation and preference are labeled on every claim. The visual system sets the Style's sketch-notes preference aside for a quiet warm-paper grid where the only saturated pixels on a page are the colors under examination; two twelve-wedge native hue wheels carry a Morph in which the wheel drains of hue in place. Two AI illustration-sheet slices, one public-domain specimen, speaker notes throughout.",
-      "tags": [
-        "Education",
-        "Workshop Teaching",
-        "Style Template",
-        "English",
-        "Color Theory",
-        "Native Charts",
-        "Native Tables",
-        "Native Gradients",
-        "Morph"
-      ],
-      "isNew": true,
-      "folder": "ppt169_how_color_works_workshop/svg_final",
-      "generatedAt": "2026-09-10",
-      "cover": "01_cover.svg",
-      "pptx": "examples/ppt169_how_color_works_workshop/exports/ppt169_how_color_works_workshop.pptx",
-      "slides": [
-        {
-          "file": "01_cover.svg",
-          "title": "cover",
-          "desc": "How Color Works — a 90-minute hands-on workshop"
-        },
-        {
-          "file": "02_objectives.svg",
-          "title": "objectives",
-          "desc": "By the end of this session you will be able to…"
-        },
-        {
-          "file": "03_three_cones.svg",
-          "title": "three_cones",
-          "desc": "Your eye does not measure light — three cones sample it"
-        },
-        {
-          "file": "04_two_mixings.svg",
-          "title": "two_mixings",
-          "desc": "Two ways color mixes, and you ship into both"
-        },
-        {
-          "file": "05_three_dials.svg",
-          "title": "three_dials",
-          "desc": "Three dials — hue, saturation, lightness"
-        },
-        {
-          "file": "06_lightness_rule.svg",
-          "title": "lightness_rule",
-          "desc": "Lightness does the heavy lifting: 9.90:1"
-        },
-        {
-          "file": "07_wcag_thresholds.svg",
-          "title": "wcag_thresholds",
-          "desc": "The numbers you actually have to hit (WCAG)"
-        },
-        {
-          "file": "08_demo_extract.svg",
-          "title": "demo_extract",
-          "desc": "Demo: five colors out of one print"
-        },
-        {
-          "file": "09_demo_measure.svg",
-          "title": "demo_measure",
-          "desc": "Now measure it, then repair the pair that fails"
-        },
-        {
-          "file": "10_practice.svg",
-          "title": "practice",
-          "desc": "Your turn — 12 minutes"
-        },
-        {
-          "file": "11_mistake_saturation.svg",
-          "title": "mistake_saturation",
-          "desc": "Mistake 1 — saturation-only contrast (4.53:1 vs the near miss)"
-        },
-        {
-          "file": "12_mistake_rainbow.svg",
-          "title": "mistake_rainbow",
-          "desc": "Mistake 2 — a rainbow ramp for ordered data"
-        },
-        {
-          "file": "13_check.svg",
-          "title": "check",
-          "desc": "Check yourself — three questions"
-        },
-        {
-          "file": "14_recap_next.svg",
-          "title": "recap_next",
-          "desc": "What you can do now, and where to go next"
-        }
-      ]
-    },
-    {
       "id": "ppt169_raft_consensus_deepdive",
       "title": "Raft 共识算法深度解析",
       "description": "斯坦福分布式共识论文精讲 14 页 — 由 Quick 全面升级为 Default 三阶段精讲版，保留深岩蓝工程蓝图 × 5 件 3D 等轴测资产，完整还原论文 §1–§11 与 Figure 1–16，新增 2 张原生图表（受控教学问卷 + 等距 50ms 耗时 CDF）+ 2 张原生表（Figure 2/3）+ 1 处原生 OMML 公式、四页连续 HUD Morph 链、RPC 报文路径与反证交互问答、全 14 页讲稿及双版 PPTX",
@@ -4751,295 +5460,6 @@
         }
       ],
       "pptxNative": "examples/ppt169_raft_consensus_deepdive/exports/ppt169_raft_consensus_deepdive_native_charts_tables.pptx"
-    },
-    {
-      "id": "ppt169_teachers_day_chalkboard",
-      "title": "粉笔写下的节日 · 教师节黑板报",
-      "description": "教师节黑板报 deck 13 页 — chalkboard 风格首次成卷:每页是一块教室后墙的板报版面,AI 生成的粉笔手写报头字 13 幅 + 粉笔刊头画 6 幅切片,整页粉笔灰用原生 pct5 图案填充导出为 DrawingML 背景;讲教师节被提四次改四次的来历(1931/1939/1951/1985,含 1985 年 1 月 21 日六届全国人大常委会决议)、教育部专任教师人数与学段结构 2 张原生图表、各国教师节日期原生表(深底显式底色)、程门立雪与《师说》引文、名言谜语画法小栏目、5 条来源原生超链接;报头与粉笔头跨页 Morph 承接,30 个原生预设轮廓;Default 路线主题调研驱动生成",
-      "icon": "🧑‍🏫",
-      "color": "#1E2B27",
-      "style": "culture",
-      "styleName": "Chalkboard Wall Newspaper",
-      "desc": "A thirteen-page Chinese classroom wall newspaper for Teachers' Day (10 September) — the first full deck in the bundled chalkboard visual style. Every page is one blackboard: a chalk-lettered masthead, a lead column, side columns and hand-drawn chalk borders. Thirteen AI-generated chalk headlines and six chalk drawings are illustration-sheet slices keyed on the measured ground colour; the chalk dust across every board is a native pct5 pattern fill that exports as a DrawingML slide background rather than a bitmap. The story is how the date was proposed four times and changed four times (1931, 1939, 1951 and the 1985 decision of the Standing Committee of the Sixth National People's Congress), followed by two native charts of China's 18.7 million full-time teachers by school stage, a native table of Teachers' Day dates around the world with explicit cell fills on the dark ground, the Cheng Yi snow-at-the-gate story with the Shishuo quotation, a three-corner column of sayings, a riddle and a how-to-draw tip, and a closing board with five native source hyperlinks. Thirty native preset outlines (frame, plaque, chevron chain, bracket pair, snipped boxes, folded corner, stars, ribbon, callout), Morph chains carrying the masthead and a chalk stub between pages, speaker notes throughout. Authored by Claude on the Default runtime from thirty-six sourced facts.",
-      "tags": [
-        "Culture",
-        "Chalkboard",
-        "AI Lettering",
-        "AI Illustration",
-        "Native Charts",
-        "Native Tables",
-        "Pattern Fill",
-        "Morph"
-      ],
-      "isNew": true,
-      "folder": "ppt169_teachers_day_chalkboard/svg_final",
-      "generatedAt": "2026-09-10",
-      "cover": "01_cover.svg",
-      "pptx": "examples/ppt169_teachers_day_chalkboard/exports/ppt169_teachers_day_chalkboard.pptx",
-      "slides": [
-        {
-          "file": "01_cover.svg",
-          "title": "cover",
-          "desc": "粉笔写下的节日 · 教师节黑板报"
-        },
-        {
-          "file": "02_why_910.svg",
-          "title": "why_910",
-          "desc": "为什么是 9 月 10 日"
-        },
-        {
-          "file": "03_four_dates_a.svg",
-          "title": "four_dates_a",
-          "desc": "改了四次的日子(上):1931 与 1939"
-        },
-        {
-          "file": "04_four_dates_b.svg",
-          "title": "four_dates_b",
-          "desc": "改了四次的日子(下):1951 与 1985"
-        },
-        {
-          "file": "05_one_morning.svg",
-          "title": "one_morning",
-          "desc": "从一个人的念头到全国性的节日,只隔四步"
-        },
-        {
-          "file": "06_first_teachers_day.svg",
-          "title": "first_teachers_day",
-          "desc": "1985 年 9 月 10 日,第一个教师节"
-        },
-        {
-          "file": "07_wipe_the_board.svg",
-          "title": "wipe_the_board",
-          "desc": "擦一擦板:讲台后面站着多少人"
-        },
-        {
-          "file": "08_how_many_teachers.svg",
-          "title": "how_many_teachers",
-          "desc": "1870 万专任教师"
-        },
-        {
-          "file": "09_who_they_are.svg",
-          "title": "who_they_are",
-          "desc": "他们是谁:师生比与学段结构"
-        },
-        {
-          "file": "10_world_teacher_days.svg",
-          "title": "world_teacher_days",
-          "desc": "各国的教师节各挂在一个人或一份文件上"
-        },
-        {
-          "file": "11_snow_at_the_gate.svg",
-          "title": "snow_at_the_gate",
-          "desc": "程门立雪:尊师在古人那里"
-        },
-        {
-          "file": "12_board_corners.svg",
-          "title": "board_corners",
-          "desc": "名言、谜语、画法:黑板报的三个小栏目"
-        },
-        {
-          "file": "13_say_it_to_them.svg",
-          "title": "say_it_to_them",
-          "desc": "教师节快乐"
-        }
-      ]
-    },
-    {
-      "id": "ppt43_sleep_science_explainer",
-      "title": "我们为什么要睡觉",
-      "description": "科普讲解 deck 15 页 — 首个 science-explainer 方法模板示例，也是首个 4:3 画布的 Default 路线示例：从「每个人都熬过一次夜」的熟悉经验起步，按熟悉地面→谜题→积木→类比（并标出类比失效点）→机制→量级→证据→误区→知识边缘→为什么重要→继续探索的顺序把「两股力量」讲透；paper-cut 剪纸视觉，颜色全卷固定承担解释职责，AI 母表切片 7 件；睡眠阶段占比、咖啡因半衰期、分年龄建议时长 3 张原生图表，误区/实际/依据原生对照表，8 条来源原生超链接；夜景与「水位容器 + 潮汐」元素跨页 Morph 累积；共识/争议/猜测在页面上分开说",
-      "icon": "🌙",
-      "color": "#2E4A7D",
-      "style": "education",
-      "styleName": "Science Explainer · 剪纸夜谈",
-      "desc": "A fifteen-page Chinese public-science talk on why we sleep — the first example built on the bundled science-explainer Style, and the first 4:3 (ppt43) deck authored on the Default runtime. It follows the Style's build from familiar ground to the edge of knowledge: a night everyone has pulled, the puzzle of why sleep cannot simply be shortened, sleep stages and the four-to-five cycles of one night, the two separate forces that make you tired (sleep pressure as a vessel filling with water, the body clock as a tide set by light — each analogy marked where it stops being true), adenosine as the physical substance behind the water level, caffeine as a cup blocking a receptor rather than giving energy, recommended hours by age, the countable cost of drowsy driving, two things you have probably said set against the evidence, what is still argued about, and what to do tonight. Paper-cut visual style with paper-cut rendering; one colour job fixed for the whole talk (navy for sleep pressure, orange for light and the clock, rust for REM and risk); seven AI illustration-sheet slices; three native charts (stage share doughnut, caffeine half-life line, hours-by-age stacked bar), one native myth-versus-evidence table, eight native source hyperlinks, and Morph chains that carry the night scene and the vessel-and-tide pair across adjacent pages in a fixed position. Sourced facts from NIH/NHLBI, AASM/SRS, NHTSA, StatPearls, Nature Neuroscience and Science; speaker notes throughout.",
-      "tags": [
-        "Science",
-        "Science Explainer",
-        "Style Template",
-        "4:3",
-        "Paper-cut",
-        "AI Illustration",
-        "Native Charts",
-        "Morph"
-      ],
-      "isNew": true,
-      "folder": "ppt43_sleep_science_explainer/svg_final",
-      "generatedAt": "2026-09-10",
-      "cover": "01_cover.svg",
-      "pptx": "examples/ppt43_sleep_science_explainer/exports/ppt43_sleep_science_explainer.pptx",
-      "slides": [
-        {
-          "file": "01_cover.svg",
-          "title": "cover",
-          "desc": "我们为什么要睡觉"
-        },
-        {
-          "file": "02_familiar.svg",
-          "title": "familiar",
-          "desc": "每个人都熬过一次夜"
-        },
-        {
-          "file": "03_puzzle.svg",
-          "title": "puzzle",
-          "desc": "可它为什么不能少睡一点"
-        },
-        {
-          "file": "04_stages.svg",
-          "title": "stages",
-          "desc": "睡着以后，大脑分成了几种状态"
-        },
-        {
-          "file": "05_cycles.svg",
-          "title": "cycles",
-          "desc": "一夜要绕四到五圈"
-        },
-        {
-          "file": "06_two_forces.svg",
-          "title": "two_forces",
-          "desc": "让你困的，是两件不同的事"
-        },
-        {
-          "file": "07_adenosine.svg",
-          "title": "adenosine",
-          "desc": "水位其实有实物"
-        },
-        {
-          "file": "08_clock.svg",
-          "title": "clock",
-          "desc": "潮汐由光对时"
-        },
-        {
-          "file": "09_caffeine.svg",
-          "title": "caffeine",
-          "desc": "咖啡因不给你能量"
-        },
-        {
-          "file": "10_by_age.svg",
-          "title": "by_age",
-          "desc": "该睡多久，看你多大"
-        },
-        {
-          "file": "11_evidence.svg",
-          "title": "evidence",
-          "desc": "代价是可以数出来的"
-        },
-        {
-          "file": "12_myths.svg",
-          "title": "myths",
-          "desc": "两句你大概说过的话"
-        },
-        {
-          "file": "13_edge.svg",
-          "title": "edge",
-          "desc": "这一块还在吵"
-        },
-        {
-          "file": "14_tonight.svg",
-          "title": "tonight",
-          "desc": "回到熬夜的第二天"
-        },
-        {
-          "file": "15_sources.svg",
-          "title": "sources",
-          "desc": "想自己查下去"
-        }
-      ]
-    },
-    {
-      "id": "ppt169_qianli_jiangshan_scroll",
-      "title": "千里江山图·十八岁的青绿",
-      "description": "文化讲述 deck 14 页 — 首个 narrative-keynote 方法模板示例：以故宫藏北宋王希孟《千里江山图》公有领域扫描为主角(维基共享资源 6 张段落扫描,按视窗裁切与 Morph 推移),AI 生成青绿矿物/画具/人物母表切片与瘦金体题字,ink-wash 换成石青石绿赭石朱砂的青绿绢本视觉;蔡京题跋 77 字竖排、整卷真实比例细带、五层设色原生表、九次易手时间线、印章 Morph 承接链;Default 路线主题调研驱动生成",
-      "icon": "🏞️",
-      "color": "#2B5C8A",
-      "style": "culture",
-      "styleName": "Narrative Keynote · 青绿绢本",
-      "desc": "A fourteen-page Chinese narrative keynote on Wang Ximeng's A Thousand Li of Rivers and Mountains (Northern Song, 1113, Palace Museum) — the first example built on the bundled narrative-keynote Style. The painting itself is the protagonist: six public-domain section scans from Wikimedia Commons are cropped at source resolution into a cover with the Qianlong inscription, a true-ratio strip of the whole twelve-metre scroll with a native brace marking the part a display case shows, a darkened tension page with one clear 'case window', Cai Jing's 77-character colophon set vertically beside its crop from the scroll's tail paper, and a two-page camera pan across the long bridge carried by a deterministic Morph pair. Mineral ores, a pigment dish, a brush, a seal, a scroll, a pine and three figures are AI-generated illustration-sheet slices in a blue-green mineral-pigment rendering; the cover lettering is a slender-gold-style calligraphy asset over an editable native title. Five pigment layers become a native record table beside a cross-section; nine changes of hands run along a timeline over a faded band of the painting; a seal continues across three pages as a Morph chain to answer where the painter's name came from. Ink-wash restraint recoloured with azurite, malachite, ochre and cinnabar; KaiTi titles with a YaHei body; speaker notes throughout. Authored by Claude on the Default runtime from a topic-research pair of nineteen sourced facts.",
-      "tags": [
-        "Culture",
-        "Narrative Keynote",
-        "Style Template",
-        "Public Domain Scan",
-        "AI Illustration",
-        "Morph"
-      ],
-      "isNew": true,
-      "folder": "ppt169_qianli_jiangshan_scroll/svg_final",
-      "generatedAt": "2026-09-07",
-      "cover": "01_cover.svg",
-      "pptx": "examples/ppt169_qianli_jiangshan_scroll/exports/ppt169_qianli_jiangshan_scroll.pptx",
-      "slides": [
-        {
-          "file": "01_cover.svg",
-          "title": "cover",
-          "desc": "千里江山图"
-        },
-        {
-          "file": "02_strip.svg",
-          "title": "strip",
-          "desc": "你见过它，但很可能没有看完过它"
-        },
-        {
-          "file": "03_days.svg",
-          "title": "days",
-          "desc": "九百年里，它这样打开过四十六天"
-        },
-        {
-          "file": "04_colophon.svg",
-          "title": "colophon",
-          "desc": "关于他，我们只知道七十七个字"
-        },
-        {
-          "file": "05_steps.svg",
-          "title": "steps",
-          "desc": "他先被退回过，然后皇帝亲自教他"
-        },
-        {
-          "file": "06_layers.svg",
-          "title": "layers",
-          "desc": "青绿不是画上去的，是一层层堆出来的"
-        },
-        {
-          "file": "07_bridge.svg",
-          "title": "bridge",
-          "desc": "现在，看这座桥"
-        },
-        {
-          "file": "08_village.svg",
-          "title": "village",
-          "desc": "再往左，是水村、渔舟和更远的山"
-        },
-        {
-          "file": "09_noname.svg",
-          "title": "noname",
-          "desc": "他没有在画上留下名字"
-        },
-        {
-          "file": "10_provenance.svg",
-          "title": "provenance",
-          "desc": "九百年里，它经过了这些手"
-        },
-        {
-          "file": "11_voices.svg",
-          "title": "voices",
-          "desc": "后来看到它的人，这样说"
-        },
-        {
-          "file": "12_today.svg",
-          "title": "today",
-          "desc": "它今天还在被看见"
-        },
-        {
-          "file": "13_closing.svg",
-          "title": "closing",
-          "desc": "下一次它打开的时候"
-        },
-        {
-          "file": "14_sources.svg",
-          "title": "sources",
-          "desc": "出处"
-        }
-      ]
     },
     {
       "id": "ppt169_researchstudio_reel_paper",
@@ -5253,355 +5673,6 @@
           "desc": "把预算从最便宜的组件，移到最好的并网位置与可调度性（8 权威超链接）"
         }
       ]
-    },
-    {
-      "id": "ppt169_solar_terms_year",
-      "title": "二十四节气·全年手账",
-      "description": "全年手账 31 页 — 封面、年轮总览、四季分隔页与二十四个节气各一页,圆角卡片手账风,9 张 AI 元素表切成 51 张切片 + 23 处题字,四季色盘与年轮跨页 Morph,Default 路线纯题目生成,首份 30 页以上长卷",
-      "icon": "🗓️",
-      "color": "#2F6B5E",
-      "style": "culture",
-      "styleName": "Soft-rounded Journal",
-      "desc": "A thirty-one-page journal of the twenty-four solar terms for 2026: a cover, a year-ring overview, four season dividers and one page per term with its exact date and time, the three 候 lines from 《月令七十二候集解》, a custom or seasonal food, and one thing to do that day, closing with a sources page of live hyperlinks. Nine AI sheets were generated in-pipeline and sliced into fifty-one pieces — twenty-four term motifs, twenty-three brush-lettered term names beside native titles (惊蛰 kept native after the model misdrew the character), four ornaments — inside a soft-rounded card system with one semantic colour per season, a native sun-elevation line chart and one hundred twenty-one preset shapes. Five Morph groups carry the season disc and the year ring from each divider into its first term, and one hundred forty-nine entrance animations across seven families finish the deck. Generated on the Default runtime from a bare topic with topic research; the first deck over thirty pages, with per-page timing recorded in notes/longform.md.",
-      "tags": [
-        "Culture",
-        "Soft Rounded",
-        "AI Illustration",
-        "Long Deck"
-      ],
-      "isNew": true,
-      "folder": "ppt169_solar_terms_year/svg_final",
-      "generatedAt": "2026-09-04",
-      "cover": "01_cover.svg",
-      "slides": [
-        {
-          "file": "01_cover.svg",
-          "title": "cover",
-          "desc": "封面 · 二十四节气全年手账"
-        },
-        {
-          "file": "02_overview.svg",
-          "title": "overview",
-          "desc": "全年总览 · 一年是一个环"
-        },
-        {
-          "file": "03_spring.svg",
-          "title": "spring",
-          "desc": "春"
-        },
-        {
-          "file": "04_lichun.svg",
-          "title": "lichun",
-          "desc": "立春 Start of Spring"
-        },
-        {
-          "file": "05_yushui.svg",
-          "title": "yushui",
-          "desc": "雨水 Rain Water"
-        },
-        {
-          "file": "06_jingzhe.svg",
-          "title": "jingzhe",
-          "desc": "惊蛰"
-        },
-        {
-          "file": "07_chunfen.svg",
-          "title": "chunfen",
-          "desc": "春分 Spring Equinox"
-        },
-        {
-          "file": "08_qingming.svg",
-          "title": "qingming",
-          "desc": "清明 Clear and Bright"
-        },
-        {
-          "file": "09_guyu.svg",
-          "title": "guyu",
-          "desc": "谷雨 Grain Rain"
-        },
-        {
-          "file": "10_summer.svg",
-          "title": "summer",
-          "desc": "夏"
-        },
-        {
-          "file": "11_lixia.svg",
-          "title": "lixia",
-          "desc": "立夏 Start of Summer"
-        },
-        {
-          "file": "12_xiaoman.svg",
-          "title": "xiaoman",
-          "desc": "小满 Grain Buds"
-        },
-        {
-          "file": "13_mangzhong.svg",
-          "title": "mangzhong",
-          "desc": "芒种 Grain in Ear"
-        },
-        {
-          "file": "14_xiazhi.svg",
-          "title": "xiazhi",
-          "desc": "夏至 Summer Solstice"
-        },
-        {
-          "file": "15_xiaoshu.svg",
-          "title": "xiaoshu",
-          "desc": "小暑 Minor Heat"
-        },
-        {
-          "file": "16_dashu.svg",
-          "title": "dashu",
-          "desc": "大暑 Major Heat"
-        },
-        {
-          "file": "17_autumn.svg",
-          "title": "autumn",
-          "desc": "秋"
-        },
-        {
-          "file": "18_liqiu.svg",
-          "title": "liqiu",
-          "desc": "立秋 Start of Autumn"
-        },
-        {
-          "file": "19_chushu.svg",
-          "title": "chushu",
-          "desc": "处暑 End of Heat"
-        },
-        {
-          "file": "20_bailu.svg",
-          "title": "bailu",
-          "desc": "白露 White Dew"
-        },
-        {
-          "file": "21_qiufen.svg",
-          "title": "qiufen",
-          "desc": "秋分 Autumn Equinox"
-        },
-        {
-          "file": "22_hanlu.svg",
-          "title": "hanlu",
-          "desc": "寒露 Cold Dew"
-        },
-        {
-          "file": "23_shuangjiang.svg",
-          "title": "shuangjiang",
-          "desc": "霜降 Frost Descent"
-        },
-        {
-          "file": "24_winter.svg",
-          "title": "winter",
-          "desc": "冬"
-        },
-        {
-          "file": "25_lidong.svg",
-          "title": "lidong",
-          "desc": "立冬 Start of Winter"
-        },
-        {
-          "file": "26_xiaoxue.svg",
-          "title": "xiaoxue",
-          "desc": "小雪 Minor Snow"
-        },
-        {
-          "file": "27_daxue.svg",
-          "title": "daxue",
-          "desc": "大雪 Major Snow"
-        },
-        {
-          "file": "28_dongzhi.svg",
-          "title": "dongzhi",
-          "desc": "冬至 Winter Solstice"
-        },
-        {
-          "file": "29_xiaohan.svg",
-          "title": "xiaohan",
-          "desc": "小寒 Minor Cold"
-        },
-        {
-          "file": "30_dahan.svg",
-          "title": "dahan",
-          "desc": "大寒 Major Cold"
-        },
-        {
-          "file": "31_sources.svg",
-          "title": "sources",
-          "desc": "来源"
-        }
-      ],
-      "pptx": "examples/ppt169_solar_terms_year/exports/ppt169_solar_terms_year.pptx"
-    },
-    {
-      "id": "ppt169_brutalism_field_guide",
-      "title": "Brutalism: A Field Guide",
-      "description": "英文 deck 16 页 — 以英文维基百科 Brutalist architecture 页为源,粗暴主义报纸版式:满版小字、粗规则线、反白格、旋转印章框,4 张 Commons 照片经双色调与裁形处理,Morph 与原生表,Default 路线源文件驱动生成,首份全英文示例",
-      "icon": "🏢",
-      "color": "#14110F",
-      "style": "design",
-      "styleName": "Brutalist Newspaper",
-      "desc": "A sixteen-page English field guide built from the Wikipedia article on Brutalist architecture: what the word means and where it came from, the postwar conditions that produced it, béton brut and the ethic of exposed structure, streets in the sky, the builders and the campuses, the backlash and demolitions, and the revival — closing with a scored sheet and a CC BY-SA sources page. Set as a brutalist newspaper: wall-to-wall small type in Arial Black, Cambria and Consolas, heavy rule lines, one inverted ink cell per spread, a rotated stamp box, masthead numerals set so large they cross the column rules. Four Wikimedia and Pexels photographs pass through a processing layer — contrast, duotone into the deck ink and paper, hard ruled crops — with inline credits; two native-ready tables; two Morph pairs carry the masthead numeral and the section rule; fifty-eight entrance animations across eight families. Generated on the Default runtime from the source page with speaker notes; the first English-language example.",
-      "tags": [
-        "Architecture",
-        "Brutalist",
-        "English",
-        "Photo Treatment"
-      ],
-      "isNew": true,
-      "folder": "ppt169_brutalism_field_guide/svg_final",
-      "generatedAt": "2026-09-04",
-      "cover": "01_cover.svg",
-      "slides": [
-        {
-          "file": "01_cover.svg",
-          "title": "cover",
-          "desc": "Cover · Concrete, Honest, Unforgiving"
-        },
-        {
-          "file": "02_uppsala.svg",
-          "title": "uppsala",
-          "desc": "1950: a name for a house in Kå"
-        },
-        {
-          "file": "03_wildfire.svg",
-          "title": "wildfire",
-          "desc": "Then it spread like wildfire"
-        },
-        {
-          "file": "04_beton_brut.svg",
-          "title": "beton brut",
-          "desc": "béton brut"
-        },
-        {
-          "file": "05_ethic.svg",
-          "title": "ethic",
-          "desc": "an ethic,not anaesthetic"
-        },
-        {
-          "file": "06_material.svg",
-          "title": "material",
-          "desc": "The grain of the formwork stay"
-        },
-        {
-          "file": "07_inner_workings.svg",
-          "title": "inner workings",
-          "desc": "A façade that admits what it i"
-        },
-        {
-          "file": "08_streets_in_the_sky.svg",
-          "title": "streets in the sky",
-          "desc": "concrete emphasised equality"
-        },
-        {
-          "file": "09_builders.svg",
-          "title": "builders",
-          "desc": "Eight countries, one language "
-        },
-        {
-          "file": "10_campus.svg",
-          "title": "campus",
-          "desc": "The universities built them fi"
-        },
-        {
-          "file": "11_genex.svg",
-          "title": "genex",
-          "desc": "NO DATA"
-        },
-        {
-          "file": "12_backlash.svg",
-          "title": "backlash",
-          "desc": "The public verdict"
-        },
-        {
-          "file": "13_score_sheet.svg",
-          "title": "score sheet",
-          "desc": "The score sheet"
-        },
-        {
-          "file": "14_revival.svg",
-          "title": "revival",
-          "desc": "Printed back into fashion"
-        },
-        {
-          "file": "15_closing.svg",
-          "title": "closing",
-          "desc": "Judge it the way itasked to be"
-        },
-        {
-          "file": "16_source.svg",
-          "title": "source",
-          "desc": "Sources"
-        }
-      ],
-      "pptx": "examples/ppt169_brutalism_field_guide/exports/ppt169_brutalism_field_guide.pptx"
-    },
-    {
-      "id": "a4_tea_six_classes",
-      "title": "中国茶六大类",
-      "description": "A4 打印手页 9 页 — 绿白黄青红黑六大类各一页,黑墨线手绘 + 每类一个汤色语义色,2 张 AI 元素表切成 15 张切片 + 六个类名题字,发酵度轴贯穿全卷的 Morph,Default 路线纯题目生成",
-      "icon": "🍵",
-      "color": "#2F4F3A",
-      "style": "culture",
-      "styleName": "Ink-notes Handout",
-      "desc": "A nine-page A4 handout (1240×1754) on the six classes of Chinese tea, one sheet per class so each can be printed and kept: a fermentation axis seats green, white, yellow, oolong, black and dark tea in order, and every class page gives its core process, representative teas, liquor colour, water temperature and steeping time, and one buying tip; a sources page carries live hyperlinks and lists the three unverifiable fields as NO DATA. Two AI ink sheets were generated in-pipeline and sliced into fifteen transparent leaf, teaware and lettering pieces; six brush-lettered class names sit beside native editable titles; near-monochrome ink line work with one semantic colour per class, fourteen preset shapes and thirty-one icons carry the whiteboard look with no gradients, filters or paper grain. Fifty entrance animations and seven Morph pairs — the fermentation axis travels from the overview through every class page — finish the choreography. Generated on the Default runtime from a bare topic with topic research and speaker notes; the exported PPTX page size is A4.",
-      "tags": [
-        "Culture",
-        "Ink Notes",
-        "AI Illustration",
-        "Print"
-      ],
-      "isNew": true,
-      "folder": "a4_tea_six_classes/svg_final",
-      "generatedAt": "2026-09-04",
-      "cover": "01_cover.svg",
-      "slides": [
-        {
-          "file": "01_cover.svg",
-          "title": "cover",
-          "desc": "封面 · 中国茶六大类"
-        },
-        {
-          "file": "02_overview_axis.svg",
-          "title": "overview axis",
-          "desc": "六类站在同一条发酵度轴上"
-        },
-        {
-          "file": "03_green_tea.svg",
-          "title": "green tea",
-          "desc": "绿茶 · 不发酵"
-        },
-        {
-          "file": "04_white_tea.svg",
-          "title": "white tea",
-          "desc": "白茶 · 微发酵"
-        },
-        {
-          "file": "05_yellow_tea.svg",
-          "title": "yellow tea",
-          "desc": "黄茶 · 轻发酵"
-        },
-        {
-          "file": "06_oolong_tea.svg",
-          "title": "oolong tea",
-          "desc": "青茶 · 半发酵"
-        },
-        {
-          "file": "07_black_tea.svg",
-          "title": "black tea",
-          "desc": "红茶 · 全发酵"
-        },
-        {
-          "file": "08_dark_tea.svg",
-          "title": "dark tea",
-          "desc": "黑茶 · 后发酵"
-        },
-        {
-          "file": "09_sources.svg",
-          "title": "sources",
-          "desc": "这页纸的出处"
-        }
-      ],
-      "pptx": "examples/a4_tea_six_classes/exports/a4_tea_six_classes.pptx"
     },
     {
       "id": "ppt169_china_economy_2025_briefing",
