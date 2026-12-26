@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" lang="zh-CN" width="1080" height="1080" viewBox="0 0 1080 1080"
-  font-family="Microsoft YaHei, Arial"
+  font-family="Arial, Microsoft YaHei"
   data-pptx-master="moments_square_master" data-pptx-master-name="Moments Square"
   data-pptx-layout="ending" data-pptx-layout-name="Ending">
   <defs>
     <radialGradient id="osmanthusHalo" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0%" stop-color="#F2C97D" stop-opacity="0.22"/>
+      <stop offset="0%" stop-color="#F2C97D" stop-opacity="0.24"/>
       <stop offset="65%" stop-color="#141B38" stop-opacity="0.08"/>
       <stop offset="100%" stop-color="#0B1026" stop-opacity="0"/>
     </radialGradient>
@@ -42,15 +42,15 @@
 
   <g id="ending-message-slot" data-pptx-placeholder="title" data-pptx-bounds="100 400 880 260">
     <text id="ending-message-carrier" data-pptx-carrier="true"
-      x="540" y="494" text-anchor="middle" fill="#F5F2E9" font-size="56" font-weight="700">十五、十六、十七<tspan x="540" dy="90" fill="#F2C97D">都值得抬头看月亮</tspan></text>
+      x="540" y="494" text-anchor="middle" font-family="Cambria, Microsoft YaHei" fill="#F5F2E9" font-size="56" font-weight="700">十五、十六、十七<tspan x="540" dy="90" fill="#F2C97D">都值得抬头看月亮</tspan></text>
   </g>
   <g id="ending-cta-slot" data-pptx-placeholder="body" data-pptx-idx="1" data-pptx-bounds="140 720 800 100">
     <text id="ending-cta-carrier" data-pptx-carrier="true"
-      x="540" y="762" text-anchor="middle" fill="#A6B3CF" font-size="26">十五亮超 98%，十六渐圆满，十七 0:49 迎真正「望」<tspan x="540" dy="44" fill="#F5F2E9">三夜清辉各有风景，愿你与珍视的人共赏佳节</tspan></text>
+      x="540" y="762" text-anchor="middle" fill="#B8C5DF" font-size="25">十五亮超 98%，十六渐圆，十七 0:49 迎「望」<tspan x="540" dy="44" fill="#F5F2E9">三夜清辉各有风景，愿你与珍视的人共赏今宵明月</tspan></text>
   </g>
   <g id="ending-brand-slot" data-pptx-placeholder="body" data-pptx-idx="2" data-pptx-bounds="100 960 880 60">
     <text id="ending-brand-carrier" data-pptx-carrier="true"
-      x="540" y="998" text-anchor="middle" fill="#A6B3CF" font-size="21">出处：紫金山天文台 · 南京日报 · 北京古观象台 · 五羊天象馆 · NASA  |  8/8</text>
+      x="540" y="998" text-anchor="middle" fill="#8D9EC2" font-size="21">出处：紫金山天文台 · 南京日报 · 北京古观象台 · 五羊天象馆 · NASA  |  8/8</text>
   </g>
 
   <g id="ending-osmanthus" data-pptx-bounds="414 54 252 256">

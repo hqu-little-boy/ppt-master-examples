@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" lang="zh-CN" width="1080" height="1080" viewBox="0 0 1080 1080"
-  font-family="Microsoft YaHei, Arial"
+  font-family="Arial, Microsoft YaHei"
   data-pptx-master="moments_square_master" data-pptx-master-name="Moments Square"
   data-pptx-layout="image_center" data-pptx-layout-name="Centered Image">
   <defs>
@@ -16,7 +16,7 @@
 
   <g id="image-center-title-slot" data-pptx-placeholder="title" data-pptx-bounds="100 110 880 180">
     <text id="image-center-title-carrier" data-pptx-carrier="true"
-      x="540" y="190" text-anchor="middle" fill="#F5F2E9" font-size="48" font-weight="700">中秋夜几点看：广州 17:24 月出<tspan x="540" dy="54" fill="#A6B3CF" font-size="24" font-weight="400">9 月 25 日（农历八月十五）初升黄金观测窗</tspan></text>
+      x="540" y="190" text-anchor="middle" fill="#F5F2E9" font-size="46" font-weight="700">中秋夜赏月：傍晚东偏南月出<tspan x="540" dy="54" fill="#B8C5DF" font-size="24" font-weight="400">9月25日（八月十五）· 广州 17:24 初升观测窗</tspan></text>
   </g>
   <g id="image-center-picture-slot" data-pptx-placeholder="picture" data-pptx-idx="1" data-pptx-bounds="290 330 500 500">
     <image id="image-center-picture-carrier" data-pptx-carrier="true"
@@ -33,8 +33,8 @@
       <path d="M 48 356 L 226 356 L 260 390 L 260 560 L 48 560 Z"/>
     </g>
     <use data-icon="tabler-outline/clock" x="72" y="380" width="32" height="32" fill="#F2C97D" stroke-width="2"/>
-    <text x="72" y="444" fill="#A6B3CF" font-size="20">广州月出</text>
-    <text x="72" y="494" fill="#F2C97D" font-size="40" font-weight="700">17:24</text>
+    <text x="72" y="444" fill="#B8C5DF" font-size="20">广州月出</text>
+    <text x="72" y="494" font-family="Cambria, Microsoft YaHei" fill="#F2C97D" font-size="40" font-weight="700">17:24</text>
     <text x="72" y="534" fill="#F5F2E9" font-size="20">9 月 25 日</text>
   </g>
 
@@ -43,9 +43,9 @@
       <path d="M 48 592 L 226 592 L 260 626 L 260 796 L 48 796 Z"/>
     </g>
     <use data-icon="tabler-outline/compass" x="72" y="616" width="32" height="32" fill="#F2C97D" stroke-width="2"/>
-    <text x="72" y="680" fill="#A6B3CF" font-size="20">升起方位</text>
+    <text x="72" y="680" fill="#B8C5DF" font-size="20">升起方位</text>
     <text x="72" y="728" fill="#F5F2E9" font-size="34" font-weight="700">东偏南</text>
-    <text x="72" y="768" fill="#A6B3CF" font-size="20">视野宜开阔</text>
+    <text x="72" y="768" fill="#B8C5DF" font-size="20">视野宜开阔</text>
   </g>
 
   <g id="moonrise-saturn-card" data-pptx-bounds="820 356 212 204">
@@ -53,7 +53,7 @@
       <path d="M 820 356 L 998 356 L 1032 390 L 1032 560 L 820 560 Z"/>
     </g>
     <use data-icon="tabler-outline/planet" x="844" y="380" width="32" height="32" fill="#F2C97D" stroke-width="2"/>
-    <text x="844" y="444" fill="#A6B3CF" font-size="20">同框天象</text>
+    <text x="844" y="444" fill="#B8C5DF" font-size="20">同框天象</text>
     <text x="844" y="492" fill="#F2C97D" font-size="34" font-weight="700">见土星</text>
     <text x="844" y="534" fill="#F5F2E9" font-size="20">月亮左下方</text>
   </g>
@@ -63,12 +63,12 @@
       <path d="M 820 592 L 998 592 L 1032 626 L 1032 796 L 820 796 Z"/>
     </g>
     <use data-icon="tabler-outline/eye" x="844" y="616" width="32" height="32" fill="#F2C97D" stroke-width="2"/>
-    <text x="844" y="680" fill="#A6B3CF" font-size="20">肉眼细看</text>
+    <text x="844" y="680" fill="#B8C5DF" font-size="20">肉眼细看</text>
     <text x="844" y="728" fill="#F5F2E9" font-size="32" font-weight="700">左侧微缺</text>
-    <text x="844" y="768" fill="#A6B3CF" font-size="20">亮面超 98%</text>
+    <text x="844" y="768" fill="#B8C5DF" font-size="20">亮面超 98%</text>
   </g>
 
   <g id="moonrise-source" data-pptx-role="footer" data-pptx-bounds="100 974 880 46">
-    <text x="540" y="1006" text-anchor="middle" fill="#7D8EB3" font-size="22">来源：广州市五羊天象馆 · 中国科学院紫金山天文台（2026-09-22）  |  6/8</text>
+    <text x="540" y="1006" text-anchor="middle" fill="#8D9EC2" font-size="21">来源：广州市五羊天象馆 · 中国科学院紫金山天文台（2026-09-22）  |  6/8</text>
   </g>
 </svg>

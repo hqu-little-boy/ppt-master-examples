@@ -16,27 +16,28 @@
       "groups": {
         "lunar-beacon": {
           "effect": "entrance_zoom",
+          "effect_options": { "direction": "in_slightly" },
           "order": 1,
-          "duration": 0.65
+          "duration": 0.6
         },
         "p01-star-left": {
           "effect": "entrance_fade",
           "order": 2,
           "trigger": "with-previous",
           "delay": 0.2,
-          "duration": 0.4
+          "duration": 0.45
         },
         "p01-star-right": {
           "effect": "entrance_fade",
           "order": 3,
           "trigger": "with-previous",
           "delay": 0.2,
-          "duration": 0.4
+          "duration": 0.45
         },
         "cover-date-pill": {
           "effect": "entrance_fade",
           "order": 4,
-          "delay": 0.1,
+          "delay": 0.15,
           "duration": 0.45
         }
       }
@@ -47,7 +48,7 @@
         "effect_options": {
           "morph_by": "object"
         },
-        "duration": 0.9
+        "duration": 0.85
       },
       "morph": {
         "from": "01_cover",
@@ -60,7 +61,7 @@
       },
       "groups": {
         "date-timeline": {
-          "effect": "entrance_fade",
+          "effect": "entrance_rise_up",
           "order": 1,
           "delay": 0.15,
           "duration": 0.55
@@ -73,7 +74,7 @@
         "effect_options": {
           "morph_by": "object"
         },
-        "duration": 0.9
+        "duration": 0.85
       },
       "morph": {
         "from": "02_statement",
@@ -92,6 +93,7 @@
         },
         "phases-full": {
           "effect": "entrance_zoom",
+          "effect_options": { "direction": "in_slightly" },
           "order": 2,
           "duration": 0.5
         },
@@ -102,7 +104,7 @@
         }
       }
     },
-    "04_fifteen_vs_seventeen": {
+    "04_three_nights_table": {
       "transition": {
         "effect": "morph",
         "effect_options": {
@@ -120,18 +122,19 @@
         }
       },
       "groups": {
-        "midautumn-three-nights-table": {
+        "three-nights-comparison": {
           "effect": "entrance_fade",
           "order": 1,
-          "delay": 0.1,
+          "delay": 0.15,
           "duration": 0.5
         }
       }
     },
-    "05_why_late": {
+    "05_why_late_chart": {
       "groups": {
         "decade-fullmoon-chart": {
-          "effect": "entrance_fade",
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "up" },
           "order": 1,
           "delay": 0.15,
           "duration": 0.55
@@ -143,26 +146,26 @@
         "moonrise-time-card": {
           "effect": "entrance_fade",
           "order": 1,
-          "duration": 0.4
+          "duration": 0.45
         },
         "moonrise-dir-card": {
           "effect": "entrance_fade",
           "order": 2,
           "trigger": "with-previous",
-          "delay": 0.12,
-          "duration": 0.4
+          "delay": 0.2,
+          "duration": 0.45
         },
         "moonrise-saturn-card": {
           "effect": "entrance_fade",
           "order": 3,
-          "duration": 0.4
+          "duration": 0.45
         },
         "moonrise-detail-card": {
           "effect": "entrance_fade",
           "order": 4,
           "trigger": "with-previous",
-          "delay": 0.12,
-          "duration": 0.4
+          "delay": 0.2,
+          "duration": 0.45
         }
       }
     },
@@ -171,17 +174,17 @@
         "supermoon-kicker": {
           "effect": "entrance_fade",
           "order": 1,
-          "duration": 0.4
+          "duration": 0.45
         },
         "supermoon-metrics": {
-          "effect": "entrance_fade",
+          "effect": "entrance_rise_up",
           "order": 2,
-          "duration": 0.45
+          "duration": 0.5
         },
         "supermoon-2026-dates": {
-          "effect": "entrance_fade",
+          "effect": "entrance_rise_up",
           "order": 3,
-          "duration": 0.45
+          "duration": 0.5
         }
       }
     },
@@ -190,21 +193,21 @@
         "ending-osmanthus": {
           "effect": "entrance_fade",
           "order": 1,
-          "duration": 0.65
+          "duration": 0.6
         },
         "p08-star-left": {
           "effect": "entrance_fade",
           "order": 2,
           "trigger": "with-previous",
-          "delay": 0.18,
-          "duration": 0.4
+          "delay": 0.2,
+          "duration": 0.45
         },
         "p08-star-right": {
           "effect": "entrance_fade",
           "order": 3,
           "trigger": "with-previous",
-          "delay": 0.18,
-          "duration": 0.4
+          "delay": 0.2,
+          "duration": 0.45
         }
       }
     }

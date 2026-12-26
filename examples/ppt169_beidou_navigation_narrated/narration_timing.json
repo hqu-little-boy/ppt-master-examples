@@ -1,191 +1,132 @@
 {
   "version": 1,
-  "srt_sha256": "18487afa67f7875144a3c4534f1cd27f4af57b6f2d34fa8798f945fa8870ba01",
-  "narration_padding": 0.5,
+  "srt_sha256": "28a96afa0390e5364cd259aadf34f3bf5168cc4ee4ed7c23e38943f478d1953f",
   "narration_start_floor": 0.8,
+  "narration_padding": 0.5,
   "slides": {
     "01_cover": {
       "groups": [
-        {
-          "id": "cover-title",
-          "cue": 1
-        },
-        {
-          "id": "cover-state-first",
-          "cue": 1
-        },
-        {
-          "id": "cover-state-now",
-          "cue": 4
-        }
+        { "id": "p01-kicker" },
+        { "id": "p01-title" },
+        { "id": "p01-milestones", "cue": 6 }
       ]
     },
-    "02_why_own_system": {
+    "02_why_independent": {
       "groups": [
-        {
-          "id": "definition-quote",
-          "cue": 2
-        },
-        {
-          "id": "services-triad",
-          "cue": 5
-        },
-        {
-          "id": "build-principles",
-          "cue": 8
-        }
+        { "id": "p02-header" },
+        { "id": "p02-mission", "cue": 3 },
+        { "id": "p02-pnt-triad", "cue": 5 },
+        { "id": "p02-principles", "cue": 8 }
       ]
     },
-    "03_three_steps_route": {
+    "03_three_step_strategy": {
       "groups": [
-        {
-          "id": "route-lead",
-          "cue": 2
-        },
-        {
-          "id": "timeline-axis",
-          "cue": 4
-        }
+        { "id": "p03-header" },
+        { "id": "p03-orbit-curve", "cue": 2 },
+        { "id": "p03-step1", "cue": 3 },
+        { "id": "p03-step2", "cue": 8 },
+        { "id": "p03-step3", "cue": 10 },
+        { "id": "p03-record", "cue": 12 }
       ]
     },
-    "04_three_steps_turns": {
+    "04_active_vs_passive": {
       "groups": [
-        {
-          "id": "network-record",
-          "cue": 18
-        }
+        { "id": "p04-header" },
+        { "id": "p04-active", "cue": 4 },
+        { "id": "p04-passive", "cue": 11 },
+        { "id": "p04-fusion", "cue": 15 }
       ]
     },
-    "05_three_generations": {
+    "05_passive_principle": {
       "groups": [
-        {
-          "id": "table-lead",
-          "cue": 1
-        }
+        { "id": "p05-header" },
+        { "id": "p05-earth-sats", "cue": 4 },
+        { "id": "p05-step1", "cue": 5 },
+        { "id": "p05-ranging", "cue": 7 },
+        { "id": "p05-formula", "cue": 8 },
+        { "id": "p05-step2", "cue": 9 },
+        { "id": "p05-step3", "cue": 10 }
       ]
     },
-    "06_three_orbits": {
+    "06_hybrid_constellation": {
       "groups": [
-        {
-          "id": "orbit-lead",
-          "cue": 1
-        },
-        {
-          "id": "orbit-system",
-          "cue": 2
-        },
-        {
-          "id": "orbit-spec",
-          "cue": 3
-        }
+        { "id": "p06-header" },
+        { "id": "p06-orbit-meo", "cue": 5 },
+        { "id": "p06-orbit-igso", "cue": 9 },
+        { "id": "p06-orbit-geo", "cue": 12 },
+        { "id": "p06-orbit-specs", "cue": 12 },
+        { "id": "p06-chart-header", "cue": 14 },
+        { "id": "p06-constellation-chart", "cue": 14 }
       ]
     },
-    "07_orbit_duties": {
+    "07_high_orbit_coverage": {
       "groups": [
-        {
-          "id": "duty-lead",
-          "cue": 1
-        },
-        {
-          "id": "orbit-duty",
-          "cue": 2
-        }
+        { "id": "p07-header" },
+        { "id": "p07-map-base", "cue": 3 },
+        { "id": "p07-geo-points", "cue": 4 },
+        { "id": "p07-service-zone", "cue": 7 },
+        { "id": "p07-anti-occlusion", "cue": 10 },
+        { "id": "p07-takeaways", "cue": 12 }
       ]
     },
-    "08_constellation_split": {
+    "08_inter_satellite_link": {
       "groups": [
-        {
-          "id": "split-lead",
-          "cue": 4
-        }
+        { "id": "p08-header" },
+        { "id": "p08-earth-ground", "cue": 2 },
+        { "id": "p08-isl-mesh", "cue": 5 },
+        { "id": "p08-left-note", "cue": 8 },
+        { "id": "p08-right-note", "cue": 12 }
       ]
     },
-    "09_positioning_principle": {
+    "09_public_performance": {
       "groups": [
-        {
-          "id": "principle-lead",
-          "cue": 1
-        },
-        {
-          "id": "ranging-geometry",
-          "cue": 2
-        },
-        {
-          "id": "ranging-step-1",
-          "cue": 3
-        },
-        {
-          "id": "ranging-step-2",
-          "cue": 4
-        },
-        {
-          "id": "ranging-step-3",
-          "cue": 7
-        },
-        {
-          "id": "ranging-equation",
-          "cue": 9
-        }
+        { "id": "p09-header" },
+        { "id": "p09-kpis", "cue": 5 },
+        { "id": "p09-chart-header", "cue": 9 },
+        { "id": "p09-accuracy-chart", "cue": 9 },
+        { "id": "p09-sisre-note", "cue": 10 }
       ]
     },
-    "10_accuracy": {
+    "10_short_message": {
       "groups": [
-        {
-          "id": "accuracy-readout",
-          "cue": 5
-        }
+        { "id": "p10-header" },
+        { "id": "p10-beam", "cue": 7 },
+        { "id": "p10-rsmc", "cue": 10 },
+        { "id": "p10-global", "cue": 15 }
       ]
     },
-    "11_short_message": {
+    "11_seven_services": {
       "groups": [
-        {
-          "id": "invention-quote",
-          "cue": 8
-        },
-        {
-          "id": "message-metrics",
-          "cue": 10
-        }
+        { "id": "p11-header" },
+        { "id": "p11-summary", "cue": 2 },
+        { "id": "p11-services-table", "cue": 4 }
       ]
     },
-    "12_message_capacity": {
+    "12_applications_life": {
       "groups": [
-        {
-          "id": "capacity-lead",
-          "cue": 9
-        }
+        { "id": "p12-header" },
+        { "id": "p12-sectors-a", "cue": 4 },
+        { "id": "p12-sectors-b", "cue": 5 },
+        { "id": "p12-phone-hero", "cue": 10 }
       ]
     },
-    "13_already_around_you": {
+    "13_industry_scale": {
       "groups": [
-        {
-          "id": "application-fields",
-          "cue": 2
-        },
-        {
-          "id": "phone-share",
-          "cue": 7
-        },
-        {
-          "id": "industry-value",
-          "cue": 10
-        }
+        { "id": "p13-header" },
+        { "id": "p13-total-kpi", "cue": 4 },
+        { "id": "p13-terminals", "cue": 7 },
+        { "id": "p13-chart-header", "cue": 9 },
+        { "id": "p13-industry-chart", "cue": 9 }
       ]
     },
-    "14_next_2035": {
+    "14_vision_2035": {
       "groups": [
-        {
-          "id": "closing-takeaway",
-          "cue": 1
-        },
-        {
-          "id": "timeline-2035",
-          "cue": 2
-        },
-        {
-          "id": "source-links",
-          "cue": 7
-        }
+        { "id": "p14-title" },
+        { "id": "p14-horizon-arcs", "cue": 6 },
+        { "id": "p14-ubiquitous", "cue": 8 },
+        { "id": "p14-integrated" },
+        { "id": "p14-intelligent", "cue": 9 },
+        { "id": "p14-closing-line", "cue": 10 }
       ]
     }
   }

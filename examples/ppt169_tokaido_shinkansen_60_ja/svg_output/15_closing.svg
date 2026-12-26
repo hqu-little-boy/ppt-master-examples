@@ -1,54 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="ending" font-family="'Segoe UI', 'Yu Gothic', sans-serif">
-  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F3ECDD"/>
-  <g id="closing-kicker" data-pptx-bounds="64 40 600 32">
-    <text x="64" y="64" font-size="22" font-weight="bold" fill="#C8442C">まとめ</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="ja-JP" data-pptx-page-role="ending" font-family="Arial, Meiryo">
+  <defs>
+    <linearGradient x1="0" y1="0.5" x2="1" y2="0.5" id="gradient-1">
+      <stop offset="0%" stop-color="#12203A" stop-opacity="0.74" />
+      <stop offset="16%" stop-color="#12203A" stop-opacity="0.666" />
+      <stop offset="34%" stop-color="#12203A" stop-opacity="0.5328" />
+      <stop offset="52%" stop-color="#12203A" stop-opacity="0.3552" />
+      <stop offset="70%" stop-color="#12203A" stop-opacity="0.185" />
+      <stop offset="86%" stop-color="#12203A" stop-opacity="0.0592" />
+      <stop offset="100%" stop-color="#12203A" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="#12203A" />
+  <image href="../images/rails_dusk_duotone.jpg" x="0" y="0" width="1280" height="720" preserveAspectRatio="xMidYMid slice" id="background-1" data-pptx-role="background" />
+  <g id="s15-backdrop-wash" data-pptx-role="background" data-pptx-bounds="0 0 1280 720">
+    <rect x="0" y="0" width="1280" height="720" fill="#12203A" stroke="none" fill-opacity="0.64" />
   </g>
-  <g id="closing-title" data-pptx-bounds="64 78 1152 126">
-    <text x="64" y="124" font-family="'Times New Roman', 'Yu Mincho', serif" font-size="48" font-weight="bold" fill="#1F3F74">速さ・本数・正確さ・安全を、<tspan x="64" dy="62">同時に積み上げた60年。</tspan></text>
+  <rect x="0" y="0" width="1280" height="720" id="scrim-1" data-pptx-role="decoration" fill="url(#gradient-1)" />
+  <g id="s15-emblem" data-pptx-bounds="63 57 448.52 66">
+    <circle cx="96" cy="90" r="24" fill="#BE452A" stroke="none" />
+    <circle cx="96" cy="90" r="32" fill="none" stroke="#D49B3B" stroke-width="2" />
+    <text x="144" y="91.3" font-size="18" text-anchor="start" letter-spacing="2" font-weight="bold" font-style="normal" fill="#D49B3B">1964 — 2024 — NEXT 60 YEARS</text>
   </g>
-  <g id="closing-next" data-pptx-bounds="64 212 1152 50">
-    <text x="64" y="248" font-family="'Times New Roman', 'Yu Mincho', serif" font-size="34" font-weight="bold" fill="#C8442C">次の60年は、大動脈を二重にして守る。</text>
+  <g id="s15-headline" data-pptx-bounds="72 148 851.44 96.4" font-style="normal" text-anchor="start">
+    <text x="72" y="188.8" font-size="48" font-weight="bold" fill="#FBF7EE">60年の信頼を、次の60年の大動脈へ</text>
+    <text x="72" y="236.7" font-size="22" font-family="Arial, Yu Mincho" font-weight="normal" fill="#D3DCE9">速さ・本数・定時性・安全を同時に磨き続けた半世紀の軌跡と、未来への責任。</text>
   </g>
-  <g id="recap-rail" data-pptx-bounds="40 276 1200 124">
-    <rect x="40" y="290" width="1200" height="12" fill="#1F3F74"/>
-    <line x1="40" y1="310" x2="1240" y2="310" stroke="#1F3F74" stroke-width="2"/>
-    <g fill="#F3ECDD" stroke="#1F3F74" stroke-width="4">
-      <circle cx="200" cy="296" r="14"/>
-      <circle cx="480" cy="296" r="14"/>
-      <circle cx="760" cy="296" r="14"/>
-      <circle cx="1040" cy="296" r="14" stroke="#C8442C"/>
-    </g>
-    <g font-size="32" font-weight="bold" fill="#1F3F74" text-anchor="middle">
-      <text x="200" y="356">2時間21分</text>
-      <text x="480" y="356">395本/日</text>
-      <text x="760" y="356">1.0分</text>
-      <text x="1040" y="356" fill="#C8442C">ゼロ</text>
-    </g>
-    <g font-size="22" fill="#5E5A52" text-anchor="middle">
-      <text x="200" y="388">速さ(東京〜新大阪)</text>
-      <text x="480" y="388">本数(2025年度)</text>
-      <text x="760" y="388">平均遅延(2025年度)</text>
-      <text x="1040" y="388">乗車中の死傷事故</text>
-    </g>
+  <g id="s15-anchor-1" data-pptx-bounds="70.25 292.25 361.5 155.99">
+    <line x1="72" y1="294" x2="430" y2="294" fill="none" stroke="#D49B3B" stroke-width="3.5" stroke-opacity="1" />
+    <text x="72" y="342.9" font-size="34" text-anchor="start" font-weight="bold" font-style="normal" fill="#FBF7EE">2時間21分</text>
+    <text x="72" y="382.15" font-size="19" text-anchor="start" font-weight="bold" font-style="normal" fill="#D49B3B">進化し続けた速さと技術</text>
+    <text x="72" y="415.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#D3DCE9" data-pptx-reflow-width="358">0系からN700Sまで7世代の革新で最高<tspan x="72" dy="26.64" data-paragraph-join-space="0">285km/h・大幅省エネを達成。</tspan></text>
   </g>
-  <g id="sources" data-pptx-bounds="64 416 1152 190" font-size="16" fill="#22262E">
-    <text x="64" y="440" font-size="22" font-weight="bold" fill="#1F3F74">主要出典(クリックで開きます)</text>
-    <text x="64" y="474"><a href="https://company.jr-central.co.jp/ir/factsheets/_pdf/factsheets2026-02-01.pdf"><tspan fill="#1F3F74" text-decoration="underline">JR東海 ファクトシート2026「東海道新幹線」</tspan></a></text>
-    <text x="64" y="502"><a href="https://company.jr-central.co.jp/ir/factsheets/_pdf/factsheets2026-03.pdf"><tspan fill="#1F3F74" text-decoration="underline">JR東海 ファクトシート2026「地震対策」</tspan></a></text>
-    <text x="64" y="530"><a href="https://company.jr-central.co.jp/ir/factsheets/_pdf/factsheets2026-07.pdf"><tspan fill="#1F3F74" text-decoration="underline">JR東海 ファクトシート2026「超電導リニアによる中央新幹線計画」</tspan></a></text>
-    <text x="64" y="558"><a href="https://saiyo.jr-central.co.jp/company/business/shinkansen.html"><tspan fill="#1F3F74" text-decoration="underline">JR東海 採用サイト「新幹線鉄道事業」</tspan></a></text>
-    <text x="64" y="586"><a href="https://railway.jr-central.co.jp/train/shinkansen/n700s/"><tspan fill="#1F3F74" text-decoration="underline">JR東海「N700S 車両のご案内」</tspan></a></text>
-    <text x="628" y="474"><a href="https://jr-central.co.jp/news/release/_pdf/000043174.pdf"><tspan fill="#1F3F74" text-decoration="underline">JR東海 ニュースリリース「開業60周年にあたって」(2024年)</tspan></a></text>
-    <text x="628" y="502"><a href="https://jr-central.co.jp/news/release/_pdf/000035513.pdf"><tspan fill="#1F3F74" text-decoration="underline">JR東海 ニュースリリース「地震検知の早期化について」(2017年)</tspan></a></text>
-    <text x="628" y="530"><a href="https://jr-central.co.jp/news/release/_pdf/000014824.pdf"><tspan fill="#1F3F74" text-decoration="underline">JR東海 ニュースリリース「地震防災システムの機能強化」(2012年)</tspan></a></text>
-    <text x="628" y="558"><a href="https://www.jstage.jst.go.jp/article/jsmemag/120/1179/120_10/_pdf/-char/ja"><tspan fill="#1F3F74" text-decoration="underline">上野雅之「東海道新幹線車両技術の変遷」日本機械学会誌 120巻(2017年)</tspan></a></text>
+  <g id="s15-anchor-2" data-pptx-bounds="459.25 292.25 361.5 155.99">
+    <line x1="461" y1="294" x2="819" y2="294" fill="none" stroke="#BE452A" stroke-width="3.5" stroke-opacity="1" />
+    <text x="461" y="342.9" font-size="34" text-anchor="start" font-weight="bold" font-style="normal" fill="#FBF7EE">1.0分・事故ゼロ</text>
+    <text x="461" y="382.15" font-size="19" text-anchor="start" font-weight="bold" font-style="normal" fill="#D49B3B">守り抜いた定時性と安全</text>
+    <text x="461" y="415.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#D3DCE9" data-pptx-reflow-width="358">1日395本・累計約72億人を支えた多層<tspan x="461" dy="26.64" data-paragraph-join-space="0">地震防災「テラス」と耐震化。</tspan></text>
   </g>
-  <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 620 1152 50">
-    <text x="64" y="640" font-size="16" fill="#5E5A52">結論とまとめの四つの切り口は当資料による整理。数値は各出典の記載年度・時点のもの。<tspan x="64" dy="22">AI生成の図はすべてイメージで、特定の車両・場所を再現したものではありません。</tspan></text>
-    <text x="1216" y="662" font-size="16" fill="#5E5A52" text-anchor="end">15</text>
+  <g id="s15-anchor-3" data-pptx-bounds="848.25 292.25 361.5 155.99">
+    <line x1="850" y1="294" x2="1208" y2="294" fill="none" stroke="#D49B3B" stroke-width="3.5" stroke-opacity="1" />
+    <text x="850" y="342.9" font-size="34" text-anchor="start" font-weight="bold" font-style="normal" fill="#FBF7EE">大動脈の二重系化</text>
+    <text x="850" y="382.15" font-size="19" text-anchor="start" font-weight="bold" font-style="normal" fill="#D49B3B">次の60年への備え</text>
+    <text x="850" y="415.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#D3DCE9" data-pptx-reflow-width="358">大規模改修を続けつつ、500km/h中央新<tspan x="850" dy="26.64" data-paragraph-join-space="0">幹線で災害・老朽化リスクに備える。</tspan></text>
   </g>
-  <g id="rail-band" data-pptx-role="decoration" data-pptx-bounds="0 680 1280 28">
-    <rect x="0" y="684" width="1280" height="12" fill="#1F3F74"/>
-    <line x1="0" y1="704" x2="1280" y2="704" stroke="#1F3F74" stroke-width="2"/>
+  <g id="s15-thanks" data-pptx-bounds="71.3 513.3 1137.4 118.6">
+    <line x1="72" y1="514" x2="1208" y2="514" fill="none" stroke="#3D5680" stroke-width="1.4" stroke-opacity="1" />
+    <text x="72" y="565.5" font-size="30" text-anchor="start" font-weight="bold" font-style="normal" fill="#D49B3B">ご清聴ありがとうございました</text>
+    <text x="72" y="600.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#D3DCE9" data-pptx-reflow-width="680">本日の数値はすべてJR東海公式一次資料および日本機械学会誌に基づいていま<tspan x="72" dy="25.5" data-paragraph-join-space="0">す。</tspan></text>
+    <text x="1208" y="576.7" font-size="22" font-family="Arial, Yu Mincho" text-anchor="end" font-weight="bold" font-style="normal" fill="#FBF7EE">東海道新幹線 60年</text>
+  </g>
+  <g id="slide-footer-15" data-pptx-role="footer" data-pptx-bounds="63.4 669.4 1153.2 25.2">
+    <line x1="64" y1="670" x2="1216" y2="670" fill="none" stroke="#3E547A" stroke-width="1.2" stroke-opacity="1" />
+    <text x="64" y="690.05" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#D3DCE9">主要出典：JR東海 ファクトシート2026／JR東海 ニュースリリース（2012・2017・2024年）／JR東海 採用サイト／日本機械学会誌（2017）</text>
+    <text x="1216" y="690.05" font-size="13" text-anchor="end" font-weight="bold" font-style="normal" fill="#D49B3B">15 / 15</text>
   </g>
 </svg>
