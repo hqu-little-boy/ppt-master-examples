@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="cover" font-family="Arial, Hiragino Sans GB">
+  <defs>
+    <clipPath id="clip-1" clipPathUnits="userSpaceOnUse">
+      <path d="M 530.5647 518.3998 L 687.36094 719.9998 L 373.75843 719.9998 Z" />
+    </clipPath>
+    <clipPath id="clip-2" clipPathUnits="userSpaceOnUse">
+      <path d="M 0.49999388 0.00000801 L 0.93768154 1 L 0.06232372 1 Z" />
+    </clipPath>
+    <clipPath id="clip-3" clipPathUnits="userSpaceOnUse">
+      <path d="M 0.660403 0.1260295 L 1 0.46970891 L 1 0.79437838 L -0.000006 0.79437838 Z" />
+    </clipPath>
+    <linearGradient x1="0" y1="0.5" x2="1" y2="0.5" id="gradient-1">
+      <stop offset="0%" stop-color="#16181B" stop-opacity="0.68" />
+      <stop offset="16%" stop-color="#16181B" stop-opacity="0.612" />
+      <stop offset="34%" stop-color="#16181B" stop-opacity="0.4896" />
+      <stop offset="52%" stop-color="#16181B" stop-opacity="0.3264" />
+      <stop offset="70%" stop-color="#16181B" stop-opacity="0.17" />
+      <stop offset="86%" stop-color="#16181B" stop-opacity="0.0544" />
+      <stop offset="100%" stop-color="#16181B" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="#16181B" />
+  <image href="../images/bg_obsidian_slate.jpg" x="0" y="0" width="1280" height="720" preserveAspectRatio="xMidYMid slice" id="background-1" data-pptx-role="background" />
+  <g id="p01-folio" data-pptx-role="header" data-pptx-bounds="56 28 1168 28">
+    <text x="56" y="38.775" font-size="11.5" text-anchor="start" letter-spacing="1.8" font-weight="normal" font-style="normal" fill="#BFC4C7">PRITZKER 2026 · MONOGRAPH</text>
+    <text x="1224" y="38.775" font-size="11.5" text-anchor="end" font-weight="normal" font-style="normal" fill="#BFC4C7">8座新作 · 4大洲</text>
+    <line x1="56" y1="52" x2="1224" y2="52" fill="none" stroke="#3A3D42" stroke-width="0.8" stroke-opacity="1" />
+  </g>
+  <g id="p01-hero-peaks" data-pptx-bounds="373.76 181.44 906.24 538.56">
+    <image href="../images/640_22.jpg" x="373.76" y="518.4" width="313.6" height="201.6" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-1)" />
+    <svg x="476.16" y="383.04" width="524.8" height="336.96" viewBox="0.06232633 0 0.87534733 1" preserveAspectRatio="none" overflow="hidden" data-pptx-crop="1">
+      <image href="../images/640_20.jpg" x="0" y="0" width="1" height="1" preserveAspectRatio="none" clip-path="url(#clip-2)" />
+    </svg>
+    <svg x="643.84" y="181.44" width="636.16" height="538.56" viewBox="0 0.12602616 1 0.66835222" preserveAspectRatio="none" overflow="hidden" data-pptx-crop="1">
+      <image href="../images/640_11.jpg" x="0" y="0" width="1" height="1" preserveAspectRatio="none" clip-path="url(#clip-3)" />
+    </svg>
+  </g>
+  <rect x="0" y="0" width="680" height="520" id="scrim-1" data-pptx-role="decoration" fill="url(#gradient-1)" />
+  <g id="p01-title-block" data-pptx-bounds="56 78 560 340">
+    <text x="56" y="148" font-size="80" font-family="Georgia, Songti SC" text-anchor="start" font-weight="bold" font-style="normal" fill="#D97B58">2026</text>
+    <line x1="56" y1="178" x2="148" y2="178" fill="none" stroke="#D97B58" stroke-width="2.5" stroke-opacity="1" />
+    <text x="56" y="242.2" font-size="52" font-family="Georgia, Songti SC" text-anchor="start" font-weight="bold" font-style="normal" fill="#F5F2EC">普利兹克奖大师季</text>
+    <text x="56" y="295.8" font-size="28" text-anchor="start" font-weight="normal" font-style="normal" fill="#EDE7DC">8座新作，8种深耕</text>
+    <text x="56" y="342.15" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#D4CEC3">从江南水乡到沙漠腹地<tspan x="56" dy="28.5" data-paragraph-soft-break="0" data-paragraph-line-break="1">读懂顶级建筑师的思考与坚守</tspan></text>
+  </g>
+  <g id="p01-meta" data-pptx-role="footer" data-pptx-bounds="56 558 290 120">
+    <line x1="56" y1="560" x2="290" y2="560" fill="none" stroke="#3A3D42" stroke-width="0.8" stroke-opacity="1" />
+    <text x="56" y="591.9" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#EDE7DC">1989–2023 得主同频汇流</text>
+    <text x="56" y="620.2" font-size="12" text-anchor="start" font-weight="normal" font-style="normal" fill="#BFC4C7">孙琬童 / 凤凰空间</text>
+    <text x="56" y="645.35" font-size="11" text-anchor="start" font-weight="normal" font-style="normal" fill="#A0A4A8">图源：Archdaily · Gehry · Foster</text>
+  </g>
+</svg>

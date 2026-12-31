@@ -1,67 +1,68 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Calibri, Microsoft YaHei">
-  <defs>
-    <linearGradient id="ando-cap-scrim" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#121417" stop-opacity="0"/>
-      <stop offset="100%" stop-color="#121417" stop-opacity="0.72"/>
-    </linearGradient>
-    <clipPath id="clip-ando-aerial">
-      <rect x="464" y="392" width="366" height="238"/>
-    </clipPath>
-    <clipPath id="clip-ando-water">
-      <rect x="854" y="392" width="370" height="238"/>
-    </clipPath>
-  </defs>
+  <rect id="bg-solid" x="0" y="0" width="1280" height="720" fill="#F5F2EC"/>
+  <image id="bg-texture" data-pptx-role="background" href="../images/ground_light.jpg" x="0" y="0" width="1280" height="720" preserveAspectRatio="xMidYMid slice"/>
 
-  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F5F2EC"/>
-
-  <!-- Left full-height fair-faced concrete monolith bleed -->
-  <g id="ando-monolith" data-pptx-bounds="0 0 416 720">
-    <image href="../images/640_1.jpg" x="0" y="0" width="416" height="720" preserveAspectRatio="xMidYMid slice"/>
-    <rect x="0" y="616" width="416" height="104" fill="url(#ando-cap-scrim)"/>
-    <text x="28" y="688" font-size="15" fill="#EAE6DE">清水混凝土内部光影 · 图源：H+美术馆</text>
+  <!-- Left Full-Height Architectural Hero Bleed (Ando Concrete Interior) -->
+  <g id="ando-hero-concrete" data-pptx-bounds="0 0 468 720">
+    <image href="../images/640_1.jpg" x="0" y="0" width="468" height="720" preserveAspectRatio="xMidYMid slice"/>
+    <rect x="0" y="666" width="468" height="54" fill="#151618" fill-opacity="0.68"/>
+    <text x="24" y="699" font-size="15" fill="#F4F1EA">清水混凝土光影内部 · 图源：H+美术馆</text>
   </g>
 
-  <!-- Right editorial header -->
-  <g id="ando-header" data-pptx-bounds="464 38 760 124">
-    <text x="464" y="56" font-family="Consolas, Microsoft YaHei" font-size="15" font-weight="bold" fill="#2A5C6B" letter-spacing="0.8">01 / 08 · PRITZKER 1995 · 苏州姑苏区上塘河畔 · 2026年1月开馆</text>
-    <text x="464" y="104" font-family="Cambria, Microsoft YaHei" font-size="34" font-weight="bold" fill="#181A1D">安藤忠雄 · 苏州H+美术馆</text>
-    <text x="464" y="140" font-family="Cambria, Microsoft YaHei" font-size="21" fill="#9E4528">在江南园林里写一首混凝土诗</text>
+  <!-- Top-Right Header & Return Link -->
+  <g id="ando-header" data-pptx-bounds="512 34 708 118">
+    <text x="514" y="50" font-family="Consolas, Microsoft YaHei" font-size="15" fill="#8C4719" letter-spacing="0.8">NO.01 · 1995 PRITZKER · SUZHOU · 2026.01</text>
+    <text x="514" y="96" font-family="Cambria, Microsoft YaHei" font-size="33" font-weight="bold" fill="#1B1C1E">安藤忠雄：苏州 H+美术馆</text>
+    <text x="514" y="134" font-family="Cambria, Microsoft YaHei" font-size="20" fill="#224457">在江南园林里写一首混凝土诗</text>
   </g>
 
-  <line id="ando-rule-h" data-pptx-role="decoration" x1="464" y1="162" x2="1224" y2="162" stroke="#CFC8BC" stroke-width="1"/>
-  <line id="ando-rule-v" data-pptx-role="decoration" x1="842" y1="180" x2="842" y2="298" stroke="#CFC8BC" stroke-width="1"/>
+  <a href="#slide-2">
+    <g id="nav-back-04" data-pptx-bounds="1104 32 116 28" data-pptx-role="footer">
+      <text x="1220" y="50" text-anchor="end" font-size="14" fill="#4A4741">← 全球坐标</text>
+    </g>
+  </a>
 
-  <!-- Open two-column architectural insights (18px crisp body, zero boxes!) -->
-  <g id="ando-essay-left" data-pptx-bounds="464 178 360 128">
-    <text x="464" y="202" font-size="19" font-weight="bold" fill="#181A1D">立体园林 · 回游性</text>
-    <text x="464" y="234" font-size="18" fill="#2C2E33">不流于传统形式，将园林“有限空间造
-      <tspan x="464" dy="27">深度”“视线与步行体验”转化为现代</tspan>
-      <tspan x="464" dy="27">空间构建方式，深度呼应江南意境。</tspan></text>
+  <line id="ando-rule" data-pptx-role="decoration" x1="514" y1="150" x2="1220" y2="150" stroke="#CFC7B9" stroke-width="1"/>
+  <line id="ando-accent" data-pptx-role="decoration" x1="514" y1="150" x2="606" y2="150" stroke="#8C4719" stroke-width="2.5"/>
+
+  <!-- Editorial Thesis + Architectural Ink-Gouache Spot Illustration -->
+  <g id="ando-thesis" data-pptx-bounds="514 162 516 126">
+    <text x="514" y="190" font-size="19" fill="#1B1C1E">2026年1月落成于苏州上塘河畔，以纯粹几何<tspan x="514" dy="29">与清水混凝土留白营造静谧空间；以「立体园</tspan><tspan x="514" dy="29">林—回游性」将江南园林转译为当代建造。</tspan></text>
   </g>
 
-  <g id="ando-essay-right" data-pptx-bounds="864 178 364 128">
-    <text x="864" y="202" font-size="19" font-weight="bold" fill="#181A1D">清水混凝土 × 天空与水</text>
-    <text x="864" y="234" font-size="18" fill="#2C2E33">摒弃繁复装饰，以纯粹几何与屋顶水镜
-      <tspan x="864" dy="27">收束穿城入馆的空间叙事，实现东方</tspan>
-      <tspan x="864" dy="27">美学与西方现代主义的深度对话。</tspan></text>
+  <g id="ando-motif-vignette" data-pptx-bounds="1038 156 182 134">
+    <image href="../images/motif_water_light.png" x="1038" y="156" width="182" height="134" preserveAspectRatio="xMidYMid meet"/>
   </g>
 
-  <!-- Architectural pull-quote -->
-  <g id="ando-quote" data-pptx-bounds="464 318 760 48">
-    <rect x="464" y="322" width="3.5" height="36" fill="#9E4528"/>
-    <text x="480" y="347" font-family="Cambria, Microsoft YaHei" font-size="19" fill="#181A1D">“从混凝土的冷峻到光线的温柔——让建筑归于自然，让艺术治愈人心。”</text>
+  <!-- Three Open Architectural Principles (Hairline columns, zero boxes, 17-18px legible body) -->
+  <g id="ando-principles" data-pptx-bounds="514 298 706 86">
+    <text x="514" y="320" font-size="18" font-weight="bold" fill="#8C4719">01 有限空间造深度</text>
+    <text x="514" y="350" font-size="17" fill="#4A4741">几何转折延伸古城纵深</text>
+
+    <line x1="742" y1="306" x2="742" y2="368" stroke="#CFC7B9" stroke-width="1"/>
+
+    <text x="760" y="320" font-size="18" font-weight="bold" fill="#8C4719">02 视线与步行回游</text>
+    <text x="760" y="350" font-size="17" fill="#4A4741">穿城入馆的漫步空间叙事</text>
+
+    <line x1="988" y1="306" x2="988" y2="368" stroke="#CFC7B9" stroke-width="1"/>
+
+    <text x="1006" y="320" font-size="18" font-weight="bold" fill="#8C4719">03 水与光传递时间</text>
+    <text x="1006" y="350" font-size="17" fill="#4A4741">屋顶水面直面天空与自然</text>
   </g>
 
-  <!-- Lower exhibition diptych -->
-  <g id="ando-plate-aerial" data-pptx-bounds="464 392 366 276">
-    <image href="../images/640.jpg" x="464" y="392" width="366" height="238" clip-path="url(#clip-ando-aerial)" preserveAspectRatio="xMidYMid slice"/>
-    <text x="464" y="654" font-size="15" fill="#5A5853">临河而立的几何体量与古城 · H+美术馆</text>
+  <!-- Lower Diptych: Canal Aerial (Morph Continuity Partner from P03) + Rooftop Water Mirror -->
+  <g id="act1-panorama" data-pptx-bounds="514 390 340 272">
+    <image href="../images/640.jpg" x="514" y="390" width="340" height="236" preserveAspectRatio="xMidYMid slice"/>
+    <text x="514" y="652" font-size="15" fill="#4A4741">临河而立的美术馆（图源：H+美术馆）</text>
   </g>
 
-  <g id="ando-plate-water" data-pptx-bounds="854 392 370 276">
-    <image href="../images/640_2.jpg" x="854" y="392" width="370" height="238" clip-path="url(#clip-ando-water)" preserveAspectRatio="xMidYMid slice"/>
-    <text x="854" y="654" font-size="15" fill="#5A5853">屋顶水主题空间与青苹果 · H+美术馆</text>
+  <g id="ando-rooftop-water" data-pptx-bounds="880 390 340 272">
+    <image href="../images/640_2.jpg" x="880" y="390" width="340" height="236" preserveAspectRatio="xMidYMid slice"/>
+    <text x="880" y="652" font-size="15" fill="#4A4741">屋顶水面空间（图源：H+美术馆）</text>
   </g>
 
-  <text id="page-num" data-pptx-role="page-number" x="1224" y="700" font-family="Consolas, Microsoft YaHei" font-size="15" fill="#5A5853" text-anchor="end">04 / 15</text>
+  <!-- Bottom Editorial Quote & Page Number -->
+  <line id="ando-foot-rule" data-pptx-role="decoration" x1="514" y1="676" x2="1220" y2="676" stroke="#CFC7B9" stroke-width="1"/>
+  <text id="ando-quote" data-pptx-role="footer" x="514" y="700" font-family="Cambria, Microsoft YaHei" font-size="14" fill="#4A4741">「让建筑归于自然，让艺术治愈人心」——东方园林意境与现代主义的对话</text>
+  <text id="page-num" data-pptx-role="page-number" x="1220" y="700" text-anchor="end" font-family="Consolas, Microsoft YaHei" font-size="14" fill="#4A4741">04</text>
 </svg>
