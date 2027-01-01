@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updated": "2026-12-31",
+  "updated": "2026-12-31T10:36:00Z",
   "stats": {
-    "examples": 58,
-    "pages": 865,
+    "examples": 72,
+    "pages": 964,
     "templates": 58
   },
   "benchmarks": {
@@ -52,6 +52,1421 @@
     }
   },
   "projects": [
+    {
+      "id": "ppt169_tea_exhibition_master",
+      "title": "一叶六境 · 中国六大茶类主题文化特展（16:9 主旨母版）",
+      "description": "《一叶六境：中国六大茶类主题文化特展暨科普巡讲》16:9 主旨演讲母版（12 页，PPT Master v8.4.1+ Quick Mode）。以统一 19 项共享物料包与 GB/T 30766-2014 权威标准为基底，融合宋韵宣纸/深墨 AI 底图、6 枚透明工笔水彩切片、4:3 完整不裁切双线册页茶图、原生 Excel 水温图表与原生 PowerPoint 速查表，并由此衍生出横跨会前预热、展厅现场、会后留存共 13 种原生格式（75 页）的完整活动交付矩阵。",
+      "icon": "🍵",
+      "color": "#356143",
+      "style": "culture",
+      "styleName": "Song Editorial Keynote",
+      "desc": "The 16:9 flagship opening keynote (12 slides) for the 'One Leaf · Six Worlds' Chinese Six Tea Classes Exhibition & Lecture Campaign (PPT Master v8.4.1+ Quick Mode). Built on GB/T 30766-2014 and a curated 19-asset shared kit (2 AI parchment/stone grounds, 6 transparent Song watercolor slices, exact 4:3 zero-crop studio tea photography, native Excel brewing chart, and native PowerPoint master table), anchoring a 13-format / 75-page real-world multi-channel showcase.",
+      "tags": [
+        "Culture",
+        "Chinese",
+        "1+12 Multi-Format",
+        "Native Charts",
+        "Native Tables",
+        "AI Grounds",
+        "Spot Illustrations"
+      ],
+      "purposes": [
+        "formats"
+      ],
+      "isNew": true,
+      "campaign": "tea_exhibition_2026",
+      "campaignMeta": {
+        "act": 0,
+        "actOrder": 0,
+        "format": "ppt169",
+        "dim": "1280×720",
+        "ratio": "16:9",
+        "titleShortZh": "16:9 主旨母版",
+        "titleShortEn": "16:9 Master Deck",
+        "prodLabelZh": "演示母版 · 含讲稿/动效/原生图表与表格",
+        "prodLabelEn": "Master Slides · Notes + Motion + Native Chart/Table",
+        "roleZh": "开幕主旨演讲母版 · 确立全套宋韵视觉 DNA、4:3 不裁切茶图谱与科学冲泡基准",
+        "roleEn": "Opening keynote master establishing the Song-editorial identity, 4:3 zero-crop photography, and science baseline",
+        "whyNotStretchZh": "作为整场特展的定调母版，16:9 横幅承载完整叙事弧线、演讲稿与 Morph 转场，后续 12 种媒介均由此重构而非拉伸。",
+        "whyNotStretchEn": "The narrative anchor carrying speaker notes, Morph transitions, and native data—adapted rather than stretched across 12 downstream channels.",
+        "cliCommand": "python3 skills/ppt-master/scripts/project_manager.py init ppt169_tea_exhibition_master --quick-generate --format ppt169",
+        "hiddenInAll": false
+      },
+      "folder": "ppt169_tea_exhibition_master/svg_final",
+      "generatedAt": "2026-12-31",
+      "updatedAt": "2026-12-31T05:00:00Z",
+      "cover": "01_cover.svg",
+      "pptx": "examples/ppt169_tea_exhibition_master/exports/ppt169_tea_exhibition_master.pptx",
+      "sourceLinks": [
+        {
+          "url": "examples/ppt169_tea_exhibition_master/sources/prompt.txt",
+          "label": "Prompt & CLI",
+          "labelZh": "提示词与 CLI 命令",
+          "title": "Prompt & CLI command for this format",
+          "titleZh": "本尺寸提示词与复现命令"
+        },
+        {
+          "url": "examples/tea_campaign_shared/source.md",
+          "label": "Shared Brief (source.md)",
+          "labelZh": "共享权威资料 (source.md)",
+          "title": "Shared authoritative brief",
+          "titleZh": "13 套共享的权威事实底稿"
+        },
+        {
+          "url": "examples/tea_campaign_shared/ASSET_CATALOG.md",
+          "label": "19-Asset Kit",
+          "labelZh": "19 项共享物料清单",
+          "title": "Curated 19-asset visual kit",
+          "titleZh": "19 项共享摄影/底图/插画物料清单"
+        },
+        {
+          "url": "examples/tea_campaign_shared/RESIZE_PLAYBOOK.md",
+          "label": "Resize Playbook",
+          "labelZh": "跨尺寸变形手册",
+          "title": "Multi-format adaptation playbook",
+          "titleZh": "跨媒介尺寸重构指南"
+        }
+      ],
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "一叶六境",
+          "desc": "中国六大茶类主题文化特展 · 科普演讲主视觉 · 依据国家标准 GB/T 30766-2014《茶叶分类》"
+        },
+        {
+          "file": "02_origin_taxonomy.svg",
+          "title": "一叶同源：",
+          "desc": "01 / 分类源起 · GB/T 30766-2014 · 工艺与发酵分化六大茶类"
+        },
+        {
+          "file": "03_fermentation_spectrum.svg",
+          "title": "发酵轴线：从不发酵到后发酵的六阶演进",
+          "desc": "02 / 发酵光谱与六境总览 · GB/T 30766-2014 · 宋式工笔水彩图示"
+        },
+        {
+          "file": "04_section_craft.svg",
+          "title": "工艺分水岭",
+          "desc": "CHAPTER 01 · 核心工艺与六类品鉴 · 六道决定性工序，改写同一片鲜叶"
+        },
+        {
+          "file": "05_craft_pathways.svg",
+          "title": "六大茶类核心制法路径：一步之差，风味迥异",
+          "desc": "03 / 核心工艺流程对照 · 关键转折点标色高亮 · 实色箭头标示决定性工艺节点"
+        },
+        {
+          "file": "06_fresh_three_teas.svg",
+          "title": "清韵三境：绿茶 · 白茶 · 黄茶",
+          "desc": "04 / 品鉴图谱（上）· 不发酵至轻发酵 · 宋韵册页画框 · 汤色与叶形全景实拍"
+        },
+        {
+          "file": "07_rich_three_teas.svg",
+          "title": "醇厚三境：青茶 · 红茶 · 黑茶",
+          "desc": "05 / 品鉴图谱（下）· 半发酵至微生物后发酵 · 宋韵册页画框 · 汤色与叶形全景实拍"
+        },
+        {
+          "file": "08_section_brewing.svg",
+          "title": "水火既济",
+          "desc": "CHAPTER 02 · 科学冲泡与日常品饮 · 科学冲泡的温度与时间密码"
+        },
+        {
+          "file": "09_brewing_data.svg",
+          "title": "常规冲泡水温区间与盖碗工夫首泡节奏",
+          "desc": "06 / 科学冲泡量化对照 · 水温与出汤节奏 · 依据大杯与盖碗通行参数汇编"
+        },
+        {
+          "file": "10_panorama_table.svg",
+          "title": "中国六大茶类工艺、代表名茶与冲泡速查总表",
+          "desc": "07 / 全景参数总览 · 工艺、名茶与冲泡速查 · 一表汇总六境关键参数 · 供展陈与手册复用"
+        },
+        {
+          "file": "11_selection_guide.svg",
+          "title": "顺时适口：按季节体感与风味光谱选对一杯茶",
+          "desc": "08 / 一图选茶与日常品饮建议 · 从春夏清润到秋冬暖胃的风味坐标"
+        },
+        {
+          "file": "12_closing.svg",
+          "title": "幻化出六种截然不同的东方风味。",
+          "desc": "EPILOGUE · 一叶六境 · 中国六大茶类特展结语 · 一片相同的茶树鲜叶，在温度、时间与微生物的精妙调控下，"
+        }
+      ]
+    },
+    {
+      "id": "invitation_tea_exhibition_vip",
+      "title": "一叶六境特展 · 5×7 贵宾开幕邀请函（正反双面）",
+      "description": "特展 5×7 in（1050×1470）正反双面贵宾邀请函。承接母版深墨茶石与暖白宣纸双基调，正面以中轴对称宋刻双框呈现六杯茶汤主视觉与开幕邀约，背面精炼雅集三段流程、09:30–17:00 观展时间与二层宋韵茶席雅间导览，纯静态交付。",
+      "icon": "✉️",
+      "color": "#7E5225",
+      "style": "culture",
+      "styleName": "5×7 Ceremonial Invitation",
+      "desc": "Double-sided 5×7 in (1050×1470) VIP exhibition invitation card inheriting the master dark-stone & warm-parchment Song double-border identity, with centered ceremonial typography on front and curated gallery flow & 09:30–17:00 schedule on back (pure static export).",
+      "tags": [
+        "Culture",
+        "Chinese",
+        "Invitation",
+        "Print",
+        "Static"
+      ],
+      "purposes": [
+        "formats"
+      ],
+      "isNew": true,
+      "campaign": "tea_exhibition_2026",
+      "campaignMeta": {
+        "act": 1,
+        "actOrder": 1,
+        "format": "invitation",
+        "dim": "1050×1470",
+        "ratio": "5:7",
+        "titleShortZh": "5×7 贵宾邀请函",
+        "titleShortEn": "5×7 VIP Invitation",
+        "prodLabelZh": "静态印刷礼仪卡 · 无讲稿/无动效",
+        "prodLabelEn": "Static Print Card · Notes/Motion OFF",
+        "roleZh": "向特邀嘉宾与策展顾问发出的开幕茶席电子/纸质双面请柬（09:30–17:00）",
+        "roleEn": "Double-sided VIP opening invitation card with exhibition hours (09:30–17:00) and gongfu tea schedule",
+        "whyNotStretchZh": "16:9 演示页信息过多且横幅失礼；请柬重构为 5×7 竖向宋刻双框中轴礼仪版式，留足 45px 裁切白边并去讲稿动效。",
+        "whyNotStretchEn": "16:9 slides break print etiquette; rebuilt as a centered 5×7 ceremonial Song double-border card with print trim margins and static delivery.",
+        "cliCommand": "python3 skills/ppt-master/scripts/project_manager.py init invitation_tea_exhibition_vip --quick-generate --format invitation",
+        "hiddenInAll": true
+      },
+      "folder": "invitation_tea_exhibition_vip/svg_final",
+      "generatedAt": "2026-12-31",
+      "updatedAt": "2026-12-31T05:00:00Z",
+      "cover": "01_invitation_front.svg",
+      "pptx": "examples/invitation_tea_exhibition_vip/exports/invitation_tea_exhibition_vip.pptx",
+      "sourceLinks": [
+        {
+          "url": "examples/invitation_tea_exhibition_vip/sources/prompt.txt",
+          "label": "Prompt & CLI",
+          "labelZh": "提示词与 CLI 命令",
+          "title": "Prompt & CLI command for this format",
+          "titleZh": "本尺寸提示词与复现命令"
+        },
+        {
+          "url": "examples/tea_campaign_shared/source.md",
+          "label": "Shared Brief (source.md)",
+          "labelZh": "共享权威资料 (source.md)",
+          "title": "Shared authoritative brief",
+          "titleZh": "13 套共享的权威事实底稿"
+        },
+        {
+          "url": "examples/tea_campaign_shared/ASSET_CATALOG.md",
+          "label": "19-Asset Kit",
+          "labelZh": "19 项共享物料清单",
+          "title": "Curated 19-asset visual kit",
+          "titleZh": "19 项共享摄影/底图/插画物料清单"
+        },
+        {
+          "url": "examples/tea_campaign_shared/RESIZE_PLAYBOOK.md",
+          "label": "Resize Playbook",
+          "labelZh": "跨尺寸变形手册",
+          "title": "Multi-format adaptation playbook",
+          "titleZh": "跨媒介尺寸重构指南"
+        }
+      ],
+      "slides": [
+        {
+          "file": "01_invitation_front.svg",
+          "title": "一叶六境",
+          "desc": "SPECIAL EXHIBITION INVITATION · 特展贵宾邀请函 · 中国六大茶类主题文化特展"
+        },
+        {
+          "file": "02_invitation_back.svg",
+          "title": "雅集流程·观展导览",
+          "desc": "EXHIBITION GUIDE · 观展导览与雅集日程 · 01 · 序厅导赏 ｜ 同源鲜叶与六阶发酵光谱"
+        }
+      ]
+    },
+    {
+      "id": "wechat_tea_exhibition_covers",
+      "title": "一叶六境特展 · 微信公众号连载双裁切头图（3 篇）",
+      "description": "微信公众号 3 篇预热连载头图（900×383）。严格遵循 2.35:1 全幅与中心 383×383（x=259..641）转发方图双安全区规范，第 2 帧以双曲面弧窗融合龙井茶山与手工摊晾实景，缩略图清晰锐利，纯静态交付。",
+      "icon": "📰",
+      "color": "#4A7C59",
+      "style": "culture",
+      "styleName": "WeChat Dual-Crop Cover",
+      "desc": "Three 900×383 WeChat Official Account pre-event covers engineered for dual 2.35:1 feed and center 383×383 share-crop legibility, featuring curved ambient photographic wings on Frame 2 and pure static export.",
+      "tags": [
+        "Culture",
+        "Chinese",
+        "WeChat",
+        "Dual-Crop",
+        "Static"
+      ],
+      "purposes": [
+        "formats"
+      ],
+      "isNew": true,
+      "campaign": "tea_exhibition_2026",
+      "campaignMeta": {
+        "act": 1,
+        "actOrder": 2,
+        "format": "wechat",
+        "dim": "900×383",
+        "ratio": "2.35:1",
+        "titleShortZh": "公众号 2.35:1 头图",
+        "titleShortEn": "WeChat 2.35:1 Covers",
+        "prodLabelZh": "静态平台头图 · 双裁切安全区",
+        "prodLabelEn": "Static Cover · 2.35:1 + 1:1 Safe Crop",
+        "roleZh": "会前官方公众号 3 篇预热推文（特展总篇 / 工艺深度篇 / 科学冲泡篇）封面",
+        "roleEn": "3 pre-event WeChat Official Account article covers (Overview, Craft Turning Points, Brewing Science)",
+        "whyNotStretchZh": "微信首图同时面临 2.35:1 信息流与中心 383×383 转发方图裁切；重构将核心标题与弧窗主景锁定中心方区，两翼承接氛围。",
+        "whyNotStretchEn": "WeChat feeds display 900×383 while shares crop the center 383×383 square; redesigned with title/subject anchored in the square intersection and ambient wings.",
+        "cliCommand": "python3 skills/ppt-master/scripts/project_manager.py init wechat_tea_exhibition_covers --quick-generate --format wechat",
+        "hiddenInAll": true
+      },
+      "folder": "wechat_tea_exhibition_covers/svg_final",
+      "generatedAt": "2026-12-31",
+      "updatedAt": "2026-12-31T05:00:00Z",
+      "cover": "01_wechat_general.svg",
+      "pptx": "examples/wechat_tea_exhibition_covers/exports/wechat_tea_exhibition_covers.pptx",
+      "sourceLinks": [
+        {
+          "url": "examples/wechat_tea_exhibition_covers/sources/prompt.txt",
+          "label": "Prompt & CLI",
+          "labelZh": "提示词与 CLI 命令",
+          "title": "Prompt & CLI command for this format",
+          "titleZh": "本尺寸提示词与复现命令"
+        },
+        {
+          "url": "examples/tea_campaign_shared/source.md",
+          "label": "Shared Brief (source.md)",
+          "labelZh": "共享权威资料 (source.md)",
+          "title": "Shared authoritative brief",
+          "titleZh": "13 套共享的权威事实底稿"
+        },
+        {
+          "url": "examples/tea_campaign_shared/ASSET_CATALOG.md",
+          "label": "19-Asset Kit",
+          "labelZh": "19 项共享物料清单",
+          "title": "Curated 19-asset visual kit",
+          "titleZh": "19 项共享摄影/底图/插画物料清单"
+        },
+        {
+          "url": "examples/tea_campaign_shared/RESIZE_PLAYBOOK.md",
+          "label": "Resize Playbook",
+          "labelZh": "跨尺寸变形手册",
+          "title": "Multi-format adaptation playbook",
+          "titleZh": "跨媒介尺寸重构指南"
+        }
+      ],
+      "slides": [
+        {
+          "file": "01_wechat_general.svg",
+          "title": "一叶六境",
+          "desc": "不发酵 → 轻发酵 · 绿 · 白 · 黄"
+        },
+        {
+          "file": "02_wechat_craft.svg",
+          "title": "工艺分水岭",
+          "desc": "生态茶园 · 鲜叶源头 · 传统制茶 · 摊晾拣剔"
+        },
+        {
+          "file": "03_wechat_brewing.svg",
+          "title": "水火既济",
+          "desc": "前泡 10–20 秒 · 按嫩度控水温"
+        }
+      ]
+    },
+    {
+      "id": "og_card_tea_exhibition_links",
+      "title": "一叶六境特展 · 官网与社交链接 OG 分享卡片（3 张）",
+      "description": "3 张 1200×630（1.91:1）OpenGraph 社交链接分享卡片，覆盖特展总览、六茶工艺转折（6 枚原生箭形色带 + 工笔插画）与 80–100℃ 科学冲泡主题。极低信息密度确保聊天窗口小缩略图一眼可读，0 错 0 警告纯静态交付。",
+      "icon": "🔗",
+      "color": "#A63A2B",
+      "style": "culture",
+      "styleName": "OpenGraph Social Link Card",
+      "desc": "Three 1200×630 (1.91:1) OpenGraph social link cards (Overview, Craft Turning Points with 6 native Office arrows, and 80–100°C Brewing Science), distilled for instant small-thumbnail legibility with zero warnings and pure static export.",
+      "tags": [
+        "Culture",
+        "Chinese",
+        "OpenGraph",
+        "Social",
+        "Static"
+      ],
+      "purposes": [
+        "formats"
+      ],
+      "isNew": true,
+      "campaign": "tea_exhibition_2026",
+      "campaignMeta": {
+        "act": 1,
+        "actOrder": 3,
+        "format": "og_card",
+        "dim": "1200×630",
+        "ratio": "1.91:1",
+        "titleShortZh": "1.91:1 OG 链接卡",
+        "titleShortEn": "1.91:1 OG Link Cards",
+        "prodLabelZh": "静态社交链接卡 · 缩略图清晰",
+        "prodLabelEn": "Static Link Card · Thumbnail Crisp",
+        "roleZh": "官网预约页、微信/X/LinkedIn 转发链接自动抓取的 3 张高辨识缩略图",
+        "roleEn": "3 OpenGraph preview cards for event registration links shared across WeChat, X, and LinkedIn",
+        "whyNotStretchZh": "链接卡片在手机聊天窗仅显示约 280px 宽；将母版 12 页压缩为 3 句极简主张 + 54–80px 大标 + 箭形工艺轴，0 冗余正文。",
+        "whyNotStretchEn": "Link previews render at tiny ~280px chat widths; distilled 12 slides into 3 single-claim cards with 54–80px headlines and a native chevron craft bar.",
+        "cliCommand": "python3 skills/ppt-master/scripts/project_manager.py init og_card_tea_exhibition_links --quick-generate --format og_card",
+        "hiddenInAll": true
+      },
+      "folder": "og_card_tea_exhibition_links/svg_final",
+      "generatedAt": "2026-12-31",
+      "updatedAt": "2026-12-31T05:00:00Z",
+      "cover": "01_og_exhibition_overview.svg",
+      "pptx": "examples/og_card_tea_exhibition_links/exports/og_card_tea_exhibition_links.pptx",
+      "sourceLinks": [
+        {
+          "url": "examples/og_card_tea_exhibition_links/sources/prompt.txt",
+          "label": "Prompt & CLI",
+          "labelZh": "提示词与 CLI 命令",
+          "title": "Prompt & CLI command for this format",
+          "titleZh": "本尺寸提示词与复现命令"
+        },
+        {
+          "url": "examples/tea_campaign_shared/source.md",
+          "label": "Shared Brief (source.md)",
+          "labelZh": "共享权威资料 (source.md)",
+          "title": "Shared authoritative brief",
+          "titleZh": "13 套共享的权威事实底稿"
+        },
+        {
+          "url": "examples/tea_campaign_shared/ASSET_CATALOG.md",
+          "label": "19-Asset Kit",
+          "labelZh": "19 项共享物料清单",
+          "title": "Curated 19-asset visual kit",
+          "titleZh": "19 项共享摄影/底图/插画物料清单"
+        },
+        {
+          "url": "examples/tea_campaign_shared/RESIZE_PLAYBOOK.md",
+          "label": "Resize Playbook",
+          "labelZh": "跨尺寸变形手册",
+          "title": "Multi-format adaptation playbook",
+          "titleZh": "跨媒介尺寸重构指南"
+        }
+      ],
+      "slides": [
+        {
+          "file": "01_og_exhibition_overview.svg",
+          "title": "一叶六境",
+          "desc": "一叶六境特展 · 国标 GB/T 30766-2014 · 一片鲜叶的六种东方风味"
+        },
+        {
+          "file": "02_og_craft_process.svg",
+          "title": "一步之差 · 读懂六茶工艺转折",
+          "desc": "FERMENTATION SPECTRUM · 从不发酵到后发酵 · 绿白黄清润 · 青红黑醇厚 · 国家标准权威分类"
+        },
+        {
+          "file": "03_og_brewing_guide.svg",
+          "title": "水火既济",
+          "desc": "SCIENTIFIC BREWING · 冲泡温度与节奏 · 盖碗 10–20s 快出"
+        }
+      ]
+    },
+    {
+      "id": "moments_tea_exhibition_grid",
+      "title": "一叶六境特展 · 微信朋友圈 1:1 九宫格预热图鉴（9 张）",
+      "description": "面向微信朋友圈与 Instagram 方格打造的 9 张 1080×1080 九宫格预热图鉴。5 号中心卡锁定六杯发酵光谱形成视觉阵眼，6 张单茶卡全部采用光学中轴居中排版 + 4:3 不裁切茶图与透明水彩切片，纯静态交付。",
+      "icon": "💠",
+      "color": "#B8883C",
+      "style": "culture",
+      "styleName": "1:1 Centered 9-Grid",
+      "desc": "A 9-tile 1080×1080 WeChat Moments / IG square mosaic anchoring the 6-cup spectrum at center tile #5 and optically centering all 6 tea cards around x=540 with zero-crop 4:3 frames and watercolor slices (static export).",
+      "tags": [
+        "Culture",
+        "Chinese",
+        "Moments",
+        "1:1 Square",
+        "Centered Axis",
+        "Static"
+      ],
+      "purposes": [
+        "formats"
+      ],
+      "isNew": true,
+      "campaign": "tea_exhibition_2026",
+      "campaignMeta": {
+        "act": 1,
+        "actOrder": 4,
+        "format": "moments",
+        "dim": "1080×1080",
+        "ratio": "1:1",
+        "titleShortZh": "1:1 朋友圈九宫格",
+        "titleShortEn": "1:1 Moments 9-Grid",
+        "prodLabelZh": "静态方卡九宫格 · 光学居中",
+        "prodLabelEn": "Static 9-Grid · Centered Axis",
+        "roleZh": "策展人与观众在微信朋友圈/Instagram 转发的 9 宫格“一眼看全六境”预热组合",
+        "roleEn": "Coordinated 9-tile 1:1 WeChat Moments / IG grid with centerpiece fermentation spectrum and 6 optically centered tea cards",
+        "whyNotStretchZh": "16:9 塞进 1:1 会留下丑陋黑边或裁碎文字；重构为 9 宫格阵型（1 封面 + 6 张中轴居中单茶卡 + 5 号中心光谱 + 9 号收尾）。",
+        "whyNotStretchEn": "16:9 letterboxes awkwardly inside square grids; recomposed as a 9-tile mosaic with an optically centered axis across all 6 tea cards and a centerpiece spectrum.",
+        "cliCommand": "python3 skills/ppt-master/scripts/project_manager.py init moments_tea_exhibition_grid --quick-generate --format moments",
+        "hiddenInAll": true
+      },
+      "folder": "moments_tea_exhibition_grid/svg_final",
+      "generatedAt": "2026-12-31",
+      "updatedAt": "2026-12-31T06:06:00Z",
+      "cover": "01_cover.svg",
+      "pptx": "examples/moments_tea_exhibition_grid/exports/moments_tea_exhibition_grid.pptx",
+      "sourceLinks": [
+        {
+          "url": "examples/moments_tea_exhibition_grid/sources/prompt.txt",
+          "label": "Prompt & CLI",
+          "labelZh": "提示词与 CLI 命令",
+          "title": "Prompt & CLI command for this format",
+          "titleZh": "本尺寸提示词与复现命令"
+        },
+        {
+          "url": "examples/tea_campaign_shared/source.md",
+          "label": "Shared Brief (source.md)",
+          "labelZh": "共享权威资料 (source.md)",
+          "title": "Shared authoritative brief",
+          "titleZh": "13 套共享的权威事实底稿"
+        },
+        {
+          "url": "examples/tea_campaign_shared/ASSET_CATALOG.md",
+          "label": "19-Asset Kit",
+          "labelZh": "19 项共享物料清单",
+          "title": "Curated 19-asset visual kit",
+          "titleZh": "19 项共享摄影/底图/插画物料清单"
+        },
+        {
+          "url": "examples/tea_campaign_shared/RESIZE_PLAYBOOK.md",
+          "label": "Resize Playbook",
+          "labelZh": "跨尺寸变形手册",
+          "title": "Multi-format adaptation playbook",
+          "titleZh": "跨媒介尺寸重构指南"
+        }
+      ],
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "一叶六境",
+          "desc": "中国六大茶类文化特展 · 九宫格图鉴 · 中国六大茶类"
+        },
+        {
+          "file": "02_green_tea.svg",
+          "title": "绿茶",
+          "desc": "中国六大茶类 · 2 / 9 · 代表名茶： 西湖龙井 · 洞庭碧螺春"
+        },
+        {
+          "file": "03_white_tea.svg",
+          "title": "白茶",
+          "desc": "中国六大茶类 · 3 / 9 · 代表名茶： 白毫银针 · 白牡丹"
+        },
+        {
+          "file": "04_yellow_tea.svg",
+          "title": "黄茶",
+          "desc": "中国六大茶类 · 4 / 9 · 代表名茶： 君山银针 · 霍山黄芽"
+        },
+        {
+          "file": "05_fermentation_spectrum.svg",
+          "title": "一叶六境 · 发酵光谱",
+          "desc": "GB/T 30766-2014 · 发酵度光谱 · 5 / 9 · 同一片茶树鲜叶，因氧化与发酵度分化六境"
+        },
+        {
+          "file": "06_oolong_tea.svg",
+          "title": "青茶 （乌龙）",
+          "desc": "中国六大茶类 · 6 / 9 · 半发酵 8–85%"
+        },
+        {
+          "file": "07_black_tea.svg",
+          "title": "红茶",
+          "desc": "中国六大茶类 · 7 / 9 · 揉捻充分氧化"
+        },
+        {
+          "file": "08_dark_tea.svg",
+          "title": "黑茶",
+          "desc": "中国六大茶类 · 8 / 9 · 洗茶后20秒内"
+        },
+        {
+          "file": "09_ending.svg",
+          "title": "水火既济 · 读懂中国茶",
+          "desc": "水火既济 · 观展与品饮结语 · 9 / 9 · 懂了工艺与发酵度，"
+        }
+      ]
+    },
+    {
+      "id": "story_tea_exhibition_vertical",
+      "title": "一叶六境特展 · 9:16 竖屏快刷科普卡片（8 帧）",
+      "description": "8 帧 1080×1920 竖屏快刷卡片。严格避开顶部 y=0..240 与底部 y=1620..1920 平台 UI 遮挡区，全套采用 x=540 光学中轴居中排版：顶部六色进度条 + 宋画双线 4:3 不裁切茶图 + 菱形细线水彩徽章 + 112px 英雄冲泡水温，纯静态交付。",
+      "icon": "📱",
+      "color": "#C67D38",
+      "style": "culture",
+      "styleName": "9:16 Centered Vertical Stack",
+      "desc": "Eight 1080×1920 vertical Story cards keeping top/bottom platform chrome clear, centered along x=540 with a 6-tea progress ribbon, exact 4:3 Song album frames, centered watercolor motif medallions, and 112px hero temperatures (static export).",
+      "tags": [
+        "Culture",
+        "Chinese",
+        "Story 9:16",
+        "Centered Axis",
+        "Safe Zone",
+        "Static"
+      ],
+      "purposes": [
+        "formats"
+      ],
+      "isNew": true,
+      "campaign": "tea_exhibition_2026",
+      "campaignMeta": {
+        "act": 1,
+        "actOrder": 5,
+        "format": "story",
+        "dim": "1080×1920",
+        "ratio": "9:16",
+        "titleShortZh": "9:16 竖屏 Story",
+        "titleShortEn": "9:16 Vertical Story",
+        "prodLabelZh": "静态竖屏快刷 · 中轴居中+平台安全区",
+        "prodLabelEn": "Static Story · Centered Axis + Safe Zones",
+        "roleZh": "微信视频号/抖音/IG Story 竖屏 60 秒滑屏预热，3 秒看懂一类茶的核心水温与工艺",
+        "roleEn": "3-second mobile vertical Story/Reels cards respecting top/bottom platform chrome with centered 112px hero temperatures",
+        "whyNotStretchZh": "9:16 上下 240–300px 被平台按钮遮挡且单手竖看需强中心锚点；全 8 帧重构为安全区内光学中轴堆叠 + 112px 英雄大字水温。",
+        "whyNotStretchEn": "Top/bottom UI chrome obscures ~240–300px on 9:16 feeds; rebuilt as a centered optical stack inside safe bounds with 112px hero temperatures and floating watercolor medallions.",
+        "cliCommand": "python3 skills/ppt-master/scripts/project_manager.py init story_tea_exhibition_vertical --quick-generate --format story",
+        "hiddenInAll": true
+      },
+      "folder": "story_tea_exhibition_vertical/svg_final",
+      "generatedAt": "2026-12-31",
+      "updatedAt": "2026-12-31T05:00:00Z",
+      "cover": "01_cover.svg",
+      "pptx": "examples/story_tea_exhibition_vertical/exports/story_tea_exhibition_vertical.pptx",
+      "sourceLinks": [
+        {
+          "url": "examples/story_tea_exhibition_vertical/sources/prompt.txt",
+          "label": "Prompt & CLI",
+          "labelZh": "提示词与 CLI 命令",
+          "title": "Prompt & CLI command for this format",
+          "titleZh": "本尺寸提示词与复现命令"
+        },
+        {
+          "url": "examples/tea_campaign_shared/source.md",
+          "label": "Shared Brief (source.md)",
+          "labelZh": "共享权威资料 (source.md)",
+          "title": "Shared authoritative brief",
+          "titleZh": "13 套共享的权威事实底稿"
+        },
+        {
+          "url": "examples/tea_campaign_shared/ASSET_CATALOG.md",
+          "label": "19-Asset Kit",
+          "labelZh": "19 项共享物料清单",
+          "title": "Curated 19-asset visual kit",
+          "titleZh": "19 项共享摄影/底图/插画物料清单"
+        },
+        {
+          "url": "examples/tea_campaign_shared/RESIZE_PLAYBOOK.md",
+          "label": "Resize Playbook",
+          "labelZh": "跨尺寸变形手册",
+          "title": "Multi-format adaptation playbook",
+          "titleZh": "跨媒介尺寸重构指南"
+        }
+      ],
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "一叶六境",
+          "desc": "中国六大茶类科普特展 · 竖屏图鉴 · 60 秒读懂中国六大茶类"
+        },
+        {
+          "file": "02_green_tea.svg",
+          "title": "绿茶",
+          "desc": "01 / 06 · GREEN TEA · 清汤绿叶 · 推荐冲泡水温"
+        },
+        {
+          "file": "03_white_tea.svg",
+          "title": "白茶",
+          "desc": "02 / 06 · WHITE TEA · 满披银毫 · 推荐冲泡水温"
+        },
+        {
+          "file": "04_yellow_tea.svg",
+          "title": "黄茶",
+          "desc": "03 / 06 · YELLOW TEA · 黄叶黄汤 · 推荐冲泡水温"
+        },
+        {
+          "file": "05_oolong_tea.svg",
+          "title": "青茶",
+          "desc": "04 / 06 · OOLONG · 国标称乌龙茶 · 半发酵 8%–85%"
+        },
+        {
+          "file": "06_black_tea.svg",
+          "title": "红茶",
+          "desc": "05 / 06 · BLACK TEA · 红艳明亮 · 推荐冲泡水温"
+        },
+        {
+          "file": "07_dark_tea.svg",
+          "title": "黑茶",
+          "desc": "06 / 06 · DARK TEA · 越陈越香 · 推荐冲泡水温"
+        },
+        {
+          "file": "08_closing.svg",
+          "title": "懂了工艺与发酵度，",
+          "desc": "一叶同源 · 六境归心 · 绿 ·不发酵"
+        }
+      ]
+    },
+    {
+      "id": "rollup_tea_exhibition_standee",
+      "title": "一叶六境特展 · 2:5 展厅入口易拉宝与科普挂轴（2 幅）",
+      "description": "2 幅 800×2000（2:5）展厅实物易拉宝：P01 深墨迎宾展架将主标与六杯光谱锚定于视线黄金带并统一每日 09:30–17:00 观展导视；P02 暖白宣纸科普挂轴以 6 枚原生 Office 箭形色带与远距大字速览六茶工艺与水温，底部 200px 卷轴盲区零正文，纯静态交付。",
+      "icon": "🪧",
+      "color": "#2E573B",
+      "style": "culture",
+      "styleName": "2:5 Distance Signage Standee",
+      "desc": "Two 800×2000 (2:5) exhibition roll-up standees: dark-stone welcome & wayfinding (09:30–17:00) and warm-parchment 6-tea craft scroll using 6 native Office homePlate arrows and distance-scaled typography above the 200px reel blind zone (static export).",
+      "tags": [
+        "Culture",
+        "Chinese",
+        "Roll-Up 2:5",
+        "Signage",
+        "Preset Shapes",
+        "Static"
+      ],
+      "purposes": [
+        "formats"
+      ],
+      "isNew": true,
+      "campaign": "tea_exhibition_2026",
+      "campaignMeta": {
+        "act": 2,
+        "actOrder": 1,
+        "format": "rollup",
+        "dim": "800×2000",
+        "ratio": "2:5",
+        "titleShortZh": "2:5 展厅易拉宝",
+        "titleShortEn": "2:5 Roll-Up Standee",
+        "prodLabelZh": "静态印刷展架 · 3m 远距大字+底部卷轴留白",
+        "prodLabelEn": "Static Print Standee · 3m Scale + Reel Clear",
+        "roleZh": "立在博物馆主展厅入口与工艺长廊两侧的 80×200cm 实物迎宾展架与六茶速查挂轴",
+        "roleEn": "Two 80×200 cm physical exhibition standees (Welcome Wayfinding + 6-Tea Craft Scroll) with bottom 200px reel clearance",
+        "whyNotStretchZh": "易拉宝 3 米外远观且底部 20cm 卷入底座；重构将核心视觉锚定 1.2–1.6m 视线黄金带、底部 200px 彻底清空、挂轴改用远距大字与原生箭形色带。",
+        "whyNotStretchEn": "Standees are read from 3m away with the bottom 20cm retracted into the base; anchored key copy at eye level, kept bottom 200px empty, and scaled all 6 native-arrow tiers for distance legibility.",
+        "cliCommand": "python3 skills/ppt-master/scripts/project_manager.py init rollup_tea_exhibition_standee --quick-generate --format rollup",
+        "hiddenInAll": true
+      },
+      "folder": "rollup_tea_exhibition_standee/svg_final",
+      "generatedAt": "2026-12-31",
+      "updatedAt": "2026-12-31T05:00:00Z",
+      "cover": "01_welcome_standee.svg",
+      "pptx": "examples/rollup_tea_exhibition_standee/exports/rollup_tea_exhibition_standee.pptx",
+      "sourceLinks": [
+        {
+          "url": "examples/rollup_tea_exhibition_standee/sources/prompt.txt",
+          "label": "Prompt & CLI",
+          "labelZh": "提示词与 CLI 命令",
+          "title": "Prompt & CLI command for this format",
+          "titleZh": "本尺寸提示词与复现命令"
+        },
+        {
+          "url": "examples/tea_campaign_shared/source.md",
+          "label": "Shared Brief (source.md)",
+          "labelZh": "共享权威资料 (source.md)",
+          "title": "Shared authoritative brief",
+          "titleZh": "13 套共享的权威事实底稿"
+        },
+        {
+          "url": "examples/tea_campaign_shared/ASSET_CATALOG.md",
+          "label": "19-Asset Kit",
+          "labelZh": "19 项共享物料清单",
+          "title": "Curated 19-asset visual kit",
+          "titleZh": "19 项共享摄影/底图/插画物料清单"
+        },
+        {
+          "url": "examples/tea_campaign_shared/RESIZE_PLAYBOOK.md",
+          "label": "Resize Playbook",
+          "labelZh": "跨尺寸变形手册",
+          "title": "Multi-format adaptation playbook",
+          "titleZh": "跨媒介尺寸重构指南"
+        }
+      ],
+      "slides": [
+        {
+          "file": "01_welcome_standee.svg",
+          "title": "一叶六境",
+          "desc": "中国六大茶类主题文化特展 · 科普导览 · 中国六大茶类工艺、风味与冲泡科学"
+        },
+        {
+          "file": "02_six_teas_infographic.svg",
+          "title": "六大茶类工艺与冲泡",
+          "desc": "一叶六境 · 中国六大茶类科普挂轴 · 不发酵 → 微发酵 → 轻发酵 → 半发酵 → 全发酵 → 后发酵"
+        }
+      ]
+    },
+    {
+      "id": "ultrawide_tea_exhibition_led",
+      "title": "一叶六境特展 · 32:9 展厅序厅超宽 LED 长卷（3 屏自动轮播）",
+      "description": "3 屏 2560×720（32:9）博物馆序厅超宽 LED 长卷，严格划分左标题区、中全景视觉区与右 A/B/C 展厅导视区，融入 9 枚原生 Office 箭形导视标与六阶水彩工艺长卷，0 错 0 警告，关闭讲稿并启用 12 秒无声自动循环（`--no-notes --with-animations --auto-advance 12 --kiosk`）。",
+      "icon": "🖥️",
+      "color": "#8A4F1A",
+      "style": "culture",
+      "styleName": "32:9 Three-Zone Spatial LED",
+      "desc": "Three 2560×720 (32:9) museum lobby LED wall panels architected into left identity, center panoramic visuals, and right A/B/C gallery wayfinding with 9 native Office arrows, zero warnings, speaker notes disabled, and 12-second unattended kiosk looping.",
+      "tags": [
+        "Culture",
+        "Chinese",
+        "Ultrawide 32:9",
+        "LED Signage",
+        "Auto-Loop",
+        "Preset Shapes"
+      ],
+      "purposes": [
+        "formats"
+      ],
+      "isNew": true,
+      "campaign": "tea_exhibition_2026",
+      "campaignMeta": {
+        "act": 2,
+        "actOrder": 2,
+        "format": "ultrawide",
+        "dim": "2560×720",
+        "ratio": "32:9",
+        "titleShortZh": "32:9 超宽 LED 屏",
+        "titleShortEn": "32:9 Ultrawide LED",
+        "prodLabelZh": "自动轮播大屏 · 无讲稿 / 12s 自动循环",
+        "prodLabelEn": "Auto-Loop LED · Notes OFF + 12s Kiosk",
+        "roleZh": "序厅入口 12 米超宽 LED 墙全天无人值守自动轮播，引导观众分流至 A/B/C 三大展区",
+        "roleEn": "Unattended 32:9 lobby LED wall auto-looping every 12s with fixed left title, center panorama, and right A/B/C zone wayfinding",
+        "whyNotStretchZh": "16:9 放上 32:9 会被拉扁或两侧黑边过半；重构为严格三分区长卷架构（左标识 / 中光谱或三联实景 / 右 A·B·C 展厅导视），杜绝跨屏长句，开启 12s 无人值守轮播。",
+        "whyNotStretchEn": "16:9 leaves half an ultrawide LED blank or distorted; re-architected into 3 spatial wings (left title, center panorama, right A/B/C wayfinding) with zero full-width sentences and 12s kiosk looping.",
+        "cliCommand": "python3 skills/ppt-master/scripts/project_manager.py init ultrawide_tea_exhibition_led --quick-generate --format ultrawide",
+        "hiddenInAll": true
+      },
+      "folder": "ultrawide_tea_exhibition_led/svg_final",
+      "generatedAt": "2026-12-31",
+      "updatedAt": "2026-12-31T06:06:00Z",
+      "cover": "01_welcome_scroll.svg",
+      "pptx": "examples/ultrawide_tea_exhibition_led/exports/ultrawide_tea_exhibition_led.pptx",
+      "sourceLinks": [
+        {
+          "url": "examples/ultrawide_tea_exhibition_led/sources/prompt.txt",
+          "label": "Prompt & CLI",
+          "labelZh": "提示词与 CLI 命令",
+          "title": "Prompt & CLI command for this format",
+          "titleZh": "本尺寸提示词与复现命令"
+        },
+        {
+          "url": "examples/tea_campaign_shared/source.md",
+          "label": "Shared Brief (source.md)",
+          "labelZh": "共享权威资料 (source.md)",
+          "title": "Shared authoritative brief",
+          "titleZh": "13 套共享的权威事实底稿"
+        },
+        {
+          "url": "examples/tea_campaign_shared/ASSET_CATALOG.md",
+          "label": "19-Asset Kit",
+          "labelZh": "19 项共享物料清单",
+          "title": "Curated 19-asset visual kit",
+          "titleZh": "19 项共享摄影/底图/插画物料清单"
+        },
+        {
+          "url": "examples/tea_campaign_shared/RESIZE_PLAYBOOK.md",
+          "label": "Resize Playbook",
+          "labelZh": "跨尺寸变形手册",
+          "title": "Multi-format adaptation playbook",
+          "titleZh": "跨媒介尺寸重构指南"
+        }
+      ],
+      "slides": [
+        {
+          "file": "01_welcome_scroll.svg",
+          "title": "一叶",
+          "desc": "迎宾长卷 · 01 · 中国六大茶类"
+        },
+        {
+          "file": "02_craft_scroll.svg",
+          "title": "一步",
+          "desc": "工艺长卷 · 02 · 六道决定性工序"
+        },
+        {
+          "file": "03_terroir_scroll.svg",
+          "title": "同源",
+          "desc": "风土与冲泡 · 03 · 山场 · 匠作 · 冲泡"
+        }
+      ]
+    },
+    {
+      "id": "ppt43_tea_exhibition_classroom",
+      "title": "一叶六境巡讲 · 4:3 高校/学术报告厅课堂讲义版（11 页）",
+      "description": "面向高校阶梯教室与传统 4:3 投影幕布重构的 11 页巡讲课堂版（1024×768）。完整保留母版的 4:3 宋画双线册页茶图、35 枚原生 Office 工艺流程箭头、原生 Excel 冲泡水温图表与 35 格原生参数速查表，并附全 11 页中文授课讲稿与克制动画。",
+      "icon": "🎓",
+      "color": "#5C4F38",
+      "style": "culture",
+      "styleName": "4:3 Classic Lecture Deck",
+      "desc": "An 11-slide 1024×768 (4:3) academic lecture adaptation preserving exact 4:3 zero-crop Song tea plates, 35 native Office workflow arrows, native Excel temperature chart, 35-cell native reference table, full lecture notes, and motion.",
+      "tags": [
+        "Culture",
+        "Chinese",
+        "PPT 4:3",
+        "Lecture",
+        "Native Charts",
+        "Native Tables"
+      ],
+      "purposes": [
+        "formats"
+      ],
+      "isNew": true,
+      "campaign": "tea_exhibition_2026",
+      "campaignMeta": {
+        "act": 2,
+        "actOrder": 3,
+        "format": "ppt43",
+        "dim": "1024×768",
+        "ratio": "4:3",
+        "titleShortZh": "4:3 学术课堂版",
+        "titleShortEn": "4:3 Academic Deck",
+        "prodLabelZh": "演示讲义 · 含讲稿/动效/原生图表与表格",
+        "prodLabelEn": "Lecture Slides · Notes + Motion + Native Chart/Table",
+        "roleZh": "走进高校礼堂与博物馆老式 4:3 投影仪开展科普巡讲的课堂适配版",
+        "roleEn": "Academic lecture adaptation for legacy 4:3 university and museum projectors with reflowed columns, notes, and native data",
+        "whyNotStretchZh": "16:9 投在 4:3 幕布上会上下留大黑边、字小两号；重构为 1024×768 纵向宽裕版式，重排双栏证据、35 枚原生工艺箭头与原生 Excel/表格。",
+        "whyNotStretchEn": "16:9 letterboxes on 4:3 hall projectors and shrinks type; reflowed into 1024×768 taller geometry with 35 native process arrows, native Excel chart, native table, and 11-slide lecture notes.",
+        "cliCommand": "python3 skills/ppt-master/scripts/project_manager.py init ppt43_tea_exhibition_classroom --quick-generate --format ppt43",
+        "hiddenInAll": true
+      },
+      "folder": "ppt43_tea_exhibition_classroom/svg_final",
+      "generatedAt": "2026-12-31",
+      "updatedAt": "2026-12-31T05:00:00Z",
+      "cover": "01_cover.svg",
+      "pptx": "examples/ppt43_tea_exhibition_classroom/exports/ppt43_tea_exhibition_classroom.pptx",
+      "sourceLinks": [
+        {
+          "url": "examples/ppt43_tea_exhibition_classroom/sources/prompt.txt",
+          "label": "Prompt & CLI",
+          "labelZh": "提示词与 CLI 命令",
+          "title": "Prompt & CLI command for this format",
+          "titleZh": "本尺寸提示词与复现命令"
+        },
+        {
+          "url": "examples/tea_campaign_shared/source.md",
+          "label": "Shared Brief (source.md)",
+          "labelZh": "共享权威资料 (source.md)",
+          "title": "Shared authoritative brief",
+          "titleZh": "13 套共享的权威事实底稿"
+        },
+        {
+          "url": "examples/tea_campaign_shared/ASSET_CATALOG.md",
+          "label": "19-Asset Kit",
+          "labelZh": "19 项共享物料清单",
+          "title": "Curated 19-asset visual kit",
+          "titleZh": "19 项共享摄影/底图/插画物料清单"
+        },
+        {
+          "url": "examples/tea_campaign_shared/RESIZE_PLAYBOOK.md",
+          "label": "Resize Playbook",
+          "labelZh": "跨尺寸变形手册",
+          "title": "Multi-format adaptation playbook",
+          "titleZh": "跨媒介尺寸重构指南"
+        }
+      ],
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "一叶六境",
+          "desc": "一叶六境特展巡讲 · 4:3 传统投影课堂版版 · 依据国家标准 GB/T 30766-2014《茶叶分类》"
+        },
+        {
+          "file": "02_origin_classification.svg",
+          "title": "一叶同源：工艺与发酵分化六大茶类",
+          "desc": "01 / 分类源起 · GB/T 30766-2014 · 中国茶叶追根溯源均来自同一物种——"
+        },
+        {
+          "file": "03_fermentation_spectrum.svg",
+          "title": "发酵轴线：从不发酵到后发酵的六阶演进",
+          "desc": "02 / 发酵光谱与六境总览 · GB/T 30766-2014 · 宋式工笔水彩图示"
+        },
+        {
+          "file": "04_craft_processes.svg",
+          "title": "工艺分水岭：六大茶类核心制法路径",
+          "desc": "03 / 核心工艺流程对比 · 关键转折点标色高亮 · 实色箭头标示决定性工艺转折"
+        },
+        {
+          "file": "05_tasting_light_teas.svg",
+          "title": "清韵三境：绿茶 · 白茶 · 黄茶",
+          "desc": "04 / 品鉴图谱（上）· 不发酵至轻发酵 · 宋韵 4:3 双线册页画框 · 汤色与叶形全景实拍"
+        },
+        {
+          "file": "06_tasting_rich_teas.svg",
+          "title": "醇厚三境：青茶 · 红茶 · 黑茶",
+          "desc": "05 / 品鉴图谱（下）· 半发酵至微生物后发酵 · 宋韵 4:3 双线册页画框 · 汤色与叶形全景实拍"
+        },
+        {
+          "file": "07_brewing_science.svg",
+          "title": "水火既济",
+          "desc": "CHAPTER 02 · 科学冲泡与日常品饮 · 科学冲泡的温度与时间密码"
+        },
+        {
+          "file": "08_brewing_data.svg",
+          "title": "常规冲泡水温区间与盖碗工夫首泡节奏",
+          "desc": "06 / 科学冲泡量化对照 · 水温与出汤节奏 · 依据大杯与盖碗通行参数汇编"
+        },
+        {
+          "file": "09_reference_table.svg",
+          "title": "中国六大茶类工艺、代表名茶与冲泡速查总表",
+          "desc": "07 / 全景参数总览 · 工艺、名茶与冲泡速查 · 一页速查六大茶类关键参数"
+        },
+        {
+          "file": "10_seasonal_selection.svg",
+          "title": "顺时适口：按季节体感与风味光谱选对一杯茶",
+          "desc": "08 / 一图选茶与日常品饮建议 · 从春夏清润到秋冬暖胃的风味坐标"
+        },
+        {
+          "file": "11_epilogue.svg",
+          "title": "幻化出六种截然不同的东方风味。",
+          "desc": "EPILOGUE · 一叶六境 · 中国六大茶类课堂结语 · 一片相同的茶树鲜叶，在温度、时间与微生物的精妙调控下，"
+        }
+      ]
+    },
+    {
+      "id": "a4_tea_exhibition_guide",
+      "title": "一叶六境特展 · A4 博物馆可打印导览手册（8 页）",
+      "description": "8 页 A4 竖版（1240×1754）博物馆印刷导览手册。专为 30–45cm 手持深度查阅设计，留足 75px 装订裁切边距，正文采用舒适印刷字号（24–26px），包含 4:3 宋画双线册页图鉴、29 枚原生工艺箭头、原生 Excel 冲泡图表与 42 格全景参数总表，纯静态交付。",
+      "icon": "📖",
+      "color": "#356143",
+      "style": "culture",
+      "styleName": "A4 Editorial Brochure",
+      "desc": "An 8-page A4 portrait (1240×1754) printable museum guidebook designed for close-reading with 75px trim/binding margins, 24–26px print body typography, 29 native process arrows, native Excel chart, and 42-cell reference table (static export).",
+      "tags": [
+        "Culture",
+        "Chinese",
+        "A4 Print",
+        "Editorial",
+        "Native Charts",
+        "Native Tables",
+        "Static"
+      ],
+      "purposes": [
+        "formats"
+      ],
+      "isNew": true,
+      "campaign": "tea_exhibition_2026",
+      "campaignMeta": {
+        "act": 3,
+        "actOrder": 1,
+        "format": "a4",
+        "dim": "1240×1754",
+        "ratio": "1:√2",
+        "titleShortZh": "A4 印刷导览手册",
+        "titleShortEn": "A4 Print Guidebook",
+        "prodLabelZh": "静态印刷手册 · 深度查阅+原生图表/表格",
+        "prodLabelEn": "Static Print Booklet · Text Mode + Native Data",
+        "roleZh": "观展结束可免费领取或下载打印装订的 8 页深度科普导览折页/手册",
+        "roleEn": "8-page printable museum takeaway brochure with 75px binding margins, 26px reading prose, native chart, and 42-cell master table",
+        "whyNotStretchZh": "16:9 打印成 A4 纸张利用率低且缺少脱离讲者的自足正文；重构为 1240×1754 竖版书籍册页，补全深度工艺注记与完整 42 格速查总表。",
+        "whyNotStretchEn": "16:9 slides waste A4 vertical space and omit standalone prose; re-authored as an 8-page editorial booklet with binding margins, full craft notes, native chart, and 42-cell table.",
+        "cliCommand": "python3 skills/ppt-master/scripts/project_manager.py init a4_tea_exhibition_guide --quick-generate --format a4",
+        "hiddenInAll": true
+      },
+      "folder": "a4_tea_exhibition_guide/svg_final",
+      "generatedAt": "2026-12-31",
+      "updatedAt": "2026-12-31T06:06:00Z",
+      "cover": "01_cover.svg",
+      "pptx": "examples/a4_tea_exhibition_guide/exports/a4_tea_exhibition_guide.pptx",
+      "sourceLinks": [
+        {
+          "url": "examples/a4_tea_exhibition_guide/sources/prompt.txt",
+          "label": "Prompt & CLI",
+          "labelZh": "提示词与 CLI 命令",
+          "title": "Prompt & CLI command for this format",
+          "titleZh": "本尺寸提示词与复现命令"
+        },
+        {
+          "url": "examples/tea_campaign_shared/source.md",
+          "label": "Shared Brief (source.md)",
+          "labelZh": "共享权威资料 (source.md)",
+          "title": "Shared authoritative brief",
+          "titleZh": "13 套共享的权威事实底稿"
+        },
+        {
+          "url": "examples/tea_campaign_shared/ASSET_CATALOG.md",
+          "label": "19-Asset Kit",
+          "labelZh": "19 项共享物料清单",
+          "title": "Curated 19-asset visual kit",
+          "titleZh": "19 项共享摄影/底图/插画物料清单"
+        },
+        {
+          "url": "examples/tea_campaign_shared/RESIZE_PLAYBOOK.md",
+          "label": "Resize Playbook",
+          "labelZh": "跨尺寸变形手册",
+          "title": "Multi-format adaptation playbook",
+          "titleZh": "跨媒介尺寸重构指南"
+        }
+      ],
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "一叶六境",
+          "desc": "中国六大茶类主题文化特展 · 博物馆印刷导览手册 · 依据 GB/T 30766-2014《茶叶分类》"
+        },
+        {
+          "file": "02_origin_terroir.svg",
+          "title": "一叶同源：工艺分化六大茶类",
+          "desc": "01 / 分类起源 · GB/T 30766-2014 · 一叶六境 · 中国六大茶类导览手册"
+        },
+        {
+          "file": "03_spectrum_craft.svg",
+          "title": "发酵光谱与六大茶类核心工艺",
+          "desc": "02 / 发酵光谱与核心工艺 · 一叶六境 · 中国六大茶类导览手册"
+        },
+        {
+          "file": "04_gallery_light_teas.svg",
+          "title": "清韵三境：绿茶 · 白茶 · 黄茶",
+          "desc": "03 / 六大茶类图鉴精读 · 上篇 · 宋韵双线册页画框 · 汤色与叶形全景"
+        },
+        {
+          "file": "05_gallery_deep_teas.svg",
+          "title": "醇厚三境：青茶 · 红茶 · 黑茶",
+          "desc": "04 / 六大茶类图鉴精读 · 下篇 · 宋韵双线册页画框 · 汤色与叶形全景"
+        },
+        {
+          "file": "06_brewing_science.svg",
+          "title": "水火既济：水温区间与出汤节奏",
+          "desc": "05 / 冲泡科学与水温数据 · 一叶六境 · 中国六大茶类导览手册"
+        },
+        {
+          "file": "07_master_table.svg",
+          "title": "六大茶类工艺、名茶与冲泡总表",
+          "desc": "06 / 全景参数检索总表 · 一叶六境 · 中国六大茶类导览手册"
+        },
+        {
+          "file": "08_seasonal_closing.svg",
+          "title": "顺时适口：按季节体感选对一杯茶",
+          "desc": "07 / 四季选茶图谱与封底导览 · 一叶六境 · 中国六大茶类导览手册"
+        }
+      ]
+    },
+    {
+      "id": "xiaohongshu_tea_exhibition_cards",
+      "title": "一叶六境特展 · 小红书 3:4 科普收藏图集（9 张）",
+      "description": "面向小红书 3:4 竖屏信息流（1242×1660）打造的 9 图科普收藏笔记。首图 3+3 六杯茶汤钩子吸引点击，正文采用 34px 移动端舒适字号并预留底部 130px UI 安全区，P03–P08 一茶一卡独立可读，P09 嵌入 28 格原生冲泡速查表，纯静态交付。",
+      "icon": "📕",
+      "color": "#9E2F26",
+      "style": "culture",
+      "styleName": "3:4 Mobile Saveable Cards",
+      "desc": "A 9-card 1242×1660 (3:4) Xiaohongshu saveable knowledge deck with a 3+3 spectrum hook cover, 34px mobile-readable body copy, bottom UI safe clearance, 6 standalone tea cards, and a 28-cell native brewing table (static export).",
+      "tags": [
+        "Culture",
+        "Chinese",
+        "Xiaohongshu 3:4",
+        "Social Cards",
+        "Native Tables",
+        "Static"
+      ],
+      "purposes": [
+        "formats"
+      ],
+      "isNew": true,
+      "campaign": "tea_exhibition_2026",
+      "campaignMeta": {
+        "act": 3,
+        "actOrder": 2,
+        "format": "xiaohongshu",
+        "dim": "1242×1660",
+        "ratio": "3:4",
+        "titleShortZh": "3:4 小红书收藏卡",
+        "titleShortEn": "3:4 Xiaohongshu Cards",
+        "prodLabelZh": "静态社媒卡片 · 34px 手机正文+原生速查表",
+        "prodLabelEn": "Static Social Cards · 34px Mobile Copy + Table",
+        "roleZh": "会后发布至小红书供茶友“点赞收藏不迷路”的 9 图一茶一卡科普干货笔记",
+        "roleEn": "9-card 3:4 Xiaohongshu saveable study deck with 34px mobile-tuned prose, one-tea-per-card pacing, and a native cheat-sheet table",
+        "whyNotStretchZh": "手机刷图需要 14–22 字短行与 32–40px 大号正文；将母版拆分为首图强钩子 + 光谱总览 + 6 张独立单茶卡片 + 末页原生速查表。",
+        "whyNotStretchEn": "Mobile readers need 14–22 CJK char lines and 34px body copy; split the master into a hook cover, spectrum map, 6 single-tea cards, and a native brewing cheat-sheet table.",
+        "cliCommand": "python3 skills/ppt-master/scripts/project_manager.py init xiaohongshu_tea_exhibition_cards --quick-generate --format xiaohongshu",
+        "hiddenInAll": true
+      },
+      "folder": "xiaohongshu_tea_exhibition_cards/svg_final",
+      "generatedAt": "2026-12-31",
+      "updatedAt": "2026-12-31T06:06:00Z",
+      "cover": "01_cover.svg",
+      "pptx": "examples/xiaohongshu_tea_exhibition_cards/exports/xiaohongshu_tea_exhibition_cards.pptx",
+      "sourceLinks": [
+        {
+          "url": "examples/xiaohongshu_tea_exhibition_cards/sources/prompt.txt",
+          "label": "Prompt & CLI",
+          "labelZh": "提示词与 CLI 命令",
+          "title": "Prompt & CLI command for this format",
+          "titleZh": "本尺寸提示词与复现命令"
+        },
+        {
+          "url": "examples/tea_campaign_shared/source.md",
+          "label": "Shared Brief (source.md)",
+          "labelZh": "共享权威资料 (source.md)",
+          "title": "Shared authoritative brief",
+          "titleZh": "13 套共享的权威事实底稿"
+        },
+        {
+          "url": "examples/tea_campaign_shared/ASSET_CATALOG.md",
+          "label": "19-Asset Kit",
+          "labelZh": "19 项共享物料清单",
+          "title": "Curated 19-asset visual kit",
+          "titleZh": "19 项共享摄影/底图/插画物料清单"
+        },
+        {
+          "url": "examples/tea_campaign_shared/RESIZE_PLAYBOOK.md",
+          "label": "Resize Playbook",
+          "labelZh": "跨尺寸变形手册",
+          "title": "Multi-format adaptation playbook",
+          "titleZh": "跨媒介尺寸重构指南"
+        }
+      ],
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "一叶六境",
+          "desc": "一叶六境特展 · 小红书科普收藏卡 · 国标 GB/T 30766-2014"
+        },
+        {
+          "file": "02_fermentation_ladder.svg",
+          "title": "一张图看懂",
+          "desc": "02 · 发酵阶梯 · 一叶同源 · 六茶发酵光谱"
+        },
+        {
+          "file": "03_green_tea.svg",
+          "title": "绿茶",
+          "desc": "六大茶类图鉴 · 01 / 06 · 清汤绿叶 · 嫩绿明亮"
+        },
+        {
+          "file": "04_white_tea.svg",
+          "title": "白茶",
+          "desc": "六大茶类图鉴 · 02 / 06 · 满披银毫 · 淡杏清亮"
+        },
+        {
+          "file": "05_yellow_tea.svg",
+          "title": "黄茶",
+          "desc": "六大茶类图鉴 · 03 / 06 · 黄叶黄汤 · 橙黄明净"
+        },
+        {
+          "file": "06_oolong_tea.svg",
+          "title": "青茶",
+          "desc": "六大茶类图鉴 · 04 / 06 · 国标称乌龙茶 · 绿叶红镶边 · 琥珀金黄"
+        },
+        {
+          "file": "07_black_tea.svg",
+          "title": "红茶",
+          "desc": "六大茶类图鉴 · 05 / 06 · 红艳明亮 · 干茶乌润"
+        },
+        {
+          "file": "08_dark_tea.svg",
+          "title": "黑茶",
+          "desc": "六大茶类图鉴 · 06 / 06 · 红浓深褐 · 越陈越香"
+        },
+        {
+          "file": "09_brewing_guide.svg",
+          "title": "六大茶类冲泡速查表",
+          "desc": "09 · 收藏速查卡 · 建议截屏留存 · 日常大杯 / 煮饮"
+        }
+      ]
+    },
+    {
+      "id": "ig_portrait_tea_exhibition_carousel",
+      "title": "一叶六境特展 · Instagram 4:5 精选科普轮播（8 张）",
+      "description": "8 张 1080×1350（4:5）Instagram / LinkedIn 精选科普轮播。每帧底部内置清晰的滑屏引导，完整融合 4:3 无裁切宋画双线茶图、29 枚原生 Office 箭形工艺转折图与原生 Excel 冲泡水温柱状图，纯静态交付。",
+      "icon": "📷",
+      "color": "#7A590C",
+      "style": "culture",
+      "styleName": "4:5 Editorial Carousel",
+      "desc": "An 8-card 1080×1350 (4:5) Instagram / LinkedIn editorial carousel with swipe cues, exact 4:3 zero-crop Song tea plates, 29 native Office process arrows, and a verified native Excel temperature chart (static export).",
+      "tags": [
+        "Culture",
+        "Chinese",
+        "Instagram 4:5",
+        "Carousel",
+        "Native Charts",
+        "Static"
+      ],
+      "purposes": [
+        "formats"
+      ],
+      "isNew": true,
+      "campaign": "tea_exhibition_2026",
+      "campaignMeta": {
+        "act": 3,
+        "actOrder": 3,
+        "format": "ig_portrait",
+        "dim": "1080×1350",
+        "ratio": "4:5",
+        "titleShortZh": "4:5 IG 精选轮播",
+        "titleShortEn": "4:5 IG Carousel",
+        "prodLabelZh": "静态社媒轮播 · 4:3 无裁切+原生图表",
+        "prodLabelEn": "Static Carousel · Zero-Crop + Native Chart",
+        "roleZh": "面向海外及双语茶文化社群的 Instagram / LinkedIn 4:5 竖屏滑卡长帖",
+        "roleEn": "8-card 4:5 Instagram / LinkedIn editorial swipe carousel pairing Song album framing, 29 native process arrows, and a native Excel chart",
+        "whyNotStretchZh": "4:5 是社媒信息流屏占比最高的卡片格式；重构为 8 张带 SWIPE 叙事引导的画册滑卡，保留 4:3 无裁切茶图与原生水温图表。",
+        "whyNotStretchEn": "4:5 maximizes feed real estate; redesigned into an 8-card swipe narrative with exact 4:3 zero-crop tea frames, 29 native process arrows, and a native Excel temperature chart.",
+        "cliCommand": "python3 skills/ppt-master/scripts/project_manager.py init ig_portrait_tea_exhibition_carousel --quick-generate --format ig_portrait",
+        "hiddenInAll": true
+      },
+      "folder": "ig_portrait_tea_exhibition_carousel/svg_final",
+      "generatedAt": "2026-12-31",
+      "updatedAt": "2026-12-31T05:00:00Z",
+      "cover": "01_cover.svg",
+      "pptx": "examples/ig_portrait_tea_exhibition_carousel/exports/ig_portrait_tea_exhibition_carousel.pptx",
+      "sourceLinks": [
+        {
+          "url": "examples/ig_portrait_tea_exhibition_carousel/sources/prompt.txt",
+          "label": "Prompt & CLI",
+          "labelZh": "提示词与 CLI 命令",
+          "title": "Prompt & CLI command for this format",
+          "titleZh": "本尺寸提示词与复现命令"
+        },
+        {
+          "url": "examples/tea_campaign_shared/source.md",
+          "label": "Shared Brief (source.md)",
+          "labelZh": "共享权威资料 (source.md)",
+          "title": "Shared authoritative brief",
+          "titleZh": "13 套共享的权威事实底稿"
+        },
+        {
+          "url": "examples/tea_campaign_shared/ASSET_CATALOG.md",
+          "label": "19-Asset Kit",
+          "labelZh": "19 项共享物料清单",
+          "title": "Curated 19-asset visual kit",
+          "titleZh": "19 项共享摄影/底图/插画物料清单"
+        },
+        {
+          "url": "examples/tea_campaign_shared/RESIZE_PLAYBOOK.md",
+          "label": "Resize Playbook",
+          "labelZh": "跨尺寸变形手册",
+          "title": "Multi-format adaptation playbook",
+          "titleZh": "跨媒介尺寸重构指南"
+        }
+      ],
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "一叶六境",
+          "desc": "一叶六境 · 中国六大茶类主题特展 · 中国六大茶类 · 工艺、风味与科学冲泡"
+        },
+        {
+          "file": "02_fermentation_spectrum.svg",
+          "title": "一叶同源：发酵轴线分化六茶",
+          "desc": "皆源于山茶科茶树（Camellia sinensis）鲜叶，因氧化程度与介入时机分途 · 实景 · 杭州龙井生态梯田茶园（同源鲜叶）"
+        },
+        {
+          "file": "03_light_trio.svg",
+          "title": "清韵三境：绿 · 白 · 黄",
+          "desc": "03 / 08 · LIGHT &amp; DELICATE · 品鉴图鉴（上） · 不发酵至轻发酵"
+        },
+        {
+          "file": "04_rich_trio.svg",
+          "title": "醇厚三境：青 · 红 · 黑",
+          "desc": "04 / 08 · RICH &amp; AGED · 品鉴图鉴（下） · 半发酵至微生物后发酵"
+        },
+        {
+          "file": "05_craft_turning_points.svg",
+          "title": "一步之差：六茶核心工艺转折",
+          "desc": "实色箭头 = 决定性转折工序 · 实景 · 传统竹匾摊晾与手工拣剔"
+        },
+        {
+          "file": "06_brewing_science.svg",
+          "title": "科学冲泡：水温与出汤密码",
+          "desc": "06 / 08 · BREWING SCIENCE · 科学冲泡 · 水温区间与首泡节奏"
+        },
+        {
+          "file": "07_seasonal_pairing.svg",
+          "title": "顺时选茶：按季节选对一杯茶",
+          "desc": "07 / 08 · SEASONAL PAIRING · 顺时适口 · 四季与体感选茶指南"
+        },
+        {
+          "file": "08_ending.svg",
+          "title": "一片相同的茶树鲜叶，",
+          "desc": "08 / 08 · EPILOGUE · 一叶六境 · 在温度、时间与微生物的精妙调控下，"
+        }
+      ]
+    },
+    {
+      "id": "ecommerce_detail_tea_exhibition_kit",
+      "title": "一叶六境特展 · 文创六茶品鉴礼盒 1:2 手机详情页（5 屏长图）",
+      "description": "5 屏 750×1500（1:2）博物馆文创微店手机详情页：首屏突出六茶品鉴卖点与国标背书，次屏借 6 枚原生箭形标签与制茶实景建立工艺信任，第 3–4 屏纵向大赏清韵与醇厚六境，末屏嵌入 21 格原生科学冲泡表完成购买转化，纯静态交付。",
+      "icon": "🛍️",
+      "color": "#4E342E",
+      "style": "culture",
+      "styleName": "1:2 Mobile Detail Scroll",
+      "desc": "A 5-slice 750×1500 (1:2) seamless mobile product detail scroll for the museum shop's Six Tea Classes gift box—progressing from hero value hook to craft proof (6 native arrows), 6-tea showcase, and a 21-cell native brewing table (static export).",
+      "tags": [
+        "Culture",
+        "Chinese",
+        "E-Commerce 1:2",
+        "Mobile Scroll",
+        "Native Tables",
+        "Static"
+      ],
+      "purposes": [
+        "formats"
+      ],
+      "isNew": true,
+      "campaign": "tea_exhibition_2026",
+      "campaignMeta": {
+        "act": 3,
+        "actOrder": 4,
+        "format": "ecommerce_detail",
+        "dim": "750×1500",
+        "ratio": "1:2",
+        "titleShortZh": "1:2 文创详情长图",
+        "titleShortEn": "1:2 E-Com Detail",
+        "prodLabelZh": "静态电商长图 · 无缝纵滑+原生冲泡表",
+        "prodLabelEn": "Static Mobile Scroll · Seamless + Native Table",
+        "roleZh": "博物馆文创微店“一叶六境·六大茶类品鉴礼盒”的手机端 5 屏无缝纵向详情页",
+        "roleEn": "5-slice seamless 750×1500 mobile detail page for the museum shop's Six Tea Classes tasting gift box with native brewing table",
+        "whyNotStretchZh": "手机详情页宽仅 750px 且需首屏卖点→工艺背书→六茶品鉴→冲泡参数的连续纵滑转化漏斗；完全按电商长图重构并内置 21 格原生冲泡表。",
+        "whyNotStretchEn": "Mobile product details run 750px wide along a vertical conversion funnel (hook → craft proof → 6-tea showcase → brewing table); rebuilt as 5 seamless slices with a 21-cell native table.",
+        "cliCommand": "python3 skills/ppt-master/scripts/project_manager.py init ecommerce_detail_tea_exhibition_kit --quick-generate --format ecommerce_detail",
+        "hiddenInAll": true
+      },
+      "folder": "ecommerce_detail_tea_exhibition_kit/svg_final",
+      "generatedAt": "2026-12-31",
+      "updatedAt": "2026-12-31T06:06:00Z",
+      "cover": "01_hero_cover.svg",
+      "pptx": "examples/ecommerce_detail_tea_exhibition_kit/exports/ecommerce_detail_tea_exhibition_kit.pptx",
+      "sourceLinks": [
+        {
+          "url": "examples/ecommerce_detail_tea_exhibition_kit/sources/prompt.txt",
+          "label": "Prompt & CLI",
+          "labelZh": "提示词与 CLI 命令",
+          "title": "Prompt & CLI command for this format",
+          "titleZh": "本尺寸提示词与复现命令"
+        },
+        {
+          "url": "examples/tea_campaign_shared/source.md",
+          "label": "Shared Brief (source.md)",
+          "labelZh": "共享权威资料 (source.md)",
+          "title": "Shared authoritative brief",
+          "titleZh": "13 套共享的权威事实底稿"
+        },
+        {
+          "url": "examples/tea_campaign_shared/ASSET_CATALOG.md",
+          "label": "19-Asset Kit",
+          "labelZh": "19 项共享物料清单",
+          "title": "Curated 19-asset visual kit",
+          "titleZh": "19 项共享摄影/底图/插画物料清单"
+        },
+        {
+          "url": "examples/tea_campaign_shared/RESIZE_PLAYBOOK.md",
+          "label": "Resize Playbook",
+          "labelZh": "跨尺寸变形手册",
+          "title": "Multi-format adaptation playbook",
+          "titleZh": "跨媒介尺寸重构指南"
+        }
+      ],
+      "slides": [
+        {
+          "file": "01_hero_cover.svg",
+          "title": "一叶六境",
+          "desc": "一叶六境特展文创 · 国标科普典藏 · 一次品遍中国六大基本茶类"
+        },
+        {
+          "file": "02_craft_spectrum.svg",
+          "title": "一片鲜叶的六种东方风味",
+          "desc": "工艺与发酵光谱 · GB/T 30766-2014 · 发酵程度与关键转折工序，决定茶汤色泽与风味"
+        },
+        {
+          "file": "03_qingyun_three_teas.svg",
+          "title": "清韵三境 · 春夏清润",
+          "desc": "品鉴详览 · 不发酵至轻发酵 · 不发酵 · 80–85℃"
+        },
+        {
+          "file": "04_chunhou_three_teas.svg",
+          "title": "醇厚三境 · 秋冬温润",
+          "desc": "品鉴详览 · 半发酵至后发酵 · 半发酵 · 90–95℃"
+        },
+        {
+          "file": "05_brewing_guide_epilogue.svg",
+          "title": "水火既济 · 科学冲泡指南",
+          "desc": "科学冲泡参数对照 · 工夫盖碗参考 · 工夫首泡与冲泡要点"
+        }
+      ]
+    },
     {
       "id": "ppt169_pritzker_2026_gemini4_neon",
       "title": "Gemini 4 Neon (XHigh) · 七重雕塑构图、六枚建筑手绘与全原生图表",
@@ -2708,6 +4123,1096 @@
       ]
     },
     {
+      "id": "ppt169_luckin_capital_allocation_mckinsey",
+      "title": "瑞幸中国下一轮增长投向哪里？——2027–2028 资本配置决策（麦肯锡 PDF 视觉参考）",
+      "description": "「PDF 视觉参考（全页总览 + 按需高清单页）+ 独立主题一手调研 → 原生可编辑咨询汇报 PPTX」旗舰实战案例（18 页，PPT Master v8.4.1+ Quick Mode，零页数限制）。先以升级后的 inspect-reference 全量扫描 57 页公开麦肯锡简报 PDF（4 张 4×4 分页总览，1.93 秒零正文抽取，100% 内容隔离），精准吸收 P01 弧光封面、P03 50/50 摘要、P04 竖排 Contents 议程、P05 3×3 三色 KPI 方块、P21 深底瀑布、P35 六步红线与 P56 溯源附录等咨询版式原型；再基于瑞幸、星巴克与霸王茶姬 9 份一手 SEC / 发行人财报（核平至千元原表），输出含 10 个原生 Excel 图表（+10 个内嵌工作簿）、3 个原生表格、2 个原生 OMML 数学公式、7 个表达性 Office 预设、18 页演讲稿及董事会克制纯页间切换（零页内动画、翻页即全显）的原生可编辑战略汇报。",
+      "icon": "📊",
+      "color": "#051C2C",
+      "style": "business",
+      "styleName": "PDF Visual Reference · Consulting",
+      "desc": "Flagship end-to-end showcase of PPT Master v8.4.1+'s two-pass PDF visual-reference workflow paired with independent primary research (18 slides, Quick Mode, zero page-count lock). First scans all 57 pages of a public McKinsey briefing PDF via paginated 4x4 overview sheets (1.93s, zero text extraction, 100% content isolation) to adopt authentic boardroom archetypes (P01 luminous-arc cover, P03 50/50 split summary, P04 vertical Contents strip, P05 3x3 chromatic KPI grid, P21 dark pivot waterfall, P35 6-step guardrails, P56 references appendix), then authors a Luckin China 2027–2028 capital allocation deck backed by 9 verified SEC/issuer filings — featuring 10 native Excel charts (+10 embedded workbooks), 3 native PowerPoint tables, 2 native OMML formulas, 7 expressive Office presets, 18 speaker notes, and calm transition-only playback with zero in-slide object builds.",
+      "tags": [
+        "Business",
+        "Chinese",
+        "PDF Reference",
+        "Consulting",
+        "SEC Filings",
+        "Native Charts",
+        "Native Tables",
+        "Native Formula",
+        "Presets",
+        "AI Grounds"
+      ],
+      "purposes": [
+        "capabilities"
+      ],
+      "isNew": true,
+      "folder": "ppt169_luckin_capital_allocation_mckinsey/svg_final",
+      "generatedAt": "2026-12-31",
+      "updatedAt": "2026-12-31T09:52:00Z",
+      "cover": "01_cover.svg",
+      "pptx": "examples/ppt169_luckin_capital_allocation_mckinsey/exports/ppt169_luckin_capital_allocation_mckinsey.pptx",
+      "sourceLinks": [
+        {
+          "url": "examples/ppt169_luckin_capital_allocation_mckinsey/sources/prompt.txt",
+          "label": "Prompt & 2-Pass CLI",
+          "labelZh": "提示词与两阶段 CLI",
+          "title": "Zero page-lock prompt and exact 2-pass inspect-reference CLI pipeline",
+          "titleZh": "不锁页数提示词与完整两阶段 inspect-reference 复现命令"
+        },
+        {
+          "url": "examples/ppt169_luckin_capital_allocation_mckinsey/sources/reference_mckinsey.pdf",
+          "label": "Reference PDF (57p)",
+          "labelZh": "参考麦肯锡 PDF (57页)",
+          "title": "Original 57-page McKinsey visual reference PDF used by inspect-reference",
+          "titleZh": "inspect-reference 实际使用的 57 页麦肯锡视觉参考原件 PDF"
+        },
+        {
+          "url": "examples/ppt169_luckin_capital_allocation_mckinsey/sources/reference_visual_breakdown.md",
+          "label": "PDF Style Breakdown",
+          "labelZh": "参考 PDF 视觉解构",
+          "title": "Public McKinsey PDF link, SHA-256, extracted palette/fonts, and 57-page archetype map",
+          "titleZh": "公开麦肯锡 PDF 链接、SHA-256、色板字体与 57 页原型映射（零内容复用）"
+        },
+        {
+          "url": "examples/ppt169_luckin_capital_allocation_mckinsey/sources/source.md",
+          "label": "SEC Research Brief",
+          "labelZh": "一手财报调研底稿",
+          "title": "Verified research brief reconciled across 9 SEC and issuer filings",
+          "titleZh": "核平自 9 份 SEC / 发行人原件的独立业务底稿"
+        },
+        {
+          "url": "examples/ppt169_luckin_capital_allocation_mckinsey/sources/data_csv.zip",
+          "label": "13 Reconciled CSVs",
+          "labelZh": "13 份核平 CSV 数据",
+          "title": "Download all 13 reconciled primary financial and decision tables (CSV)",
+          "titleZh": "下载全部 13 份核平至千元原表的财务与决策数据（CSV）"
+        }
+      ],
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "瑞幸中国下一轮增长投向哪里？",
+          "desc": "2027–2028 年自提、外送与开店的资本配置决策 · 38,909 店、−11.1% 同店与 +55.1% 营业利润的经营悖论"
+        },
+        {
+          "file": "02_executive_summary.svg",
+          "title": "执行摘要：先批成熟商圈对照试点，新增网点按现金流逐批过会",
+          "desc": "左半白底三项财报矛盾诊断 + 右半深海蓝四步资本释放方案与 G1–G4 门控"
+        },
+        {
+          "file": "03_contents_overview.svg",
+          "title": "Contents · 汇报议程总览",
+          "desc": "沿“规模与盈利背离 → 利润桥与配送真相 → 同业量价与结构 → 配置方案与门控”四步形成董事会决议"
+        },
+        {
+          "file": "04_fact_base_kpi.svg",
+          "title": "核心基线事实速览（FY2025–2026Q3）",
+          "desc": "深海蓝 3×3 三色分层 KPI 方块矩阵：体量规模、扩店同店背离与单季利润配送真相"
+        },
+        {
+          "file": "05_revenue_vs_profit.svg",
+          "title": "两年集团收入年增 40.7%，显著快于营业利润 29.6% 的复合增速",
+          "desc": "Exhibit 1 · FY23–FY25 合并净收入与营业利润率原生双轴组合图 + PRC 99.42% 与装修口径边界"
+        },
+        {
+          "file": "06_network_vs_sssg.svg",
+          "title": "全球自营店数同比大增 34.5%，但自营同店销售已连降三季至 −11.1%",
+          "desc": "Exhibit 2A/2B · 七季门店结构堆叠柱图 + 重述可比同店折线图（峰谷回落 25.4 pp）"
+        },
+        {
+          "file": "07_self_store_economics.svg",
+          "title": "自营每百元收入利润回升 5.8 元，利润率变化贡献显著大于收入变化",
+          "desc": "Exhibit 3A/3B · 自营店级营业利润原生瀑布桥 + 每百元盈利原生表格与期末店敏感性边界"
+        },
+        {
+          "file": "08_gaap_op_waterfall.svg",
+          "title": "26Q3 营业利润增 9.79 亿元，仅配送费用下降即贡献 11.00 亿元",
+          "desc": "Exhibit 4 · 深海蓝 11 项 GAAP 合并营业利润瀑布桥（千元核平，单季占 112.3% vs 前九月 39.7%）"
+        },
+        {
+          "file": "09_delivery_sustainability.svg",
+          "title": "上半年配送支出仍在同比增加，第三季度反转不可直接外推全年",
+          "desc": "Exhibit 5 · 26Q1–9M26 配送费用桥接项 vs 营业利润同比增量原生分组柱图与高基数警示"
+        },
+        {
+          "file": "10_delivery_revenue_offset.svg",
+          "title": "配送费用降 11.00 亿元的同时，联营配送服务费收入也减少 2.60 亿元",
+          "desc": "Exhibit 6 · 配送费用与联营/产品配送收入联动对照 + 严禁简单轧差的试点核算铁律"
+        },
+        {
+          "file": "11_starbucks_china_check.svg",
+          "title": "星巴克中国交易增 2.1% 但客单降 1.6%，验证低价换量的结构性分化风险",
+          "desc": "Exhibit 7 · 左白右深蓝对开：FY25Q2 vs FY26Q2 同店量价拆解与 2026-04-02 中国合资会计断点"
+        },
+        {
+          "file": "12_chagee_peer_check.svg",
+          "title": "霸王茶姬大中华区同店 GMV 转正至 +2.1%，伴随自营扩编与加盟净减",
+          "desc": "Exhibit 8A/8B · 五季门店结构演变 + 同店 GMV 拐点折线 + 跨公司 GMV 对比禁区"
+        },
+        {
+          "file": "13_priority_matrix.svg",
+          "title": "优先验证自提与外送分层，空白商圈逐点审批，暂缓密集加店与普补",
+          "desc": "Exhibit 9 · 2027–2028 增长资本配置优先级原生决策矩阵（P1 / P2 / 暂缓与三项核心原则）"
+        },
+        {
+          "file": "14_experiment_design.svg",
+          "title": "以商圈为单元跑三组对照试验，用双差分贡献与增量 NPV 双门槛把关",
+          "desc": "Exhibit 10 · 三臂商圈实验流程（原生 Office 预设）+ 双差分与增量 NPV 原生 OMML 数学公式"
+        },
+        {
+          "file": "15_roadmap_gates.svg",
+          "title": "未来 18 个月设置四次阶段评审，任一门控未过关即暂停下一批放量",
+          "desc": "Exhibit 11 · G1–G4 燕尾箭阶段脊骨（原生预设）+ 四阶段门控交付与退出机制原生表格"
+        },
+        {
+          "file": "16_risk_guardrails.svg",
+          "title": "试点与放量前须锁死六项风控与核算红线，防止局部优化伤害全盘现金流",
+          "desc": "深海蓝无框六项青蓝大数字红线：防套利、防一刀切、计联营抵减、补全 CAPEX、锁归因、设补贴预警"
+        },
+        {
+          "file": "17_board_resolution.svg",
+          "title": "本次仅授权验证准备，下一次凭对账结果与预算上限正式决策",
+          "desc": "董事会四柱编号授权框架（既有预算内准备 / CFO 先定上限 / G1 过关启动 / 保留扩张权）与 G1 复会材料包"
+        },
+        {
+          "file": "18_references_appendix.svg",
+          "title": "附录：一手公开财报索引与核心会计口径边界",
+          "desc": "9 份 SEC / 发行人原件索引（[L1–L5, S5–S8, C2]）与四项不可逾越的会计统计边界声明"
+        }
+      ]
+    },
+    {
+      "id": "ppt169_kindergarten_health_storybook_narrated",
+      "title": "打败看不见的小怪兽！—— 幼儿园家长进课堂 · 传染病预防绘本有声课件",
+      "description": "「日常高共鸣生活场景 + v8.4.1+ 水彩绘本插画 + AI 手绘立体艺术字 + 温柔妈妈配音与 SRT 语义对齐动画/Morph」旗舰标杆（11 页，PPT Master v8.4.1+ Quick Mode + `video-design` + `generate-audio`）。模拟妈妈受邀参加幼儿园「家长助教日」给 4–6 岁中大班小朋友讲流感/手足口/诺如预防：封面「打败看不见的小怪兽！」与结语「我是卫生小卫士！」采用 AI 透明手绘立体艺术字，内页采用零掉字的 `STHupo` 华文琥珀标题 + `KaiTi` 楷体手写感正文，配 12 个自定义透明水彩角色道具切片与 1 个 20 秒洗手时长原生 Excel 图表；全册内嵌 `edge-tts`（`zh-CN-XiaoxiaoNeural`）5 分 41 秒温柔妈妈故事配音与 117 条字幕 cue，含 2 组童趣 Morph（P04→P05 肥皂泡泡骑士大浪冲走三只小怪兽、P10→P11 卫生小卫士勋章飞跃主位）及 54 处精确锚定语音节点的同步动画，开全屏即自动讲完一整本绘本动画。",
+      "icon": "🧼",
+      "color": "#E25822",
+      "style": "education",
+      "styleName": "Storybook · Narrated & Animated",
+      "desc": "Relatable everyday-life flagship showcasing PPT Master v8.4.1+'s picture-book illustration, AI decorative lettering, warm Chinese storytelling narration, and SRT cue-synced playful motion (11 slides, Quick Mode + video-design + generate-audio). Built for a mom visiting her child's kindergarten class to teach 4–6 year olds how to defeat flu, HFMD, and norovirus: custom hand-painted 3D Chinese AI lettering on cover & closing, portable STHupo + KaiTi storybook typography, 12 transparent watercolor character/prop slices, 1 native Excel 20-second handwashing chart, 5m41s of embedded edge-tts (zh-CN-XiaoxiaoNeural) narration + 117 SRT subtitle cues, 2 playful Morph transitions (soap-bubble wave banishing 3 germs; golden star badge zooming center stage), and 54 speech-synced animation cues.",
+      "tags": [
+        "Education",
+        "Chinese",
+        "Everyday Life",
+        "Narrated",
+        "Audio",
+        "Full Motion",
+        "Morph",
+        "AI Illustration",
+        "Decorative Lettering",
+        "Native Charts"
+      ],
+      "purposes": [
+        "capabilities"
+      ],
+      "isNew": true,
+      "folder": "ppt169_kindergarten_health_storybook_narrated/svg_final",
+      "generatedAt": "2026-12-31",
+      "updatedAt": "2026-12-31T10:33:00Z",
+      "cover": "01_cover.svg",
+      "pptx": "examples/ppt169_kindergarten_health_storybook_narrated/exports/ppt169_kindergarten_health_storybook_narrated.pptx",
+      "sourceLinks": [
+        {
+          "url": "examples/ppt169_kindergarten_health_storybook_narrated/sources/prompt.txt",
+          "label": "Prompt & CLI",
+          "labelZh": "提示词与 CLI 命令",
+          "title": "Kindergarten health storybook prompt and audio-sync pipeline",
+          "titleZh": "绘本有声课件提示词与音画同步流程"
+        },
+        {
+          "url": "examples/ppt169_kindergarten_health_storybook_narrated/sources/source.md",
+          "label": "CDC Health Brief",
+          "labelZh": "儿科防控资料底稿",
+          "title": "Kindergarten infectious disease prevention & 7-step handwashing brief",
+          "titleZh": "幼儿园传染病预防与 WHO 七步洗手底稿"
+        },
+        {
+          "url": "examples/ppt169_kindergarten_health_storybook_narrated/audio/total.srt",
+          "label": "Subtitles (total.srt)",
+          "labelZh": "合并时间轴字幕 (SRT)",
+          "title": "Merged 11-slide SRT timeline with 117 synced narration cues",
+          "titleZh": "11 页 117 条语音时间轴合并字幕"
+        },
+        {
+          "url": "examples/ppt169_kindergarten_health_storybook_narrated/narration_animations.json",
+          "label": "Synced Motion JSON",
+          "labelZh": "音画对齐动效配置",
+          "title": "Derived narration_animations.json syncing 54 groups to SRT cues",
+          "titleZh": "54 处精确锚定语音节点的动效配置文件"
+        }
+      ],
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "打败看不见的小怪兽！—— 卫生小卫士大冒险",
+          "desc": "幼儿园家长进课堂 · 乐乐妈妈讲故事 · 卫生小卫士大冒险 · 给中大班小朋友的预防传染病绘本课"
+        },
+        {
+          "file": "02_three_germs.svg",
+          "title": "嘘——认识三位淘气“小怪兽”！",
+          "desc": "故事开始 · 认识它们 · 它们长得超级小、肉眼看不见，却最爱偷偷溜进幼儿园捣乱 · 喷嚏怪 · 流感小紫"
+        },
+        {
+          "file": "03_hiding_places.svg",
+          "title": "小怪兽最爱藏在哪里呀？",
+          "desc": "小侦探 · 找一找 · 门把手与电灯开关 · 大家每天进进出出都要摸很多次的地方"
+        },
+        {
+          "file": "04_soap_weapon_ready.svg",
+          "title": "肥皂泡泡骑士来啦！",
+          "desc": "魔法武器一 · 出动 · 哎呀不好啦！三只小怪兽正在没洗干净的小手上开派对呢！ · 小怪兽的捣乱派对"
+        },
+        {
+          "file": "05_bubbles_wash_away.svg",
+          "title": "呼——泡泡大浪冲走小怪兽！",
+          "desc": "魔法大胜利！ · 绵密肥皂泡泡 + 哗啦啦流动清水，让三只小怪兽全都滑跑啦！ · 小手又香又干净！"
+        },
+        {
+          "file": "06_seven_steps_part1.svg",
+          "title": "七步洗手魔法歌：内 · 外 · 夹 · 弓",
+          "desc": "七步洗手歌 · 上半场 · 伸出两只小手手，跟着乐乐妈妈边唱边做前四个魔法动作！ · 第 1 步"
+        },
+        {
+          "file": "07_seven_steps_part2_timer.svg",
+          "title": "大 · 立 · 腕，搓满 20 秒！",
+          "desc": "七步洗手歌 · 下半场 + 计时 · 学会最后三步，唱完两遍《生日快乐歌》，小怪兽就彻底拜拜啦 · 第 5 步 · 转转大拇指"
+        },
+        {
+          "file": "08_elbow_superhero.svg",
+          "title": "变身“肘窝超人”挡喷嚏！",
+          "desc": "魔法武器二 · 超人绝招 · 鼻子痒痒马上要打“阿嚏”时，千万别用小手捂，快亮出超人绝招！ · 弯起手肘内侧 · 牢牢挡住口鼻！"
+        },
+        {
+          "file": "09_super_energy.svg",
+          "title": "让身体每天充满“超能量”！",
+          "desc": "魔法武器三 · 防御盾牌 · 新鲜清风、彩虹营养和香甜睡眠，让身体自带最强隐形盾牌！ · 开窗晒太阳"
+        },
+        {
+          "file": "10_quiz_challenge.svg",
+          "title": "小卫士闯关大考验！",
+          "desc": "课堂互动 · 闯关游戏 · 小朋友们举起小手一起抢答，闯过三关就能召唤闪亮勋章！ · 玩完滑梯回教室准备吃水果，"
+        },
+        {
+          "file": "11_guardian_badge.svg",
+          "title": "我是卫生小卫士！—— 恭喜全部闯关成功",
+          "desc": "恭喜全部闯关成功！ · ① 勤洗手 · 搓满20秒 · ② 挡喷嚏 · 肘窝超人"
+        }
+      ]
+    },
+    {
+      "id": "ppt169_hs_math_derivative_guided",
+      "title": "高中数学公开课《5.1.2 导数的概念及其几何意义》（教师备课 · Guided Mode 完整闭环）",
+      "description": "「教师公开课教案与课堂课件一体化 + v8.4.1+ Guided Mode 完整闭环」实战标杆（13 页，完整附 `design_spec.md` 10 节规划与 `compile-lock` 编译的约束锁 `spec_lock.md`）。基于人教 A 版高二数学选择性必修第二册 45 分钟市级公开课教案打造：全册采用教室深石板黑板 + 温润坐标方格纸视觉体系，内置 **15 组原生可编辑 OMML 数学公式**、1 个双侧数值收敛原生 Excel 折线图（10/10 数据点）、1 个「在点处 vs 过点」高考高频易错五维原生 PowerPoint 表格（18/18 单元格）、精确单贝塞尔抛物线割线→切线 **Morph 动态旋转**、三次函数 `y=x³-3x` 多交点反例图、随堂快测课堂 `on-click` 分步揭晓答案、真实教室三区结构化黑板板书全景及 45 分钟完整授课逐字稿。",
+      "icon": "📐",
+      "color": "#14283D",
+      "style": "education",
+      "styleName": "Guided Mode · High School Math",
+      "desc": "End-to-end Guided Mode flagship for everyday teacher lesson planning (13 slides, shipping full 10-section design_spec.md and compiled constraint-first spec_lock.md). Built from a 45-minute Senior High School Mathematics open-class lesson plan (Derivative & Geometric Meaning): alternates classroom chalkboard anchors with glare-free archival graph-paper spreads, featuring 15 native editable OMML calculus equations, 1 dual-sided convergence native Excel chart (10/10 points), 1 five-dimension exam comparison native PowerPoint table (18/18 cells), an exact single-Bezier parabola secant-to-tangent Morph rotation, cubic counterexample plot, classroom click-to-reveal quick quizzes, a three-zone blackboard summary, and complete 45-minute teacher speaking notes.",
+      "tags": [
+        "Education",
+        "Chinese",
+        "Everyday Life",
+        "Guided Mode",
+        "Native Formulas",
+        "Native Charts",
+        "Native Tables",
+        "Morph",
+        "Classroom Quiz"
+      ],
+      "purposes": [
+        "capabilities"
+      ],
+      "isNew": true,
+      "folder": "ppt169_hs_math_derivative_guided/svg_final",
+      "generatedAt": "2026-12-31",
+      "updatedAt": "2026-12-31T10:11:00Z",
+      "cover": "01_cover.svg",
+      "pptx": "examples/ppt169_hs_math_derivative_guided/exports/ppt169_hs_math_derivative_guided.pptx",
+      "sourceLinks": [
+        {
+          "url": "examples/ppt169_hs_math_derivative_guided/sources/hs_math_derivative_lesson_plan.md",
+          "label": "Lesson Plan Source",
+          "labelZh": "45分钟公开课教案",
+          "title": "Complete 45-minute high school math open-class lesson plan",
+          "titleZh": "完整高二数学 45 分钟市级公开课教案底稿"
+        },
+        {
+          "url": "examples/ppt169_hs_math_derivative_guided/design_spec.md",
+          "label": "design_spec.md",
+          "labelZh": "10节设计规范 (Guided)",
+          "title": "Full 10-section Guided Mode design_spec.md with (Reference) open sections",
+          "titleZh": "Guided Mode 完整 10 节 design_spec.md"
+        },
+        {
+          "url": "examples/ppt169_hs_math_derivative_guided/spec_lock.md",
+          "label": "spec_lock.md",
+          "labelZh": "编译约束锁 (Lock)",
+          "title": "Deterministically compiled constraint-first spec_lock.md",
+          "titleZh": "compile-lock 确定性编译的约束锁 spec_lock.md"
+        },
+        {
+          "url": "examples/ppt169_hs_math_derivative_guided/sources/prompt.txt",
+          "label": "Prompt & Guided CLI",
+          "labelZh": "提示词与 Guided 命令",
+          "title": "Guided Mode prompt and compile-lock / quick-verify CLI",
+          "titleZh": "Guided Mode 提示词与完整 CLI"
+        }
+      ],
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "导数的概念及其几何意义",
+          "desc": "人教 A 版 · 选择性必修第二册 · 第五章 · 5.1.2 公开示范课（45 分钟） · 从平均变化率的极限，到局部“以直代曲”的微积分思维"
+        },
+        {
+          "file": "02_context_dual_hooks.svg",
+          "title": "从跳水瞬时速度到抛物线割线：藏着同一个数学秘密？",
+          "desc": "环节一 · 0–5 分钟 · 物理线索：高台跳水运动员的瞬时速度 · 高度随时间变化"
+        },
+        {
+          "file": "03_derivative_definition.svg",
+          "title": "概念建构：函数在 x = x₀ 处的导数定义与三步求导法",
+          "desc": "环节二 · 5–11 分钟 · 严格数学定义（人教 A 版 P64） · 若当 Δx → 0 时，平均变化率 Δy/Δx 无限趋近于一个确定的值，则称 y = f(x) 在 x = x₀ 处可导，"
+        },
+        {
+          "file": "04_numeric_convergence.svg",
+          "title": "数值实证：f(x) = x² 在 x₀ = 1 处双侧收敛于极限 k = 2",
+          "desc": "环节二 · 11–15 分钟 · 双侧逼近数据（k = 2 + Δx） · 步长 |Δx|"
+        },
+        {
+          "file": "05_geometry_secant_state1.svg",
+          "title": "几何直观（一）：当 Δx = 1.5 时，割线 PP₁ 穿过曲线",
+          "desc": "环节三 · 15–19 分钟 · y = x² · Δx = 1.5"
+        },
+        {
+          "file": "06_geometry_tangent_morph.svg",
+          "title": "几何直观（二）：Δx → 0，割线极限位置即切线 PT",
+          "desc": "环节三 · 19–22 分钟 · Δx=1.5 (k=3.5) · Δx=0.5 (k=2.5)"
+        },
+        {
+          "file": "07_local_linearity_counterexample.svg",
+          "title": "思想升华：局部“以直代曲”与打破切线“唯一交点”误区",
+          "desc": "环节三 · 22–25 分钟 · 一、微积分核心思想：局部“以直代曲” · 在切点附近不断放大"
+        },
+        {
+          "file": "08_section_examples.svg",
+          "title": "04",
+          "desc": "第四环节 · 25–37 分钟 · 例题精讲与高考易错辨析 · 一字之差，思路天壤之别：求切线前，必先辨明已知点是否为切点"
+        },
+        {
+          "file": "09_examples_at_vs_through.svg",
+          "title": "同曲线双题板演：在点 P(1, 1) 处 vs 过点 Q(2, 3)",
+          "desc": "环节四 · 25–33 分钟 · 例 1（基础巩固）：求曲线 y = x² 在点 P(1, 1) 处的切线方程 · 分析：点 P(1, 1) 在曲线上且题意明确为“在点 P 处”，故 P 即为唯一切点。"
+        },
+        {
+          "file": "10_exam_comparison_table.svg",
+          "title": "高考避坑指南：“在点处切线”与“过点切线”五维对照",
+          "desc": "环节四 · 33–37 分钟 · 对比维度 · 类型一：在点 P(x₀, y₀) 处的切线"
+        },
+        {
+          "file": "11_classroom_quick_quiz.svg",
+          "title": "随堂达标快测：3 分钟检验本节两大核心素养",
+          "desc": "环节五 · 37–40 分钟 · 快测 1 · 导数定义凑配系数 · 已知函数 f(x) 在 x₀ 处可导，且满足下方极限等式，"
+        },
+        {
+          "file": "12_blackboard_summary.svg",
+          "title": "课堂小结：本节 45 分钟三区结构化板书全景",
+          "desc": "环节五 · 40–43 分钟 · 左区 · 概念建构与三步法 · 1. 平均变化率 → 瞬时变化率"
+        },
+        {
+          "file": "13_homework_and_closing.svg",
+          "title": "分层实践作业：把“以直代曲”的数学视野带出教室",
+          "desc": "环节五 · 43–45 分钟 · 基础巩固（必做） · 教材 P70 练习第 1–3 题"
+        }
+      ]
+    },
+    {
+      "id": "ppt169_jilin_geohazard_rules_beautify",
+      "title": "吉林省地质灾害治理工程项目管理办法 · 政策解读（1:1 美化前后对照）",
+      "description": "严苛 1:1 Beautify 实战标杆（20 页，PPT Master v8.4.1+ Quick Mode，随包附原始丑稿 PPTX 与 Before 总览图）。基于吉林省自然资源厅 20 页真实政策解读原稿重构：页数与页序 1:1、`beautify_inventory.py --verify` 逐字核验 5,797/5,797 字符零增删；遵循源稿色相 + 单位 VI 锚定规范，将原稿刺眼默认蓝/红同色系提纯为「自然资源政务蓝 `#0C4E86` + 生态青绿 `#128062` + 清透冷白底」（克制暗红仅标法定红线与法定时限），中位字号 15.0pt、8 张原图修正比例完整保留、升级 2 个原生 PowerPoint 表格（P10/P16）+ 22 个原生互锁 Preset + 20 页政务宣贯讲稿，纯 fade 切页（0 页内动画、0 Morph）。",
+      "icon": "🏔️",
+      "color": "#0C4E86",
+      "style": "business",
+      "styleName": "Beautify · 自然资源蓝绿 VI",
+      "desc": "Flagship strict 1:1 Beautify before/after showcase (20 slides, PPT Master v8.4.1+ Quick Mode, shipping the real ugly source PPTX and before contact sheet under sources/). Rebuilds a public Jilin Department of Natural Resources policy deck 1:1 with 5,797/5,797 characters verified verbatim (0 added, 0 missing), harmonizing raw Office defaults within the agency's authentic Natural Resources Cobalt Blue (#0C4E86) & Ecological Green (#128062) VI identity (restrained crimson reserved for statutory redlines/deadlines), median 15.0pt typography, 8 proportion-corrected original figures, 2 native PowerPoint tables, 22 interlocking native presets, 20 speaker notes, and calm fade-only transitions (0 object builds, 0 Morph).",
+      "tags": [
+        "Government",
+        "Chinese",
+        "Beautify",
+        "Before/After",
+        "1:1 Verbatim",
+        "Native Tables",
+        "Presets"
+      ],
+      "purposes": [
+        "capabilities"
+      ],
+      "isNew": true,
+      "folder": "ppt169_jilin_geohazard_rules_beautify/svg_final",
+      "generatedAt": "2026-12-31",
+      "updatedAt": "2026-12-31T09:45:00Z",
+      "cover": "01_cover.svg",
+      "pptx": "examples/ppt169_jilin_geohazard_rules_beautify/exports/ppt169_jilin_geohazard_rules_beautify.pptx",
+      "sourceLinks": [
+        {
+          "url": "examples/ppt169_jilin_geohazard_rules_beautify/sources/jilin_geohazard_project_rules_policy.pptx",
+          "label": "Before Source (.pptx)",
+          "labelZh": "美化前原稿 (.pptx)",
+          "title": "Original unedited 20-slide Jilin Geohazard policy PPTX",
+          "titleZh": "美化前的真实 20 页吉林省自然资源厅原稿 PPTX"
+        },
+        {
+          "url": "examples/ppt169_jilin_geohazard_rules_beautify/sources/before_contact_sheet.png",
+          "label": "Before 20p Preview",
+          "labelZh": "原稿 20 页对比图",
+          "title": "20-slide contact sheet of the original before deck",
+          "titleZh": "原稿 20 页总览图，可直接与美化后对比"
+        },
+        {
+          "url": "examples/ppt169_jilin_geohazard_rules_beautify/sources/prompt.txt",
+          "label": "Prompt & Verify CLI",
+          "labelZh": "提示词与核验命令",
+          "title": "Prompt and strict 1:1 beautify_inventory --verify CLI commands",
+          "titleZh": "复现提示词与严苛 1:1 逐字核验 CLI"
+        }
+      ],
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "吉林省地质灾害治理工程项目管理办法",
+          "desc": "吉林省自然资源厅 · Department of Natural Resources of Jilin Province · 政策解读"
+        },
+        {
+          "file": "02_toc.svg",
+          "title": "出台背景",
+          "desc": "吉林省自然资源厅 · Department of Natural Resources · of Jilin Province"
+        },
+        {
+          "file": "03_background.svg",
+          "title": "一、出台背景",
+          "desc": "背景 · 介绍 · 为规范省级以上（含省级）地质灾害治理工程项"
+        },
+        {
+          "file": "04_policy_basis.svg",
+          "title": "二、政策依据",
+          "desc": "1.《地质灾害防治条例》（国务院令第394号） · 2.《政府投资条例》（国务院令第712号） · 3.《国务院关于加强地质灾害防治工作的决定》（国发〔2011〕20号）"
+        },
+        {
+          "file": "05_framework.svg",
+          "title": "三、主体框架",
+          "desc": "《办法》共七章28条，分别为总则、项目库建设、项目实施、项目验收、工程运行管护、监督检查和附则。 · 内容要点为：1.严格项目入库流程；2.明确各级任务职责；3.规范项目验收程序；4.细化工程运行管护；5.加强项目监督检查。 · 总则"
+        },
+        {
+          "file": "06_reserve_bank_flow.svg",
+          "title": "四、规范内容",
+          "desc": "第三章 项目实施 · 第六条 省自然资源厅负责组织建立省级地质灾害治理工程项目库（以下简称项目库），除灾情险情特别严重的突发情形外， · 未入库项目不予立项。具体入库流程如下："
+        },
+        {
+          "file": "07_authorities_principles.svg",
+          "title": "四、规范内容",
+          "desc": "第三章 项目实施 · 各级自然资源主管部门主要职责 · 第七条 各级自然资源主管部门应在当地政府的领导下，切实"
+        },
+        {
+          "file": "08_survey_duties.svg",
+          "title": "四、规范内容",
+          "desc": "第三章 项目实施 · 第九条：勘查单位在项目实施过程中职责 · 针对地质环境条件、致灾"
+        },
+        {
+          "file": "09_design_duties.svg",
+          "title": "03",
+          "desc": "四、规范内容 · 第三章 项目实施 · 第十条：设计单位在项目实施过程中职责"
+        },
+        {
+          "file": "10_design_review_changes.svg",
+          "title": "四、规范内容",
+          "desc": "第三章 项目实施 · 第11-13条 对项目设计的其它要求 · 第十一条 由市、县级自然资源主管部"
+        },
+        {
+          "file": "11_construction_duties.svg",
+          "title": "01",
+          "desc": "四、规范内容 · 第三章 项目实施 · 第十四条：施工单位在项目实施过程中职责"
+        },
+        {
+          "file": "12_construction_prohibitions.svg",
+          "title": "四、规范内容",
+          "desc": "第三章 项目实施 · 对项目施工单位的其它要求 · 第十五条 地质灾害治理工程实行施工总承包制，施工单位不得将其承接的工程进行转包或者违法分包。"
+        },
+        {
+          "file": "13_supervision_duties.svg",
+          "title": "四、规范内容",
+          "desc": "第三章 项目实施 · 第十七条：监理单位在项目实施过程中职责 · 全过程监理"
+        },
+        {
+          "file": "14_standards_archives_timeline.svg",
+          "title": "四、规范内容",
+          "desc": "第三章 项目实施 · 第十八条 · 项目的勘查、设计成果以及施工组织方案、监理规划等技术文件，应当符合相关法律、法规、"
+        },
+        {
+          "file": "15_acceptance_process.svg",
+          "title": "四、规范内容",
+          "desc": "第四章 项目验收（第二十一条） · 01 · 自行检验"
+        },
+        {
+          "file": "16_acceptance_checklist.svg",
+          "title": "四、规范内容",
+          "desc": "第四章 项目验收（第二十一条） · 项目验收参建单位提交资料清单 · 1.项目立项批准文件及任务书；"
+        },
+        {
+          "file": "17_operation_maintenance.svg",
+          "title": "四、规范内容",
+          "desc": "第五章 工程运行管护（第二十二条） · 施工单位在向建设单位提交工程竣工验收报告时，应当出具工程质量保修书。质量保修书中应当明确地质灾害治理工程 · 的保修范围、保修期限和保修责任等，保修期限以施工合同约定为准，自竣工验收通过之日起计算。国家对保修期限有"
+        },
+        {
+          "file": "18_supplementary_provisions.svg",
+          "title": "第二十七条",
+          "desc": "四、规范内容 · 第七章 附则 · 本办法由省自然资源厅负责解释。市、县级自然"
+        },
+        {
+          "file": "19_key_features.svg",
+          "title": "五、主要特点",
+          "desc": "项目选择精准化 · 《办法》明确了项目支持的范 · 围、入库流程、专家评审论证"
+        },
+        {
+          "file": "20_closing.svg",
+          "title": "吉林省自然资源厅",
+          "desc": "Department of Natural Resources of Jilin Province · 地址：吉林省长春市长春大街518号"
+        }
+      ]
+    },
+    {
+      "id": "ppt169_microgrid_rfp_mixed_folder",
+      "title": "华东智造园 · 零碳微电网与光储一体化改造投标方案（杂乱文件夹一键摄入）",
+      "description": "「多格式杂乱真实文件夹 → B2B 投标答辩 PPT」全链路实战标杆（14 页，PPT Master v8.4.1+ Quick Mode）。直接把真实业务场景的混合原料目录（3 个 Sheet 的 Excel 光储测算表 `.xlsx` + Word 版 RFP 与现场踏勘纪要 `.docx` + 老板口头要求 `.txt` + 5 张实拍图，原件全部附在 `sources/raw_bundle/`）经 `import-sources` 一次性结构化吸收，输出面向评标委员会的 14 页方案：含 4 个原生 Excel 图表（53/53 数据点精确对齐）、2 个原生 PowerPoint 表格（87/87 单元格）、1 组原生 OMML 度电成本公式、15 个原生 Preset、14 页评标答辩讲稿与纯 fade 切页（0 页内动画、0 Morph）。",
+      "icon": "⚡",
+      "color": "#0F5132",
+      "style": "business",
+      "styleName": "Mixed Folder · B2B Proposal",
+      "desc": "End-to-end messy mixed-folder intake showcase (14 slides, PPT Master v8.4.1+ Quick Mode). Ingests a realistic unstructured bid folder — a 3-sheet Excel energy & ROI workbook (.xlsx), a Word RFP & site-survey minutes document (.docx), informal executive notes (.txt), and 5 documentary site photos (all raw originals bundled under sources/raw_bundle/) — via import-sources into an executive zero-carbon microgrid & PV-BESS bid defense deck featuring 4 native Excel charts (53/53 points), 2 native PowerPoint tables (87/87 cells), 1 native OMML LCOE formula, 15 native presets, 14 speaker notes, and calm fade-only transitions.",
+      "tags": [
+        "Business",
+        "Chinese",
+        "Mixed Folder",
+        "XLSX + DOCX",
+        "B2B Proposal",
+        "Native Charts",
+        "Native Tables",
+        "Native Formula",
+        "Real Photography"
+      ],
+      "purposes": [
+        "capabilities"
+      ],
+      "isNew": true,
+      "folder": "ppt169_microgrid_rfp_mixed_folder/svg_final",
+      "generatedAt": "2026-12-31",
+      "updatedAt": "2026-12-31T08:40:00Z",
+      "cover": "01_cover.svg",
+      "pptx": "examples/ppt169_microgrid_rfp_mixed_folder/exports/ppt169_microgrid_rfp_mixed_folder.pptx",
+      "sourceLinks": [
+        {
+          "url": "examples/ppt169_microgrid_rfp_mixed_folder/sources/prompt.txt",
+          "label": "Prompt & CLI",
+          "labelZh": "提示词与 CLI 命令",
+          "title": "Mixed-folder intake prompt and CLI workflow",
+          "titleZh": "多格式目录摄入提示词与复现命令"
+        },
+        {
+          "url": "examples/ppt169_microgrid_rfp_mixed_folder/sources/raw_bundle/园区用电与光储测算_2026.xlsx",
+          "label": "Raw Excel (.xlsx)",
+          "labelZh": "原始测算表 (.xlsx)",
+          "title": "3-sheet Excel financial and energy model",
+          "titleZh": "原始 3-Sheet 园区用电与光储财务测算 Excel"
+        },
+        {
+          "url": "examples/ppt169_microgrid_rfp_mixed_folder/sources/raw_bundle/客户RFP需求与现场踏勘纪要.docx",
+          "label": "Raw RFP (.docx)",
+          "labelZh": "原始 RFP 纪要 (.docx)",
+          "title": "Customer RFP requirements and site survey minutes",
+          "titleZh": "原始客户 RFP 需求与现场踏勘纪要 Word"
+        },
+        {
+          "url": "examples/ppt169_microgrid_rfp_mixed_folder/sources/raw_bundle/老板口头要求.txt",
+          "label": "Executive Notes (.txt)",
+          "labelZh": "老板口头要求 (.txt)",
+          "title": "Raw executive redlines and bid priorities",
+          "titleZh": "老板口头底线与标书侧重要求原件"
+        }
+      ],
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "华东智造园零碳微电网",
+          "desc": "HZZY-RFP-2026-0418 · EPC 交钥匙终审述标方案 · 与光储一体化改造方案 · 4.8 MWp 轻量化光伏 · 4 MW / 8 MWh 液冷储能 · 智慧 EMS"
+        },
+        {
+          "file": "02_executive_summary.svg",
+          "title": "711.94 万元",
+          "desc": "EXECUTIVE SUMMARY · 投标核心摘要与评标价值响应 · 2,550 万元 EPC 交钥匙改造：零补贴 3.64 年回本，同步闭合过载与绿电红线 · 首年净现金流 / 10 年 IRR"
+        },
+        {
+          "file": "03_act1_diagnosis_divider.svg",
+          "title": "01",
+          "desc": "SECTION 01 · DIAGNOSTICS & URGENCY · 园区用电诊断与改造紧迫性 · 高电价峰段负荷、主变过载告警与欧洲供应链绿电门槛三重叠"
+        },
+        {
+          "file": "04_load_and_tariff_pain.svg",
+          "title": "峰段占比 51.3% 推高电费至 1,650 万元，7–8 月峰值突破 4,600 kW 红线",
+          "desc": "01 · LOAD PROFILE & TARIFF PAIN · 园区负荷特征与电费痛点诊断 · 2025 年月度总用电量（MWh）与月度最大需量（kW）双轴实测 · 全年总用电 18,460 MWh · 7–8 月峰值达 4,620 / 4,680 kW 连续越限"
+        },
+        {
+          "file": "05_five_redlines_compliance.svg",
+          "title": "以航测与现场踏勘数据为基准，逐项闭合五项评标一票否决红线",
+          "desc": "01 · MANDATORY REDLINES & SITE AUDIT · 评标一票否决项闭合与踏勘核实 · 现场踏勘：10kV 配电房与北侧储能区 · 2026.04.12 踏勘答疑核心输入"
+        },
+        {
+          "file": "06_act2_architecture_divider.svg",
+          "title": "02",
+          "desc": "SECTION 02 · ARCHITECTURE & CAPEX · 源网荷储一体化架构 · 围绕“安全红线、高效消纳、精准削峰”三大工程目标，"
+        },
+        {
+          "file": "07_system_topology_architecture.svg",
+          "title": "三层实体拓扑联动：毫秒级动态削峰 ≥850 kW，确保 10kV 母线零逆流",
+          "desc": "02 · SYSTEM TOPOLOGY · 源网荷储三层微电网拓扑与控制逻辑 · 10kV 市政电网与主变 · • 现配 2×2,500 kVA 干式主变"
+        },
+        {
+          "file": "08_pv_bess_engineering_specs.svg",
+          "title": "免穿孔 14.2 kg/㎡ 屋顶光伏与 PACK 级液冷储能，兼顾结构安全与长寿命",
+          "desc": "02 · ENGINEERING SPECIFICATIONS · 光伏轻量化与液冷储能本质安全设计 · 标准作业：无穿孔夹具铺设与专用马道巡检 · 权威检测与双项安全背书"
+        },
+        {
+          "file": "09_capex_breakdown_table.svg",
+          "title": "总投资 2,550.0 万元透明拆解：光伏 50.8%、储能 39.2%、EMS 配套 10.0%",
+          "desc": "02 · CAPEX BREAKDOWN · EPC 交钥匙总投资明细与分系统结构 · 子系统 · 分项名称"
+        },
+        {
+          "file": "10_act3_financial_divider.svg",
+          "title": "03",
+          "desc": "SECTION 03 · FINANCIAL MODEL & CARBON VALUE · 零补贴保守财务测算与碳资产价值 · 严格遵循财务评审委员会要求：全模型按“零地方补贴、不含 450 万元主变增容节约”"
+        },
+        {
+          "file": "11_cashflow_payback_chart.svg",
+          "title": "首年净流入 711.94 万元、第 4 年回正，10 年累计净收益 4,196.94 万元",
+          "desc": "03 · 10-YEAR CASHFLOW & PAYBACK · 全周期现金流与投资回收曲线 · 第 0–10 年年度净现金流（柱）与累计净现金流（折线）走势（万元） · 初始投入 -2,550 万 → 静态 3.64 年回本 → 10 年累计净收益 +4,196.94 万元"
+        },
+        {
+          "file": "12_financial_formulas_lcoe_carbon.svg",
+          "title": "29,633.6 tCO₂",
+          "desc": "03 · LCOE AUDIT FORMULA & CARBON COMPLIANCE · 度电成本公式复算与供应链降碳 · 光伏 20 年 LCOE 仅 0.306 元/kWh，10 年减碳 29,633.6 吨达欧洲车企准入 · 光伏 20 年平准化度电成本（LCOE）复算模型"
+        },
+        {
+          "file": "13_implementation_roadmap_120days.svg",
+          "title": "16 周（120 天）零停产滚动交付：工厂预调试 + 周日凌晨窗口割接",
+          "desc": "04 · 120-DAY ZERO-DOWNTIME ROADMAP · 16 周极限工期与零停产交付保障 · PHASE 1 · W1–W3 · 设计报批与荷载复核"
+        },
+        {
+          "file": "14_ems_sla_closing_commitment.svg",
+          "title": "7×24 智慧 EMS 护航 99.95% 可用率承诺，恳请批准中标启动 T0 报批",
+          "desc": "04 · O&M SLA & AWARD COMMITMENT · 智慧运维 SLA 承诺与中标推进建议 · 园区级 EMS 集中监控与属地化运维 · • 云边协同实时监测，AI 预警热失控与负荷越限"
+        }
+      ]
+    },
+    {
+      "id": "ppt169_ct_2026_earnings_briefing",
+      "title": "中国电信最新经营业绩与「云改数转智惠」战略解读（企业母版复用 · 稿件 A）",
+      "description": "「Create Template 制作可复用企业母版 → 同母版多稿 `structured` 交付」实战标杆 · 稿件 A（11 页，PPT Master v8.4.1+）。先基于中国电信真实官方视觉资产定制 1 母版 × 7 原生版式库（`china_telecom_2026_template`，含预览 PPTX 与总览图），再实时联网调研 2025 全年报及 2026 Q1/H1/Q3 业绩公告，以 `structured` 真母版/版式槽位绑定模式生成 11 页高管与投研汇报（保留完整 Layout 槽位宽度、3 个原生 Excel 图表、1 个原生财务表、1 组原生 OMML 现金流公式、11 页讲稿、纯 fade 切页无页内动画）；并与稿件 B 共享同一企业母版。",
+      "icon": "📡",
+      "color": "#004B97",
+      "style": "business",
+      "styleName": "Create Template · Structured Deck A",
+      "desc": "Reusable enterprise Master/Layout workflow showcase — Deck A (11 slides, PPT Master v8.4.1+). Built atop a custom 7-layout China Telecom 2026 corporate template created from authentic official visual assets (bundled under examples/china_telecom_2026_template/), combining live-researched FY2025–2026Q3 public earnings disclosures with true structured Master/Layout slot binding (preserving full Layout placeholder widths), 3 native Excel charts, 1 native financial table, 1 OMML cash-flow ratio formula, 11 speaker notes, and calm fade-only transitions. Shares the exact same template workspace with Deck B.",
+      "tags": [
+        "Business",
+        "Chinese",
+        "Create Template",
+        "Structured Master",
+        "Live Research",
+        "Native Charts",
+        "Native Tables",
+        "Native Formula"
+      ],
+      "purposes": [
+        "capabilities"
+      ],
+      "isNew": true,
+      "folder": "ppt169_ct_2026_earnings_briefing/svg_final",
+      "generatedAt": "2026-12-31",
+      "updatedAt": "2026-12-31T09:51:00Z",
+      "cover": "01_cover.svg",
+      "pptx": "examples/ppt169_ct_2026_earnings_briefing/exports/ppt169_ct_2026_earnings_briefing.pptx",
+      "sourceLinks": [
+        {
+          "url": "examples/china_telecom_2026_template/template_preview_contact_sheet.png",
+          "label": "Shared 7-Layout Master",
+          "labelZh": "共享 7 版式母版总览",
+          "title": "Contact sheet of the reusable 7-layout China Telecom Master template",
+          "titleZh": "两套业务稿共同复用的 7 版式中国电信企业母版预览"
+        },
+        {
+          "url": "examples/china_telecom_2026_template/china_telecom_2026_deck_template_preview.pptx",
+          "label": "Template Preview (.pptx)",
+          "labelZh": "企业母版预览包 (.pptx)",
+          "title": "Download the reusable 7-layout Master/Layout template preview PPTX",
+          "titleZh": "下载可复用 7 版式企业母版预览 PPTX"
+        },
+        {
+          "url": "examples/ppt169_ct_2026_earnings_briefing/sources/source.md",
+          "label": "Live Research Brief",
+          "labelZh": "联网财报调研底稿",
+          "title": "Verified FY2025–2026Q3 China Telecom earnings research brief",
+          "titleZh": "实时联网核实的中国电信 2025–2026Q3 公开财报底稿"
+        },
+        {
+          "url": "examples/ppt169_ct_2026_earnings_briefing/sources/prompt.txt",
+          "label": "Prompt & CLI",
+          "labelZh": "提示词与 CLI 命令",
+          "title": "Structured template reuse prompt and CLI commands",
+          "titleZh": "企业母版复用提示词与 CLI"
+        }
+      ],
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "中国电信最新经营业绩与",
+          "desc": "CHINA TELECOM · CLOUD & AI · CHINA TELECOM CORPORATION LIMITED · 「云改数转智惠」战略解读"
+        },
+        {
+          "file": "02_toc.svg",
+          "title": "汇报目录 · 核心经营业绩与战略主线",
+          "desc": "AGENDA · CONTENTS · 核心汇报议程 · CHINA TELECOM · 2026"
+        },
+        {
+          "file": "03_section_financials.svg",
+          "title": "01",
+          "desc": "SECTION BRIEFING · 经营底盘稳健与现金流跃升 · FY2025 营收 5,296 亿，2026H1 自由现金流大增 121.3%，派息率坚守 75%"
+        },
+        {
+          "file": "04_financial_overview.svg",
+          "title": "5,296 亿元",
+          "desc": "财务全景 · FY2025 至 2026Q3 核心经营指标与分红回报一览 · FY2025 经营收入"
+        },
+        {
+          "file": "05_cashflow_returns.svg",
+          "title": "资本开支精准收敛驱动 2026H1 自由现金流翻倍跃升",
+          "desc": "现金流效率 · 2025 上半年 vs 2026 上半年：EBITDA 与自由现金流对比（亿元） · 自由现金流由 131 亿元跃升至 289 亿元（+121.3%），现金转化显著改善"
+        },
+        {
+          "file": "06_user_revenue_mix.svg",
+          "title": "5G 渗透率阶梯跃升至 74.2%，智能收入占主营达 12.86%",
+          "desc": "用户与结构 · 5G 网络用户渗透率演进趋势（2025年末 → 2026Q3，%） · 三个季度净提 5.4 个百分点，2026Q3 5G 网络用户达 3.30 亿户"
+        },
+        {
+          "file": "07_section_strategy.svg",
+          "title": "02",
+          "desc": "SECTION BRIEFING · 战新引擎与「云改数转智惠」跃升 · 天翼云稳居国内第一阵营，息壤 2.0 与 Token 服务重塑增长曲线"
+        },
+        {
+          "file": "08_emerging_engines.svg",
+          "title": "+95.0%",
+          "desc": "战新增长 · 天翼云千亿底座领跑，2026 智算与战新赛道全面提速 · FY2025 四大战略新兴核心业务收入规模（亿元）"
+        },
+        {
+          "file": "09_five_in_one_cloud.svg",
+          "title": "以「息壤」为第一科技打造五位一体智能云与 Token 底座",
+          "desc": "智能云战略 · 战略跃升主线：从「云改数转」升级为「云改数转智惠」，推动业务从流量经营转向 Token 价值经营 · 来源：中国电信 2025 年全年业绩公布、2026 中期业绩公告及息壤 2.0 公开资料"
+        },
+        {
+          "file": "10_ai_and_future_tracks.svg",
+          "title": "250+",
+          "desc": "未来赛道 · AI+ 商业落地规模化，量子、低空与卫星拓宽增长边界 · AI+ 规模化商业应用与组织提效"
+        },
+        {
+          "file": "11_ending.svg",
+          "title": "感谢聆听 · 敬请指正",
+          "desc": "CHINA TELECOM · THANK YOU · 全面实施「云改数转智惠」战略，打造领先的 AI 服务商 · 数据来源：中国电信 2025 年报及 2026 Q1–Q3 业绩公告"
+        }
+      ]
+    },
+    {
+      "id": "ppt169_ct_xirang_ai_cloud_solution",
+      "title": "「天翼云·息壤」政企智算与量子安全行业解决方案（同母版复用 · 稿件 B）",
+      "description": "「同一可复用企业母版 → 跨业务线双稿 `structured` 交付」实战标杆 · 稿件 B（10 页，PPT Master v8.4.1+）。直接复用与稿件 A 完全一致的 7 版式中国电信企业母版（`china_telecom_2026_template`，零重复造轮子），结合联网核实的息壤 2.0（118.8 EFLOPS、Triless 三无关架构、星辰 TokenHub）与中电信量子（40+ 城市 QKD+PQC 抗量子密网）公开资料，输出政企大客户售前解决方案：含 Triless 四层架构图、原生 Excel 算力演进图、原生 PowerPoint SLA 保障矩阵表（30/30 单元格）、10 页售前讲稿与纯 fade 切页。",
+      "icon": "🛡️",
+      "color": "#C41230",
+      "style": "business",
+      "styleName": "Create Template · Structured Deck B",
+      "desc": "Reusable enterprise Master/Layout workflow showcase — Deck B (10 slides, PPT Master v8.4.1+). Reuses the exact same 7-layout China Telecom 2026 corporate template as Deck A for a completely different enterprise pre-sales scenario: Tianyi Cloud XiRang 2.0 heterogeneous AI compute (118.8 EFLOPS, Triless architecture, Xingchen TokenHub) and China Telecom Quantum QKD+PQC security — featuring a 4-layer architecture diagram, native Excel compute-scale chart, native PowerPoint SLA matrix table (30/30 cells), 10 speaker notes, and calm fade-only transitions.",
+      "tags": [
+        "Business",
+        "Chinese",
+        "Create Template",
+        "Structured Master",
+        "Live Research",
+        "Native Charts",
+        "Native Tables",
+        "B2B Solution"
+      ],
+      "purposes": [
+        "capabilities"
+      ],
+      "isNew": true,
+      "folder": "ppt169_ct_xirang_ai_cloud_solution/svg_final",
+      "generatedAt": "2026-12-31",
+      "updatedAt": "2026-12-31T09:51:00Z",
+      "cover": "01_cover.svg",
+      "pptx": "examples/ppt169_ct_xirang_ai_cloud_solution/exports/ppt169_ct_xirang_ai_cloud_solution.pptx",
+      "sourceLinks": [
+        {
+          "url": "examples/china_telecom_2026_template/template_preview_contact_sheet.png",
+          "label": "Shared 7-Layout Master",
+          "labelZh": "共享 7 版式母版总览",
+          "title": "Exact same 7-layout Master template shared with Deck A",
+          "titleZh": "与稿件 A 共用的 7 版式中国电信企业母版预览"
+        },
+        {
+          "url": "examples/china_telecom_2026_template/china_telecom_2026_deck_template_preview.pptx",
+          "label": "Template Preview (.pptx)",
+          "labelZh": "企业母版预览包 (.pptx)",
+          "title": "Download the reusable 7-layout Master/Layout template preview PPTX",
+          "titleZh": "下载可复用 7 版式企业母版预览 PPTX"
+        },
+        {
+          "url": "examples/ppt169_ct_xirang_ai_cloud_solution/sources/source.md",
+          "label": "Solution Research Brief",
+          "labelZh": "息壤与量子调研底稿",
+          "title": "Live-researched XiRang 2.0 and China Telecom Quantum brief",
+          "titleZh": "联网核实的息壤 2.0 与中电信量子公开产品底稿"
+        },
+        {
+          "url": "examples/ppt169_ct_xirang_ai_cloud_solution/sources/prompt.txt",
+          "label": "Prompt & CLI",
+          "labelZh": "提示词与 CLI 命令",
+          "title": "Structured template reuse prompt and CLI commands",
+          "titleZh": "同母版复用提示词与 CLI"
+        }
+      ],
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "「天翼云·息壤」政企智算与",
+          "desc": "CHINA TELECOM · CLOUD & AI · CHINA TELECOM CORPORATION LIMITED · 量子安全行业解决方案"
+        },
+        {
+          "file": "02_toc.svg",
+          "title": "方案议程 · 政企智算与量子安全全栈交付",
+          "desc": "AGENDA · CONTENTS · 核心汇报议程 · CHINA TELECOM · 2026"
+        },
+        {
+          "file": "03_section_xirang.svg",
+          "title": "01",
+          "desc": "SECTION BRIEFING · 息壤 2.0 政企智算调度架构 · 以 Triless 三无关架构打破异构孤岛，将万卡算力转化为普惠 Token"
+        },
+        {
+          "file": "04_painpoints_solution.svg",
+          "title": "破解政企智算三大瓶颈，构建国家云全栈一体化底座",
+          "desc": "痛点与破局 · 政企 AI 落地三大核心痛点 · 政务、金融、能源与制造客户普遍面临的共性挑战"
+        },
+        {
+          "file": "05_xirang_architecture.svg",
+          "title": "息壤 2.0 Triless 三无关全栈智算架构蓝图",
+          "desc": "核心架构 · 四层解耦设计：上承千行百业智能体应用，中以 Triless 屏蔽芯片与框架差异，下联东数西算异构集群 · 来源：中国电信天翼云「息壤」一体化智算服务平台公开技术架构"
+        },
+        {
+          "file": "06_compute_scale.svg",
+          "title": "20+ 款",
+          "desc": "算力规模 · 息壤智算规模跃升至 118.8 EFLOPS，构筑国家级算力供给 · 中国电信智算算力规模里程碑演进（EFLOPS）"
+        },
+        {
+          "file": "07_section_quantum.svg",
+          "title": "02",
+          "desc": "SECTION BRIEFING · 量子安全防线与 SLA 规模交付 · QKD+PQC 融合密码网、天翼智安治理中枢与政企标杆案例实证"
+        },
+        {
+          "file": "08_quantum_security.svg",
+          "title": "680 万+",
+          "desc": "纵深安全 · QKD+PQC 量子安全网叠加天翼智安，构筑抗量子纵深防线 · 中电信量子：QKD + PQC 融合密码体系"
+        },
+        {
+          "file": "09_sla_and_cases.svg",
+          "title": "全栈运营商级 SLA 保障矩阵与政企标杆案例实证",
+          "desc": "SLA 与标杆 · 标杆一：东莞市政务云 671B 大模型 · 依托息壤智算平台与昇腾国产硬件，"
+        },
+        {
+          "file": "10_ending.svg",
+          "title": "携手共筑政企数智安全新底座",
+          "desc": "CHINA TELECOM · THANK YOU · 天翼云·息壤 2.0 × 中电信量子 —— 国家云护航高质量发展 · 中国电信政企信息服务 · 天翼云科技 · 中电信量子科技"
+        }
+      ]
+    },
+    {
+      "id": "ppt169_arxiv_deepseek_r1_reading",
+      "title": "DeepSeek-R1 英文论文精读：纯强化学习如何激发大模型推理涌现（arXiv 论文双媒介 · 16:9 研读稿）",
+      "description": "「真实英文 arXiv 论文 PDF → 中文科研组会精读 PPT + 竖版学术海报」一源双媒介标杆 · 研读稿（14 页，PPT Master v8.4.1+ Quick Mode）。直接摄入 `arXiv:2501.12948v2`（DeepSeek-R1, 2026 年 1 月版，完整 PDF 随包附在 `sources/`），把英文长论文跨语种转化为结构严密的中文组会精读稿：含 5 个原生 Excel 基准对比图表（80/80 数据点）、2 个原生 PowerPoint 模型评测表（108/108 单元格）、7 组原生可编辑 OMML 数学公式（GRPO 目标函数与优势估计）、14 个原生 Preset、43 条章节/溯源链接、14 页研读讲稿及纯 fade 切页（0 页内动画、0 Morph）。",
+      "icon": "📄",
+      "color": "#1E3A5F",
+      "style": "technology",
+      "styleName": "Academic Paper · 16:9 Reading Deck",
+      "desc": "Single-source English arXiv PDF to bilingual-grade dual-media showcase — 16:9 Chinese Research Reading Deck (14 slides, PPT Master v8.4.1+ Quick Mode). Built directly from arXiv:2501.12948v2 (DeepSeek-R1, Jan 2026; full PDF archived in sources/), translating dense ML research into a rigorous Chinese seminar briefing with 5 native Excel benchmark charts (80/80 data points), 2 native PowerPoint evaluation tables (108/108 cells), 7 native editable OMML math formulas (GRPO objective & advantage), 14 native presets, 43 hyperlinks, 14 speaker notes, and calm fade-only transitions (0 object builds, 0 Morph). Paired with a printable A4/A0 conference poster.",
+      "tags": [
+        "Technology",
+        "AI / ML",
+        "Chinese",
+        "PDF Source",
+        "arXiv Paper",
+        "Native Charts",
+        "Native Tables",
+        "Native Formulas",
+        "Hyperlinks"
+      ],
+      "purposes": [
+        "capabilities"
+      ],
+      "isNew": true,
+      "folder": "ppt169_arxiv_deepseek_r1_reading/svg_final",
+      "generatedAt": "2026-12-31",
+      "updatedAt": "2026-12-31T09:52:00Z",
+      "cover": "01_cover.svg",
+      "pptx": "examples/ppt169_arxiv_deepseek_r1_reading/exports/ppt169_arxiv_deepseek_r1_reading.pptx",
+      "sourceLinks": [
+        {
+          "url": "examples/ppt169_arxiv_deepseek_r1_reading/sources/arXiv_2501.12948v2_DeepSeek_R1.pdf",
+          "label": "arXiv Paper PDF",
+          "labelZh": "原始英文论文 PDF",
+          "title": "Original arXiv:2501.12948v2 DeepSeek-R1 PDF paper",
+          "titleZh": "原始英文论文 PDF (arXiv:2501.12948v2)"
+        },
+        {
+          "url": "examples/ppt169_arxiv_deepseek_r1_reading/sources/prompt.txt",
+          "label": "Prompt & CLI",
+          "labelZh": "提示词与 CLI 命令",
+          "title": "Paper-to-deck prompt and CLI pipeline",
+          "titleZh": "论文精读提示词与复现命令"
+        }
+      ],
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "DeepSeek-R1：通过强化学习",
+          "desc": "AIME 2024 TRAJECTORY · Step 0 · R1-Zero Init · 15.6%"
+        },
+        {
+          "file": "02_overview_roadmap.svg",
+          "title": "01",
+          "desc": "PAPER OVERVIEW & SEMINAR ROADMAP · 研究问题与精读导航：纯强化学习打破人工示范天花板 · 核心研究假设：为何绕过监督微调？"
+        },
+        {
+          "file": "03_act1_r1zero_divider.svg",
+          "title": "01",
+          "desc": "PART ONE · SECTION 2 · DEEPSEEK-R1-ZERO & APPENDIX A.3, C · 纯强化学习与推理涌现"
+        },
+        {
+          "file": "04_grpo_algorithm.svg",
+          "title": "GRPO 核心算法：去 Critic 组相对优势估计与无偏 KL 正则",
+          "desc": "ACT I · SECTION 2.1 & APPENDIX A.3 · EQUATIONS (1)–(3) · EQ. (1) GRPO OBJECTIVE — 论文核心优化目标 (P.3) · EQ. (2) UNBIASED KL ESTIMATOR"
+        },
+        {
+          "file": "05_r1zero_rewards_evolution.svg",
+          "title": "15.6% → 77.9%",
+          "desc": "ACT I · SECTION 2.2–2.3 · EQUATION (4) & FIGURE 1, 10 · 纯规则奖励驱动推理自演化：AIME 从 15.6% 跃升至 77.9% · EQ. (4) RULE-BASED REWARD (EQUAL WEIGHT, P.4)"
+        },
+        {
+          "file": "06_aha_moment_limitations.svg",
+          "title": "5–7×",
+          "desc": "ACT I · SECTION 2.3, TABLE 2 & APPENDIX C.1–C.2 · 涌现“顿悟时刻”与短板诊断：为何 R1-Zero 仍非终版？ · TABLE 2 · R1-ZERO 中间版本真实“顿悟时刻”（P.5）"
+        },
+        {
+          "file": "07_act2_pipeline_divider.svg",
+          "title": "02",
+          "desc": "PART TWO · SECTION 3–4 · FIGURE 2 & APPENDIX B · DeepSeek-R1 四阶段训练管线"
+        },
+        {
+          "file": "08_four_stage_pipeline.svg",
+          "title": "四阶段训练管线、多源奖励公式与 $294K 算力账本",
+          "desc": "ACT II · SECTION 3, FIGURE 2 & TABLE 5, 7 · Stage 1 · 冷启动 SFT · V3-Base → R1-Dev1"
+        },
+        {
+          "file": "09_stage_ablation_evolution.svg",
+          "title": "四阶段消融演化：Dev1 → Dev2 → Dev3 → R1 的精准分工",
+          "desc": "ACT II · SECTION 4, TABLE 3 & TABLE 14 · 各检查点核心基准演化曲线（Table 3 逐字核对 PDF p.9） · 单位：%（AIME / LiveCodeBench 衡量硬推理；IF-Eval / AlpacaEval 衡量通用对齐）"
+        },
+        {
+          "file": "10_act3_results_divider.svg",
+          "title": "03",
+          "desc": "PART THREE · SECTION 5–6 & APPENDIX D, E, F, G · 基准实证、蒸馏迁移与工程启示"
+        },
+        {
+          "file": "11_frontier_benchmark_comparison.svg",
+          "title": "前沿基准全景对比：数学与算法全面对标 OpenAI o1-1217",
+          "desc": "ACT III · APPENDIX D.2 · TABLE 8 (PDF P.41 VERBATIM) · 五大核心推理基准（Pass@1 / Resolved %） · DeepSeek-R1 在数学、编程竞赛与软件工程全面追平或超越 o1-1217"
+        },
+        {
+          "file": "12_generalization_testtime_scaling.svg",
+          "title": "真实竞赛泛化、数学分科剖析与测试时自适应扩展",
+          "desc": "ACT III · APPENDIX D.2 & E.2–E.4 · FIG. 11, 17, 18 & TABLE 13 · 2024 年 93 场数学竞赛 366 题分科拆解（Fig. 17） · Pass@1（%）：总体 R1 达 61.8% vs GPT-4o 24.7%（均值 8,793 vs 711 tok"
+        },
+        {
+          "file": "13_distillation_vs_rl.svg",
+          "title": "小模型推理蒸馏：80 万样本纯 SFT 全面超越同尺寸纯 RL",
+          "desc": "ACT III · APPENDIX F & TABLE 15–17 (PDF P.61–62 VERBATIM) · Table 15 · DeepSeek-R1 蒸馏系列 vs 闭源非推理基线 · 基于 R1 生成的 800K 样本纯 SFT（无 RL 阶段），1.5B 数学即超 GPT-4o"
+        },
+        {
+          "file": "14_takeaways_limitations.svg",
+          "title": "失败路径复盘、能力边界与给研究者的 5 条一线启示",
+          "desc": "CLOSING SYNTHESIS · SECTION 5–6 & APPENDIX B.5, G.1–G.2 · 论文坦诚披露的三条踩坑路径（App. G.2 & B.5） · 01 · 过程奖励模型（PRM）在大规模 RL 中失效"
+        }
+      ]
+    },
+    {
+      "id": "a4_arxiv_deepseek_r1_poster",
+      "title": "DeepSeek-R1 学术会议竖版海报（同一 arXiv 论文 · A4/A0 可打印海报）",
+      "description": "「同一篇英文 arXiv 论文 PDF → 竖版可打印学术会议海报」一源双媒介标杆 · A4 印刷海报（1 页 `1240×1754`，严格 `1:√2` 国际 A 系列比例，可直接无损放大至 A0/A1 学术展板，PPT Master v8.4.1+）。同源萃取自 `arXiv:2501.12948v2`（DeepSeek-R1），单页集成研究摘要、GRPO 3 组原生 OMML 数学公式、四阶段 RL 管线图、20 组基准成绩原生 Excel 条形图（20/20 点）、蒸馏小模型原生 PowerPoint 对照表（49/49 单元格）以及直达 arXiv 论文原址的真实可扫二维码；按印刷静态海报规范以 `--no-notes --no-animations` 零冗余交付。",
+      "icon": "🗞️",
+      "color": "#1E3A5F",
+      "style": "technology",
+      "styleName": "Academic Poster · A4 / A0 Print",
+      "desc": "Dual-media companion to the 14-slide DeepSeek-R1 reading deck: a 1-page vertical printable academic conference poster (A4 1240×1754, ISO 1:√2 ratio scalable directly to A0/A1 conference boards, PPT Master v8.4.1+) distilled from the exact same arXiv:2501.12948v2 paper PDF. Integrates 3 native OMML GRPO equations, a 4-stage RL pipeline diagram, a 20-bar native Excel benchmark chart (20/20 points), a native PowerPoint distillation table (49/49 cells), and a real scannable QR code linking to arXiv — delivered cleanly as a static print artifact (--no-notes --no-animations).",
+      "tags": [
+        "Technology",
+        "AI / ML",
+        "Chinese",
+        "A4 Print",
+        "Academic Poster",
+        "arXiv Paper",
+        "Native Charts",
+        "Native Tables",
+        "Native Formulas",
+        "Static"
+      ],
+      "purposes": [
+        "capabilities",
+        "formats"
+      ],
+      "isNew": true,
+      "folder": "a4_arxiv_deepseek_r1_poster/svg_final",
+      "generatedAt": "2026-12-31",
+      "updatedAt": "2026-12-31T08:45:00Z",
+      "cover": "01_conference_poster.svg",
+      "pptx": "examples/a4_arxiv_deepseek_r1_poster/exports/a4_arxiv_deepseek_r1_poster.pptx",
+      "sourceLinks": [
+        {
+          "url": "examples/ppt169_arxiv_deepseek_r1_reading/sources/arXiv_2501.12948v2_DeepSeek_R1.pdf",
+          "label": "arXiv Paper PDF",
+          "labelZh": "原始英文论文 PDF",
+          "title": "Shared original arXiv:2501.12948v2 DeepSeek-R1 PDF paper",
+          "titleZh": "同源英文论文 PDF (arXiv:2501.12948v2)"
+        },
+        {
+          "url": "examples/a4_arxiv_deepseek_r1_poster/sources/prompt.txt",
+          "label": "Prompt & CLI",
+          "labelZh": "提示词与 CLI 命令",
+          "title": "Academic conference poster prompt and CLI",
+          "titleZh": "学术海报提示词与复现命令"
+        }
+      ],
+      "slides": [
+        {
+          "file": "01_conference_poster.svg",
+          "title": "DeepSeek-R1：通过强化学习激励大语言模型推理能力",
+          "desc": "ARXIV:2501.12948V2 [CS.CL] · 4 JAN 2026 · ACADEMIC CONFERENCE POSTER · Incentivizing Reasoning Capability in LLMs via Reinforcement Learning · DeepSeek-AI · 671"
+        }
+      ]
+    },
+    {
       "id": "ppt169_deep_ocean_photonics_quick",
       "title": "Deep-Ocean Photonics — 470 nm Subsea Optical Comms",
       "description": "深海蓝绿光通信英文技术简报 8 页（Agent：Antigravity；生图/动图模型：OpenAI gpt-image-2.6-sunburst；语音旁白模型：OpenAI gpt-realtime-2.1-mini cedar 音色）— 综合展示原生柔光透明切片（深海信标渐变光晕无切边）、6 枚原生透明海底模块切图、2 枚原生 GIF 循环动图（激光脉冲链路 + 360° 透明中继球体）、原生 OMML 光学衰减公式、原生图表与 5×5 信道对照表，以及 8 段英文原声旁白（MP3 自动翻页录播版）；全谱系无点击原生动效（6 种深海光波转场含 ripple、3 组链式 Morph 配对、12 种入场、5 类强调、2 处光束安全路径与 2 处辅注暗退，100% 适配音频自动翻页），Quick 路线提供常规/原生/旁白三版 PPTX",
@@ -3077,138 +5582,6 @@
       "updatedAt": "2026-12-26T07:11:25Z"
     },
     {
-      "id": "ppt169_jilin_geohazard_rules_beautify",
-      "title": "吉林省地质灾害治理工程项目管理办法 · 政策解读(美化)",
-      "description": "美化前后对照 20 页（v6.11.0 全面重制）— 仓库首个 Strict 1:1 Beautify 美化示例：原稿是吉林省自然资源厅公开的政策解读 PPTX（随示例附在 sources/，可直接下载原稿对照），页数页序 1:1、全部 5,797 个非空白字符双通道回读 0 缺 0 多；完整继承原稿 157 处红/蓝/绿/金行内强调至现代化政务蓝视觉体系；七章主体框架、入库四步与验收四阶段重画为 15 个可编辑 homePlate / chevron 流程轨，P16 参建单位资料清单升级为 12×2 原生可编辑语义表格（双版本 PPTX 均仅约 634 KB）；8 张真实源图（厅徽、三级政府门户截图、原配图）全部无裁切复用，6 组厅徽与章节胶囊 Morph 及 20 份政务宣贯备注",
-      "icon": "🏔️",
-      "color": "#0B5CAD",
-      "style": "business",
-      "styleName": "Beautify · 政务蓝",
-      "desc": "A twenty-page before-and-after showcase rebuilt on v6.11.0 — the first deck created with the Strict 1:1 Beautify profile. The source is a public policy-briefing PPTX from the Jilin Department of Natural Resources (shipped under sources/ for direct before/after download). Page count and order remain strictly 1:1 and a two-channel read-back verifies all 5,797 non-whitespace characters verbatim (0 missing, 0 added), carrying 157 inline emphases into a refined institutional blue-and-vermilion palette. The 7-chapter framework, 4 intake steps, and 4 acceptance stages become editable homePlate/chevron tracks; Slide 16 upgrades the submission checklist into a native editable 12×2 semantic table; all 8 authentic source images (emblem, government portal screenshots, diagrams) are preserved uncropped; six focal-subject Morph pairs and 20 official briefing notes complete dual ~634 KB PPTX exports.",
-      "tags": [
-        "Government",
-        "Beautify",
-        "Before/After",
-        "Policy Briefing",
-        "Native Tables",
-        "Morph",
-        "Presets"
-      ],
-      "isNew": true,
-      "folder": "ppt169_jilin_geohazard_rules_beautify/svg_final",
-      "generatedAt": "2026-12-26",
-      "cover": "01_cover.svg",
-      "pptx": "examples/ppt169_jilin_geohazard_rules_beautify/exports/ppt169_jilin_geohazard_rules_beautify.pptx",
-      "slides": [
-        {
-          "file": "01_cover.svg",
-          "title": "封面",
-          "desc": "封面：吉林省地质灾害治理工程项目管理办法 · 政策解读"
-        },
-        {
-          "file": "02_toc.svg",
-          "title": "目录",
-          "desc": "目录：五大部分（支持放映点击直达对应章节）"
-        },
-        {
-          "file": "03_background.svg",
-          "title": "一、出台背景",
-          "desc": "一、出台背景（137 号文与省外六省调研完善）"
-        },
-        {
-          "file": "04_policy_basis.svg",
-          "title": "二、政策依据",
-          "desc": "二、政策依据（11 部国家与省级上位法规文件）"
-        },
-        {
-          "file": "05_framework.svg",
-          "title": "三、主体框架",
-          "desc": "三、主体框架：七章 28 条原生总览表与五大核心要点"
-        },
-        {
-          "file": "06_project_reserve.svg",
-          "title": "第二章 项目库建设",
-          "desc": "第二章 项目库建设与四步入库流程（第六条）"
-        },
-        {
-          "file": "07_authority_principles.svg",
-          "title": "第七、八条 主管职责与原则",
-          "desc": "第三章 主管部门职责与建设单位原则（第七、八条）"
-        },
-        {
-          "file": "08_survey_duties.svg",
-          "title": "第九条 勘查单位职责",
-          "desc": "第三章 勘查单位四项职责（第九条）"
-        },
-        {
-          "file": "09_design_duties.svg",
-          "title": "第十条 设计单位职责",
-          "desc": "第三章 设计单位五项职责（第十条）"
-        },
-        {
-          "file": "10_design_review_changes.svg",
-          "title": "第十一至十三条 设计审核与变更",
-          "desc": "第三章 设计审核与重大变更权限原生矩阵（第十一至十三条）"
-        },
-        {
-          "file": "11_construction_duties.svg",
-          "title": "第十四条 施工单位职责",
-          "desc": "第三章 施工单位六项职责与安全红线（第十四条）"
-        },
-        {
-          "file": "12_contracting_monitoring.svg",
-          "title": "第十五、十六条 总包与监测",
-          "desc": "第三章 施工总承包与水文年监测（第十五至十六条）"
-        },
-        {
-          "file": "13_supervision_duties.svg",
-          "title": "第十七条 监理单位职责",
-          "desc": "第三章 监理单位全过程监理四项职责（第十七条）"
-        },
-        {
-          "file": "14_redlines_archives_timeline.svg",
-          "title": "第十八至二十条 红线档案与工期",
-          "desc": "第三章 实施红线、档案管理与 2+1 年刚性工期（第十八至二十条）"
-        },
-        {
-          "file": "15_acceptance_stages.svg",
-          "title": "第四章 四阶段分级验收",
-          "desc": "第四章 四阶段刚性时限与分级验收原生权限表（第二十一条）"
-        },
-        {
-          "file": "16_acceptance_dossier.svg",
-          "title": "第四章 11 项验收资料清单",
-          "desc": "第四章 参建单位提交的 11 项验收资料原生清单表（第二十一条）"
-        },
-        {
-          "file": "17_maintenance_handover.svg",
-          "title": "第五章 工程运行管护",
-          "desc": "第五章 质保、15 个工作日移交、标牌公示与隐患核销（第二十二条）"
-        },
-        {
-          "file": "18_supplementary_provisions.svg",
-          "title": "第七章 附则",
-          "desc": "第七章 附则：解释权限与 5 年法定有效期（第二十七、二十八条）"
-        },
-        {
-          "file": "19_key_features.svg",
-          "title": "五、主要特点",
-          "desc": "五、主要特点：项目选择精准化、运行规范化、监督常态化"
-        },
-        {
-          "file": "20_back_cover.svg",
-          "title": "封底",
-          "desc": "封底：吉林省自然资源厅（长春市长春大街 518 号）"
-        }
-      ],
-      "pptxSource": "examples/ppt169_jilin_geohazard_rules_beautify/sources/jilin_geohazard_project_rules_policy.pptx",
-      "designSpec": "examples/ppt169_jilin_geohazard_rules_beautify/design_spec.md",
-      "updatedAt": "2026-12-26T06:46:30Z",
-      "purposes": [
-        "capabilities"
-      ]
-    },
-    {
       "id": "ppt169_china_economy_2025_briefing",
       "title": "2025 年中国经济数据简报",
       "description": "数据简报 13 页 — 暖宣纸 × 衬线标题国家统计公报数据新闻风，8 张原生图表 + 2 张原生表，补全 CPI/PPI/70 城房价与千位分隔符，含全光谱原生动画（7 种切换、3 处 Morph、3 处 page_curl、4 类强调、2 处路径、读后变暗与 P13 点击核验）、全 13 页讲稿及双版 PPTX",
@@ -3221,9 +5594,7 @@
         "Economy",
         "Data",
         "Native Charts",
-        "Native Tables",
-        "Morph",
-        "Full Motion"
+        "Native Tables"
       ],
       "isNew": true,
       "folder": "ppt169_china_economy_2025_briefing/svg_final",
@@ -3398,64 +5769,6 @@
       ]
     },
     {
-      "id": "wechat_typst_series_banners",
-      "title": "Typst 入门 · 公众号系列横幅",
-      "description": "面向微信公众号信息流打造的 6 帧 900×383 宽幅《Typst 入门》连载头图系列（v8.2.0+ Guided Mode 全面升级）— 延续瑞士校样台（宣纸白底、墨黑排字条与校对红插入光标）视觉基因，彻底移除旧版页面技术自述字样，正文中位字号由旧版 10.5 pt 升至 13.5 pt（<11 pt 占比 0.0%、每帧仅 7.5 矩形），手机端缩略图扫读清晰锐利；全 6 帧通过双确定性 Morph 锚点驱动系列跑头与红标沿 01→02→03→04→完 平滑推演，第 4 帧居中呈现原生可编辑 OMML 集合公式（A = {x | x ∈ ℕ ∧ x < 10}），第 6 帧内嵌无孤字折行原生四篇速查索引表，附全 6 帧中文策展讲稿与双版 0 错 0 警告 PPTX",
-      "icon": "✒️",
-      "color": "#CF3B2A",
-      "style": "technology",
-      "styleName": "Proof Table Series Banners",
-      "desc": "A 6-frame 900×383 ultra-wide WeChat Official Account banner series for the Typst 入门 tutorial (sourced verbatim from typst-doc-cn, Apache-2.0), upgraded on PPT Master v8.2.0+ Guided Mode. Preserves the Swiss Proof Table aesthetic (crisp paper ground, ink-black code strips, proofreader-red insertion cursor) while stripping all legacy technical meta-text and raising body readability from 10.5 pt to 13.5 pt (0% below 11 pt, airy 7.5 rects/frame) for sharp mobile-feed thumbnail scanning. Pairs two deterministic cross-frame Morph anchors advancing the masthead and red cursor across 01→02→03→04→完, renders A = {x | x ∈ ℕ ∧ x < 10} as a native editable OMML equation on Frame 4, embeds a balanced 4-row native semantic index table on Frame 6, and ships with 6-frame Chinese notes and zero-error/zero-warning dual PPTX exports.",
-      "tags": [
-        "Technology",
-        "Chinese",
-        "WeChat",
-        "Series",
-        "Native Formula",
-        "Native Tables",
-        "Morph"
-      ],
-      "isNew": true,
-      "folder": "wechat_typst_series_banners/svg_final",
-      "generatedAt": "2026-12-26",
-      "cover": "01_series_cover.svg",
-      "pptx": "examples/wechat_typst_series_banners/exports/wechat_typst_series_banners.pptx",
-      "slides": [
-        {
-          "file": "01_series_cover.svg",
-          "title": "系列封面 · Typst 入门",
-          "desc": "900×383 瑞士校样台封面横幅：主标与校对红光标、导出/模式/Apache-2.0 规格块及 01—04 四篇导览标尺"
-        },
-        {
-          "file": "02_ch1_intro.svg",
-          "title": "01 导引：从文档到即时预览",
-          "desc": "红标推进至章轨 01，摘录 typst compile / watch 双命令与 WebAPP / VSCode Tinymist / CLI 三大环境"
-        },
-        {
-          "file": "03_ch2_markup.svg",
-          "title": "02 标记语法：语义先行",
-          "desc": "红标推进至章轨 02，左右逐行对照五条 Typst 源码标记与 H1/H2/strong/list/enum 排印结果"
-        },
-        {
-          "file": "04_ch3_math.svg",
-          "title": "03 数学公式：一对 $ 进入数学模式",
-          "desc": "红标推进至章轨 03，墨黑源码条对照下方原生可编辑 OMML 行间居中公式 A = {x | x ∈ ℕ ∧ x < 10}"
-        },
-        {
-          "file": "05_ch4_chinese.svg",
-          "title": "04 中文排版：五类问题与最小配置",
-          "desc": "红标推进至章轨 04，列出社区五大痛点、#set text / #set par 两行最小配置与 2em 首段缩进校样"
-        },
-        {
-          "file": "06_follow_cta.svg",
-          "title": "完结关注与四篇速查索引",
-          "desc": "红标抵达章轨末端「完」，左侧关注引导配右侧原生可编辑四篇合集速查语义表"
-        }
-      ],
-      "designSpec": "examples/wechat_typst_series_banners/design_spec.md",
-      "updatedAt": "2026-12-26T03:46:55Z"
-    },
-    {
       "id": "ppt169_apple_fy2025_review",
       "title": "Apple FY2025 经营复盘：收入创新高，增量过半来自服务",
       "description": "基于 Apple Newsroom FY2025 Q1–Q4 四份官方未经审计合并财务报表（截止 2025-09-27）打造的 12 页 16:9 简体中文机构级财务经营复盘（v8.2.0+ Guided Mode 全面升级）— 彻底清零旧版内部工作表名泄漏，正文中位字号由旧版 p50 = 11.2 pt 升至 13.5 pt（<11 pt 占比 0.0%）、矩形数由 14.3 精简至 11.4，以纸白财务账簿排版与严谨等宽数字呈现 16,161M 总收入、服务贡献 51.7% 净增量与 77.6% 毛利增量、五大品类与全球五大地区分化、大中华区八季走势及剔除 FY24 Q4 欧盟 0,246M 一次性税项还原可比净利 +7.72%；纯原生零位图，集齐 8 张 0.05 px 内精校原生 Excel 图表（含 P03 原生 ChartEx 零残差瀑布桥接且单位括号零重复、附 ChartEx 独立 SVG 预览校核）、4 张无单字孤行原生财务表、1 条原生 OMML 税项还原公式、P11 三组原生 onClick 点击展开审视透镜、P12 四份官方财报 PDF 可点击实链、全 12 页中文高管讲稿及双版 0 错 0 警告 PPTX",
@@ -3475,8 +5788,6 @@
         "Pure Vector & Data",
         "Native Charts",
         "Native Tables",
-        "Morph",
-        "Full Motion",
         "Native Formula"
       ],
       "isNew": true,
@@ -3768,8 +6079,7 @@
         "Consulting",
         "Native Charts",
         "Native Tables",
-        "Vector Map",
-        "Morph"
+        "Vector Map"
       ],
       "isNew": true,
       "folder": "ppt169_ev_market_priorities/svg_final",
@@ -3875,9 +6185,7 @@
         "Source Document",
         "Pure Vector & Data",
         "Native Charts",
-        "Native Tables",
-        "Morph",
-        "Full Motion"
+        "Native Tables"
       ],
       "isNew": true,
       "folder": "ppt169_cloudflare_outage_postmortem/svg_final",
@@ -4461,75 +6769,6 @@
       ]
     },
     {
-      "id": "moments_midautumn_moon_quick",
-      "title": "十五的月亮十六圆?",
-      "description": "朋友圈方卡 8 张（1080×1080，v8.1.0 重制）— 2026 年中秋为何要到八月十七凌晨 0:49 才最圆：套用内置 `moments_square` 版式模板的 Quick 结构化示例（8 套原型各用一次，深靛蓝月夜星图配色，导出 1 Master / 8 Layouts 结构化包）；保留 11 枚月相切片、珠江月出、满月圆盘与水彩金桂素材，搭配 53 枚原生预设形状、28 枚 tabler-outline 图标、八月十五/十六/十七三夜原生语义表与 2026–2035 十年最圆日期原生柱状图；5 组跨卡 Morph 动效串联关键视觉锚点，全套天文口径标明紫金山天文台、五羊天象馆、北京古观象台与 NASA 出处，附完整演讲稿与双版本结构化 PPTX（1.50 / 1.51 MB）",
-      "icon": "🌕",
-      "color": "#0B1026",
-      "style": "education",
-      "styleName": "Moonlit Star Chart · moments_square 版式模板",
-      "desc": "Eight square cards (1080×1080) in Chinese for WeChat Moments on why the 2026 Mid-Autumn moon reaches true full phase at 0:49 on the seventeenth lunar day (rebuilt on v8.1.0) — a Quick Mode structured deck built on the bundled moments_square Layout template, using all eight prototypes once in a deep midnight-indigo star-chart palette and exporting a structured 1 Master / 8 Layouts package. Reuses 11 visual assets (8 northern-hemisphere moon-phase slices, Canton Tower Pearl River moonrise, high-res full-moon disc, and watercolor osmanthus sprig) alongside 53 Office presets, 28 tabler-outline icons, a native semantic three-night comparison table, and a calibrated native bar chart of 2026–2035 full-moon dates. Features 5 cross-card Morph transitions, full Purple Mountain Observatory / Wuyang Planetarium / Beijing Ancient Observatory / NASA citations, complete speaker notes, and dual structured PPTX exports (1.50 / 1.51 MB).",
-      "tags": [
-        "Education",
-        "Chinese",
-        "Quick",
-        "Layout Template",
-        "AI Images",
-        "Square",
-        "Native Charts",
-        "Native Tables",
-        "Morph"
-      ],
-      "isNew": true,
-      "folder": "moments_midautumn_moon_quick/svg_final",
-      "generatedAt": "2026-12-25",
-      "cover": "01_cover.svg",
-      "pptx": "examples/moments_midautumn_moon_quick/exports/moments_midautumn_moon_quick.pptx",
-      "slides": [
-        {
-          "file": "01_cover.svg",
-          "title": "cover",
-          "desc": "封面：十五的月亮十六圆？今年要等到八月十七"
-        },
-        {
-          "file": "02_statement.svg",
-          "title": "statement",
-          "desc": "结论：今年最圆在八月十七凌晨 0:49"
-        },
-        {
-          "file": "03_phase_cycle.svg",
-          "title": "phase cycle",
-          "desc": "月相一轮：朔望月 29.53 天（八月相透明切片）"
-        },
-        {
-          "file": "04_three_nights_table.svg",
-          "title": "three nights table",
-          "desc": "十五、十六、十七三夜天文参数对比（原生语义表）"
-        },
-        {
-          "file": "05_why_late_chart.svg",
-          "title": "why late chart",
-          "desc": "为什么满月经常迟到？（2026–2035 原生柱状图）"
-        },
-        {
-          "file": "06_moonrise.svg",
-          "title": "moonrise",
-          "desc": "中秋夜几点看：广州 17:24 傍晚东偏南月出"
-        },
-        {
-          "file": "07_supermoon.svg",
-          "title": "supermoon",
-          "desc": "今年不是超级月亮（NASA 口径澄清）"
-        },
-        {
-          "file": "08_ending.svg",
-          "title": "ending",
-          "desc": "收尾：十五、十六、十七都值得抬头看月亮"
-        }
-      ],
-      "updatedAt": "2026-12-25T13:06:00Z"
-    },
-    {
       "id": "ppt169_qianli_jiangshan_scroll",
       "title": "千里江山图 · 十八岁的青绿",
       "description": "14 页 16:9 简体中文故宫博物馆特展导赏（PPT Master v8.1.0 Guided 模式 + 内置 narrative-keynote Style 工作区重建）— 暗室展柜墨黑（#12161D）与古绢米白（#F4EFE4）交替铺陈，彻底清除原版 11 页 F0xx 内部编号泄露（含 P14 文献与版权表）；原样复用 6 幅 Wikimedia Commons 公版故宫真迹扫描与 6 枚透明矿物颜料/器物标本（0 次 AI 伪造古画），严谨区分 1113 年蔡京一手题跋与清代梁清标定名考据；内含 2 张零漂移原生图表（904 年流传谱系条形图 + 2017 午门特展 46/45 天养护圆环图）、2 张原生语义表格（五层矿彩工艺 + 策展文献与图像致谢）、57 个 Office 预设、4 组自右向左定位条滑移与长桥推镜 Morph 以及 14 页策展人中文导赏讲稿。",
@@ -5063,105 +7302,6 @@
       ]
     },
     {
-      "id": "ppt169_china_telecom_2025",
-      "title": "中国电信 2025 年业绩解读",
-      "description": "企业模板业绩解读 14 页 — 基于内置《中国电信》Deck 模板以 structured（2 母版 × 5 版式全启用、0 冗余原型）结构化打包输出，覆盖 2025 全年财务底盘、基础业务与产数双轮驱动、盈利与自由现金流、天翼云及量子/视联网/卫星战新引擎、“息壤”五位一体智能云架构、AI+ 规模落地、未来多赛道与 2026 Token 服务主线；含 4 张原生图表 + 1 张原生财务表 + 2 组原生 OMML 公式（另附原生版）、14 个原生预设形状、4 条内部跳转链接、3 组 Morph 与全套高管中文讲稿，v8.1.0 Quick 路线重构",
-      "icon": "📡",
-      "color": "#C00000",
-      "style": "business",
-      "styleName": "Brand Deck Template",
-      "desc": "A fourteen-slide executive reading of China Telecom’s 2025 full-year results packaged natively as a structured PPTX (2 Masters × 5 Layouts, 100% utilized) on the bundled China Telecom Deck template. Covers financial foundations, dual-engine revenue, EBITDA/capex/free cash flow with OMML ratio formulas, emerging cloud and frontier growth tracks, the five-layer XiRang intelligent cloud architecture, AI+ industrial rollout, future tracks, and the 2026 Token-service value chain. Includes 4 native charts, 1 native financial table, 2 native OMML formulas (native-charts-and-tables export included), 14 expressive native presets with bound connectors, 4 internal #slide-N hyperlinks, 3 Morph pairs, and Chinese speaker notes throughout. Rebuilt on PPT Master v8.1.0 Quick Mode.",
-      "tags": [
-        "Template",
-        "Corporate Report",
-        "Native Charts",
-        "Native Tables",
-        "Native Formulas",
-        "Morph"
-      ],
-      "isNew": true,
-      "folder": "ppt169_china_telecom_2025/svg_final",
-      "generatedAt": "2026-12-25",
-      "cover": "01_cover.svg",
-      "slides": [
-        {
-          "file": "01_cover.svg",
-          "title": "cover",
-          "desc": "中国电信 2025 年全年业绩解读"
-        },
-        {
-          "file": "02_toc.svg",
-          "title": "toc",
-          "desc": "汇报目录：从稳健经营底盘到智能云与 Token 服务主线"
-        },
-        {
-          "file": "03_section_01.svg",
-          "title": "section 01",
-          "desc": "01 稳健经营底盘与双轮增长"
-        },
-        {
-          "file": "04_financial_overview.svg",
-          "title": "financial overview",
-          "desc": "经营底盘稳健：营收 5296 亿元，盈利与现金流双稳"
-        },
-        {
-          "file": "05_dual_engines.svg",
-          "title": "dual engines",
-          "desc": "基础业务与产业数字化形成双轮驱动格局"
-        },
-        {
-          "file": "06_profit_capex.svg",
-          "title": "profit & capex",
-          "desc": "盈利质量与资本效率：现金流护航智能化投入"
-        },
-        {
-          "file": "07_section_02.svg",
-          "title": "section 02",
-          "desc": "02 战新引擎与五位一体智能云"
-        },
-        {
-          "file": "08_emerging_engines.svg",
-          "title": "emerging engines",
-          "desc": "战新业务多点突破：天翼云领跑，量子与视联网高增"
-        },
-        {
-          "file": "09_five_in_one_cloud.svg",
-          "title": "five-in-one cloud",
-          "desc": "战略升级“云改数转智惠”：五位一体智能云架构"
-        },
-        {
-          "file": "10_section_03.svg",
-          "title": "section 03",
-          "desc": "03 AI+ 规模落地与前沿新赛道"
-        },
-        {
-          "file": "11_ai_plus_scale.svg",
-          "title": "ai+ scale",
-          "desc": "AI+ 规模化应用：对内重构流程，对外形成行业范式"
-        },
-        {
-          "file": "12_future_tracks.svg",
-          "title": "future tracks",
-          "desc": "未来多赛道组合：量子、低空、AI 安全与卫星齐发力"
-        },
-        {
-          "file": "13_infra_and_2026_token.svg",
-          "title": "2026 token vision",
-          "desc": "智能化基础设施筑基，2026 以 Token 服务为经营主线"
-        },
-        {
-          "file": "14_closing.svg",
-          "title": "closing",
-          "desc": "谢谢聆听，欢迎交流"
-        }
-      ],
-      "pptx": "examples/ppt169_china_telecom_2025/exports/china_telecom_2025.pptx",
-      "updatedAt": "2026-12-25T07:37:47Z",
-      "purposes": [
-        "capabilities"
-      ]
-    },
-    {
       "id": "ppt169_russia_demography_ru",
       "title": "Россия в цифрах: 30 лет демографии, 1991–2024",
       "description": "数据简报 deck 15 页 — 基于 10 个世界银行 WDI 指标 CSV 独立构建的俄语人口演变报告（1991–2024），覆盖人口三阶段走势、「俄罗斯十字」出生/死亡曲线、34 年自然增减柱状图、人口平衡公式与瀑布拆解、净移民与 2024 逆转、四国总和生育率、分性别预期寿命及五国哑铃差距图、65+ 老龄化、城乡结构、五国 2024 矩阵与散点定位；含 10 张原生图表（含 ChartEx 瀑布图）+ 2 张原生表格 + 1 条原生 OMML 公式（另附原生版）、4 组 Morph 动效与全卷俄语讲稿，v8.1.0 Guided 路线重构",
@@ -5377,376 +7517,6 @@
       ]
     },
     {
-      "id": "xiaohongshu_first_aid_kit_zh",
-      "title": "家用急救包怎么配",
-      "description": "小红书 3:4 竖版图文 10 张（v6.11.0 重制）— 仓库首个 xiaohongshu 画布示例（1242×1660，导出 sldSz 精确 3:4）：封面抓人、四类清单（止血包扎 / 消毒 / 常用药 / 工具）逐类展开、「今天就清出去」避坑纠偏（过期药、红药水紫药水、国家药监局破坏包装弃药口径）、存放与每 3 个月自查节奏、新增校准原生水平条形图对比 6 类常备物资保质期参考下限、割伤出血与烫伤「冲脱泡盖送」两张拓扑装配流程图（导出为真箭头连接符与 Office 预设形状）、末张可长按保存的原生语义总表；9 张透明手绘感编辑插画由 NB3 统一风格新绘；Microsoft YaHei，zh-CN，3 组语义主体 Morph（含插画跨页滑入与每 3 个月自查徽章停靠），双版本 PPTX 导出（含原生可编辑图表/表格版）与社区讲解备注",
-      "icon": "🩹",
-      "color": "#FBF6EC",
-      "style": "culture",
-      "styleName": "Sketch-notes × Editorial · 手绘竖版图文",
-      "desc": "A ten-card Xiaohongshu 3:4 carousel in Chinese (rebuilt on v6.11.0) — the first example on the xiaohongshu canvas (1242×1660, exact 3:4): scroll-stopping cover, four-category kit guide (bleeding control, disinfection, everyday medicines, tools), clear-out card for expired drugs and mercurochrome/gentian violet with NMPA disposal guidance, storage & 3-month inspection cadence, a new calibrated native horizontal bar chart comparing shelf-life lower bounds across six item groups, two topology-assembled flowcharts for cuts and burns (cool–remove–soak–cover–send) exported with real arrow connectors and Office preset shapes, and a closing native semantic master table to long-press and save. Nine fresh transparent sketch-note editorial illustrations on warm paper; Microsoft YaHei (zh-CN), three focal-subject Morph transitions, community-talk speaker notes, and dual PPTX exports including native editable chart & table output.",
-      "tags": [
-        "Culture",
-        "Chinese",
-        "Social Carousel",
-        "3:4",
-        "AI Illustration",
-        "Topology Assembly",
-        "Native Charts",
-        "Native Tables",
-        "Morph"
-      ],
-      "isNew": true,
-      "folder": "xiaohongshu_first_aid_kit_zh/svg_final",
-      "generatedAt": "2026-12-13",
-      "cover": "01_cover.svg",
-      "pptx": "examples/xiaohongshu_first_aid_kit_zh/exports/xiaohongshu_first_aid_kit_zh.pptx",
-      "slides": [
-        {
-          "file": "01_cover.svg",
-          "title": "cover",
-          "desc": "封面：家用急救包怎么配"
-        },
-        {
-          "file": "02_four_categories.svg",
-          "title": "four categories",
-          "desc": "记住四类，比记数量有用"
-        },
-        {
-          "file": "03_bandage_antiseptic.svg",
-          "title": "bandage antiseptic",
-          "desc": "止血包扎与消毒，买什么"
-        },
-        {
-          "file": "04_medicine_tools.svg",
-          "title": "medicine tools",
-          "desc": "常用药与工具，怎么备"
-        },
-        {
-          "file": "05_clear_out.svg",
-          "title": "clear out",
-          "desc": "这几样，今天就清出去"
-        },
-        {
-          "file": "06_where_and_when.svg",
-          "title": "where and when",
-          "desc": "放哪儿、多久查一次：每 3 个月自查"
-        },
-        {
-          "file": "07_shelf_life_chart.svg",
-          "title": "shelf life chart",
-          "desc": "常见物资能放几年？（原生水平条形图）"
-        },
-        {
-          "file": "08_cut_bleeding.svg",
-          "title": "cut bleeding",
-          "desc": "割伤出血怎么处理（双轨拓扑流程图）"
-        },
-        {
-          "file": "09_burn_five_steps.svg",
-          "title": "burn five steps",
-          "desc": "烫伤五步：冲·脱·泡·盖·送（拓扑流程图）"
-        },
-        {
-          "file": "10_master_table.svg",
-          "title": "master table",
-          "desc": "一张总表，长按保存（原生语义表格）"
-        }
-      ],
-      "designSpec": "examples/xiaohongshu_first_aid_kit_zh/design_spec.md",
-      "updatedAt": "2026-12-13T11:24:32Z"
-    },
-    {
-      "id": "story_art_of_war_reading_cards",
-      "title": "孙子兵法 · 英译读书卡",
-      "description": "竖版 story 读书卡 12 张（v6.11.0 重制）— 首个 EPUB 源示例，也是首个套用内置 `story_vertical` 版式模板的 Quick 示例（结构化 1 Master / 9 Layout）：源是 Project Gutenberg #132 的 Lionel Giles 1910 年英译本，10 处英文摘录与 5 项五事译词均 100% 逐字校验自编号译文正文（不含译者方括号评注与导言）并标篇名节号，中文读解显式标「整理」；宣纸底、朱砂印章、楷体标题配 Georgia 英文，3 张全新水墨留白 AI 插画；新增十三篇 385 节篇幅分布校准原生条形图与五事双语原生对照表，3 组 6 对 Slide-local 引语板/篇号印 Morph，双版本结构化 PPTX 导出（约 1.02 MB）",
-      "icon": "📜",
-      "color": "#F4F0E6",
-      "style": "culture",
-      "styleName": "Ink-wash Reading Cards · 水墨读书卡",
-      "desc": "Twelve vertical story cards (1080×1920) in Chinese on Sun Tzu's Art of War translated by Lionel Giles in 1910 (rebuilt on v6.11.0) — the first EPUB-source example (Project Gutenberg #132) and the first Quick deck built on the bundled story_vertical Layout template, exported as a structured 1 Master / 9 Layouts package. All ten English excerpts and five core factor terms are verified verbatim against Giles's numbered translation body (excluding bracketed commentary) with chapter and section citations, while Chinese readings are marked as editorial glosses. Rice-paper ground, vermilion chapter seals, KaiTi + Georgia typography, three fresh ink-wash AI plates, a new calibrated native bar chart of all 13 chapters (385 sections), a native semantic Five-Factors comparison table, three Slide-local Morph arcs (6 matched pairs), and dual structured PPTX exports (~1.02 MB).",
-      "tags": [
-        "Culture",
-        "Chinese",
-        "Story 9:16",
-        "Quick",
-        "Layout Template",
-        "EPUB Source",
-        "Verbatim Quotes",
-        "Native Charts",
-        "Native Tables",
-        "Morph"
-      ],
-      "isNew": true,
-      "folder": "story_art_of_war_reading_cards/svg_final",
-      "generatedAt": "2026-12-13",
-      "cover": "01_cover.svg",
-      "pptx": "examples/story_art_of_war_reading_cards/exports/story_art_of_war_reading_cards.pptx",
-      "slides": [
-        {
-          "file": "01_cover.svg",
-          "title": "cover",
-          "desc": "封面：孙子兵法 · 英译读书卡"
-        },
-        {
-          "file": "02_life_and_death.svg",
-          "title": "life and death",
-          "desc": "先问存亡，再问胜负"
-        },
-        {
-          "file": "03_five_factors.svg",
-          "title": "five factors",
-          "desc": "五事：道天地将法（原生语义对照表）"
-        },
-        {
-          "file": "04_deception.svg",
-          "title": "deception",
-          "desc": "兵者，诡道也"
-        },
-        {
-          "file": "05_calculations.svg",
-          "title": "calculations",
-          "desc": "多算者胜"
-        },
-        {
-          "file": "06_prolonged_war.svg",
-          "title": "prolonged war",
-          "desc": "久战无利"
-        },
-        {
-          "file": "07_win_without_fighting.svg",
-          "title": "win without fighting",
-          "desc": "不战而屈人之兵（水墨配图）"
-        },
-        {
-          "file": "08_know_both_sides.svg",
-          "title": "know both sides",
-          "desc": "知彼知己"
-        },
-        {
-          "file": "09_invincible_first.svg",
-          "title": "invincible first",
-          "desc": "先立于不败"
-        },
-        {
-          "file": "10_like_water.svg",
-          "title": "like water",
-          "desc": "兵形象水（水墨配图）"
-        },
-        {
-          "file": "11_thirteen_chapters.svg",
-          "title": "thirteen chapters",
-          "desc": "十三篇节数全览（385 节原生条形图）"
-        },
-        {
-          "file": "12_ending.svg",
-          "title": "ending",
-          "desc": "收尾：能不打，就不打"
-        }
-      ],
-      "updatedAt": "2026-12-13T04:03:10Z"
-    },
-    {
-      "id": "a4_four_day_week_decision_memo",
-      "title": "Should We Pilot a 100-80-100 Four-Day Week?",
-      "description": "A4 竖版英文董事会咨询决策备忘录 11 页（Default 完整流程 · 内置 consulting-decision 风格工作区全面升级）— 基于 27 份公开研究与 72 条实证事实（英国 2022 试点及 2024 随访、葡萄牙与德国对照试点、冰岛 2015–19、比利时 2022 压缩工时法、南剑桥郡审计与学界反驳），以结论先行的金字塔结构评估 200 人咨询公司是否应推行「100-80-100」四天工作制，完整呈现统计不显著边界、冰岛/比利时宣传误区与咨询业 5 天客户覆盖风险，提出「先流程重构、再 6 个月轮班制阶段门控试点、设硬性熔断红线」的可逆方案；瑞士极简印刷网格零配图设计，含 4 张 0.0 px 精校原生图表、3 张原生语义对照表（国际试验台账、四方案矩阵、熔断红线记分卡）、20 枚 Office 预设形状、33 处双色图标、4 组跨页 Morph、全 11 页董事会讲稿，以及仅 135/154 KB 的标准/原生图表表格双版 PPTX",
-      "icon": "📄",
-      "color": "#102A43",
-      "style": "business",
-      "styleName": "Consulting Decision · A4 Board Memo",
-      "desc": "An eleven-page A4 portrait (1240×1754) English executive board decision memorandum — rebuilt on PPT Master v6.11.0 Default Generate with the bundled consulting-decision Style workspace and zero raster images. Grounded in 72 sourced facts across 27 reports (UK 2022 pilot & 2024 follow-up, Portugal and Germany controlled trials, Iceland 2015–19, Belgium 2022 compressed-hours law, South Cambridgeshire audit, and critical counter-evidence), it separates empirical findings from illustrative pilot scenarios and recommends a reversible, stage-gated 6-month staggered pilot after workflow redesign rather than firm-wide adoption or hour compression. Crafted in Swiss-minimal print typography (24 px read-close body) with 4 calibrated native PowerPoint charts, 3 native semantic tables (international ledger, option matrix, binding kill-criteria scorecard), 20 Office preset shapes, 33 phosphor-duotone icons, 4 deterministic cross-slide Morph pairs, complete boardroom speaker notes, and ultra-lean 135/154 KB standard + native-chart/table PPTX exports.",
-      "tags": [
-        "Business",
-        "Consulting Decision",
-        "Style Template",
-        "A4 Print",
-        "English",
-        "Native Charts",
-        "Native Tables",
-        "Morph",
-        "Default Route"
-      ],
-      "isNew": true,
-      "folder": "a4_four_day_week_decision_memo/svg_final",
-      "generatedAt": "2026-12-13",
-      "cover": "01_cover.svg",
-      "pptx": "examples/a4_four_day_week_decision_memo/exports/a4_four_day_week_decision_memo.pptx",
-      "slides": [
-        {
-          "file": "01_cover.svg",
-          "title": "Executive Decision Memorandum",
-          "desc": "Should We Pilot a 100-80-100 Four-Day Week? — A4 print brief cover and central consultancy tension"
-        },
-        {
-          "file": "02_executive_summary.svg",
-          "title": "Executive Synthesis",
-          "desc": "Answer-first recommendation: reject firm-wide rollout or compressed hours; fund a gated 6-month staggered pilot"
-        },
-        {
-          "file": "03_uk_anchor_evidence.svg",
-          "title": "UK Anchor Study (2022–2024)",
-          "desc": "89% continuation vs. non-significant revenue/turnover caveats and revocable gift terms — native column chart"
-        },
-        {
-          "file": "04_wellbeing_retention.svg",
-          "title": "Wellbeing & Retention Economics",
-          "desc": "Replicated burnout and fatigue improvements (71% lower burnout) alongside 22% higher-burnout caveat — native horizontal bar"
-        },
-        {
-          "file": "05_international_ledger.svg",
-          "title": "International Evidence Ledger",
-          "desc": "Five European models compared (UK, Portugal, Germany, Iceland, Belgium) exposing two advocacy traps — native table"
-        },
-        {
-          "file": "06_critical_counter_evidence.svg",
-          "title": "Controlled Trials & Stress-Tests",
-          "desc": "Portugal controlled before/during shifts alongside Germany 2024, South Cambs audit, and macro ceilings — native grouped bar"
-        },
-        {
-          "file": "07_sector_execution_levers.svg",
-          "title": "Sector Reality & Survival Levers",
-          "desc": "Workflow redesign drives reversion down from 38% to 8%, paired with four commercial precedents — native horizontal bar"
-        },
-        {
-          "file": "08_option_evaluation_matrix.svg",
-          "title": "Option Evaluation Matrix",
-          "desc": "Status quo, Belgium compressed hours, firm-wide rollout, and gated staggered pilot scored side-by-side — native table"
-        },
-        {
-          "file": "09_risk_coverage_assessment.svg",
-          "title": "Risk & Role-Coverage Architecture",
-          "desc": "Mapping empirical failure modes to 50/50 Mon/Fri pods, realisation KPIs, and three-tier eligibility"
-        },
-        {
-          "file": "10_pilot_roadmap_kill_criteria.svg",
-          "title": "Pilot Roadmap & Kill Criteria",
-          "desc": "Phase 0 workflow redesign + Month-3/Month-6 stage-gate scorecard and auto-pause governance — native table"
-        },
-        {
-          "file": "11_board_decision.svg",
-          "title": "Board Decision Agenda",
-          "desc": "Three ballot-ready committee motions (R1–R3) funding preparation without committing to permanence"
-        }
-      ],
-      "designSpec": "examples/a4_four_day_week_decision_memo/design_spec.md",
-      "updatedAt": "2026-12-13T01:45:48Z"
-    },
-    {
-      "id": "ppt43_fourier_transform_formulas_zh",
-      "title": "傅里叶变换：把信号拆成频率",
-      "description": "科学期刊 4:3 原生公式公开课讲义 15 页（Agent：Antigravity，Gemini 4 Neon XHigh；默认三阶段流程；4:3 画布 1024×768；复用封面波形图、零新增 AI 生图）— 保留高对比纸白讲义底（#FFFFFF）× 普鲁士墨蓝（#123B63）× 时域青碧（#2E7D7B）× 频域朱红（#C2452D）与浅灰公式带状区，从和弦听觉直觉一路推演至傅里叶级数、正交系数、方波频谱、连续变换对、经典变换表、三大性质与卷积定理、采样与 DFT、O(N²) vs FFT 复杂度悬崖、Cooley–Tukey 蝶形分治与 JPEG/MRI/Wi-Fi/音频四大应用；内置 58 处 PowerPoint 原生可编辑 OMML 数学公式（18 处块级 + 40 处行内）、2 组 0.0 px 精校原生图表（P05 方波奇次谐波谱、P12 DFT vs FFT 乘加次数对照）、2 组原生三线学术语义表（P08 五对经典变换对、P14 四领域工程应用矩阵）、51 枚 Office 预设图元、3 条权威学术超链接（Stanford EE261 / NIST DLMF §1.14 / Cooley & Tukey 1965）、5 组跨页 Morph、P12 朴素硬算退暗与 5 组点击展开交互触发器（P09 三大性质 + P13 奇偶子变换推导）、15 页中文公开课讲稿及标准/原生图表表格双版 PPTX",
-      "icon": "∫",
-      "color": "#123B63",
-      "style": "education",
-      "styleName": "Scientific Journal Handout (4:3)",
-      "desc": "A fifteen-slide Simplified Chinese 4:3 university lecture handout explaining the Fourier Transform from chord intuition to the Cooley–Tukey FFT — rebuilt by Agent: Antigravity (Gemini 4 Neon XHigh) on the Default 3-stage route with zero new AI image generation (reusing the textbook waveform cover graphic). Preserves the sharp-cornered scientific-journal white paper identity (#FFFFFF, pale #F2F4F7 formula bands with 3 px #123B63 accent bars, time-domain teal #2E7D7B, frequency-domain brick-red #C2452D, Cambria Math typography). Showcases 58 native PowerPoint editable OMML equations (18 display blocks + 40 inline expressions across P02–P15, including twiddle factor W_N^k and 8×8 2D DCT), 2 native charts verified at 0.0 px drift (P05 square-wave odd-harmonic amplitudes; P12 DFT O(N²) vs. FFT O(N log₂N) multiply-add counts), 2 native three-line academic semantic tables (P08 five classic transform pairs; P14 JPEG/MRI/Wi-Fi OFDM/Audio EQ engineering matrix), 51 Office preset shapes, 3 verified academic hyperlinks (Stanford EE261, NIST DLMF §1.14, Cooley & Tukey 1965), full-spectrum pedagogical motion (5 cross-slide Morph transitions, P12 brute-force dim highlight, 2 emphasis effects, and 5 click-to-inspect triggers for properties & FFT even/odd derivations), Chinese lecture notes, and dual standard and native-chart/table PPTX exports.",
-      "tags": [
-        "Education",
-        "Mathematics",
-        "Signal Processing",
-        "4:3",
-        "Chinese",
-        "Antigravity",
-        "Gemini 4 Neon",
-        "Default Route",
-        "Native Formulas",
-        "Native Charts",
-        "Native Tables",
-        "Hyperlinks",
-        "Morph",
-        "Full Motion"
-      ],
-      "isNew": true,
-      "folder": "ppt43_fourier_transform_formulas_zh/svg_final",
-      "generatedAt": "2026-12-12",
-      "cover": "01_cover.svg",
-      "pptx": "examples/ppt43_fourier_transform_formulas_zh/exports/ppt43_fourier_transform_formulas_zh.pptx",
-      "sourceUrl": "https://dlmf.nist.gov/1.14",
-      "sourceLabel": "Reference: NIST DLMF §1.14",
-      "sourceLabelZh": "参考标准：NIST DLMF §1.14",
-      "sourceTitle": "NIST Digital Library of Mathematical Functions §1.14",
-      "sourceTitleZh": "NIST 数学函数数字图书馆 §1.14 积分变换手册",
-      "slides": [
-        {
-          "file": "01_cover.svg",
-          "title": "cover",
-          "desc": "封面：傅里叶变换——把信号拆成频率（4:3 原生公式公开课）"
-        },
-        {
-          "file": "02_chord.svg",
-          "title": "chord",
-          "desc": "从耳朵开始：听到的一条波如何拆成三条单频正弦与叠加公式"
-        },
-        {
-          "file": "03_series_origin.svg",
-          "title": "series origin",
-          "desc": "1807→1811→1822：傅里叶级数源自热传导方程与三角级数展开"
-        },
-        {
-          "file": "04_coefficients.svg",
-          "title": "coefficients",
-          "desc": "正交积分筛出系数 aₙ、bₙ：先固定频率再做一次积分"
-        },
-        {
-          "file": "05_square_wave.svg",
-          "title": "square wave",
-          "desc": "一条方波的频率清单：前五个奇次谐波 1/k 原生柱图与展开式"
-        },
-        {
-          "file": "06_series_to_integral.svg",
-          "title": "series to integral",
-          "desc": "周期越长频率越密：T→2T→4T 离散谱线过渡到连续频谱"
-        },
-        {
-          "file": "07_transform_pair.svg",
-          "title": "transform pair",
-          "desc": "连续傅里叶正逆变换对：可逆字典双向互译（NIST §1.14 约定）"
-        },
-        {
-          "file": "08_transform_pairs_table.svg",
-          "title": "transform pairs table",
-          "desc": "五对经典变换对原生三线语义表与高斯自对偶公式带"
-        },
-        {
-          "file": "09_properties.svg",
-          "title": "properties",
-          "desc": "线性性、时移与调制三大性质（3 枚点击展开工程直觉触发器）"
-        },
-        {
-          "file": "10_convolution.svg",
-          "title": "convolution",
-          "desc": "卷积定理：时域卷积 ↔ 频域逐点相乘与三步滤波流程"
-        },
-        {
-          "file": "11_dft.svg",
-          "title": "dft",
-          "desc": "采样定理（Shannon 1949）与计算机实际运行的 N 点 DFT 有限求和"
-        },
-        {
-          "file": "12_cost.svg",
-          "title": "cost",
-          "desc": "复杂度悬崖：O(N²) 与 FFT O(N log₂N) 乘加次数原生对比图（理论运算量约差 102 倍）"
-        },
-        {
-          "file": "13_cooley_tukey.svg",
-          "title": "cooley tukey",
-          "desc": "Cooley–Tukey 基-2 蝶形分治与奇偶子变换 E[k]/O[k] 点击展开推导"
-        },
-        {
-          "file": "14_applications.svg",
-          "title": "applications",
-          "desc": "JPEG、MRI、Wi-Fi OFDM 与音频均衡四领域原生语义表 + 二维 DCT"
-        },
-        {
-          "file": "15_closing.svg",
-          "title": "closing",
-          "desc": "收束三句话与 Stanford EE261 / NIST DLMF / Cooley & Tukey 原文直达"
-        }
-      ],
-      "designSpec": "examples/ppt43_fourier_transform_formulas_zh/design_spec.md",
-      "updatedAt": "2026-12-12T03:34:26Z"
-    },
-    {
       "id": "ppt169_nev_export_bilingual_zh_en",
       "title": "中国新能源汽车出海 2025 / China's NEV Exports 2025",
       "description": "双语行业公报简报 15 页（Agent：Antigravity，Gemini 4 Neon XHigh；默认三阶段流程；全卷 15 页中英上下成对排版；复用 3 幅《经济学人》风扁平编辑插画、零新增 AI 生图，20 枚 chunk-filled 图标）— 保留高对比公报纸白（#FFFFFF）× 深海蓝（#0E3A66）× 焦橙（#D4541E）× 海外青（#2E7D8F）硬栅格美学与中汽协 CAAM 主口径 / 乘联分会 CPCA 并列标注纪律；全面升级 4 组 0.00 px 精校原生 PowerPoint 图表（P04 709.8 万出口构成环形图、P05 2022–2025 四年翻倍柱图、P07 墨/俄/阿联酋前三目的国条形图、P12 美 301 100% 与欧盟六档反补贴综合关税条形图）、3 组原生双语语义表（P06 双口径四维对照、P08 前五车企实绩、P10 泰/巴/匈/西四大海外基地矩阵）、54 枚 Office 预设公报图元、4 条官方信源超链接（中汽协/发改委/欧盟反补贴/美国 301）、6 组跨页 Morph、2 处退暗与 5 组交互点击触发器（P13 关税 vs 价格承诺对比、P14 2026 三大战略观察点）、15 页中英双语讲稿及标准/原生图表表格双版 PPTX",
@@ -5766,9 +7536,7 @@
         "Default Route",
         "Native Charts",
         "Native Tables",
-        "Hyperlinks",
-        "Morph",
-        "Full Motion"
+        "Hyperlinks"
       ],
       "isNew": true,
       "folder": "ppt169_nev_export_bilingual_zh_en/svg_final",

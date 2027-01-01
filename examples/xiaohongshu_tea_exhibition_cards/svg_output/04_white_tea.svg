@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1242 1660" lang="zh-CN"
+     font-family="Calibri, Microsoft YaHei" data-pptx-page-role="content">
+
+  <!-- Native background promotion + warm ivory rice paper -->
+  <rect id="bg-solid" x="0" y="0" width="1242" height="1660" fill="#F6F2E9"/>
+  <image id="bg-texture" data-pptx-role="background" href="../images/ground_paper_light.jpg"
+         x="0" y="0" width="1242" height="1660" preserveAspectRatio="xMidYMid slice" opacity="0.88"/>
+
+  <!-- Subtle outer album border -->
+  <rect id="frame-outer" data-pptx-role="decoration" x="34" y="34" width="1174" height="1592"
+        fill="none" stroke="#9C6B3B" stroke-opacity="0.22" stroke-width="1.5"/>
+
+  <!-- Top Header -->
+  <g id="card-header" data-pptx-bounds="66 50 1110 144">
+    <text x="66" y="78" font-size="30" font-weight="bold" fill="#7E5225">六大茶类图鉴 · 02 / 06</text>
+    <text x="66" y="158" font-family="Cambria, Microsoft YaHei" font-size="74" font-weight="bold" fill="#1F2421">白茶</text>
+    <text x="244" y="152" font-size="36" font-weight="bold" fill="#5C4E35">满披银毫 · 淡杏清亮</text>
+
+    <!-- Fermentation Pill -->
+    <rect x="916" y="94" width="260" height="64" rx="32" fill="#B8A88A"/>
+    <text x="1046" y="138" font-family="Cambria, Microsoft YaHei" font-size="34" font-weight="bold" fill="#1F2421" text-anchor="middle">微发酵</text>
+  </g>
+
+  <!-- Song-Dynasty Double-Line 4:3 Album Photo Frame (1016x762 exact 4:3, 100% Uncropped) -->
+  <g id="tea-photo" data-pptx-bounds="101 192 1046 792">
+    <rect x="107" y="198" width="1040" height="786" fill="#8A7E6B" fill-opacity="0.14"/>
+    <rect x="101" y="192" width="1040" height="786" fill="#FAF7F0" stroke="#C8BDA8" stroke-width="1.5"/>
+    <rect x="109" y="200" width="1024" height="770" fill="none" stroke="#B8A88A" stroke-opacity="0.75" stroke-width="1.5"/>
+    <image href="../images/photo_02_white_yinzhen.jpg" x="113" y="204" width="1016" height="762"
+           preserveAspectRatio="xMidYMid meet"/>
+    <!-- Museum corner L-marks -->
+    <path d="M101,216 L101,192 L125,192" fill="none" stroke="#9C6B3B" stroke-width="2.5"/>
+    <path d="M1117,192 L1141,192 L1141,216" fill="none" stroke="#9C6B3B" stroke-width="2.5"/>
+    <path d="M101,954 L101,978 L125,978" fill="none" stroke="#9C6B3B" stroke-width="2.5"/>
+    <path d="M1117,978 L1141,978 L1141,954" fill="none" stroke="#9C6B3B" stroke-width="2.5"/>
+  </g>
+
+  <!-- Knowledge Section + Song Medallion Framed Watercolor Motif -->
+  <g id="tea-knowledge" data-pptx-bounds="66 1008 792 292">
+    <use data-icon="tabler-outline/leaf" x="66" y="1016" width="36" height="36" fill="#5C4E35"/>
+    <text x="114" y="1046" font-family="Cambria, Microsoft YaHei" font-size="40" font-weight="bold" fill="#5C4E35">关键工艺 · 自然萎凋干燥</text>
+    <text x="66" y="1102" font-size="36" fill="#1F2421">不炒不揉工艺最简，靠日光或室内自然失水<tspan x="66" dy="50">完整保留芽叶白色茸毫与轻微自然氧化</tspan></text>
+
+    <line x1="66" y1="1178" x2="834" y2="1178" stroke="#D5CCB9" stroke-width="1.5"/>
+
+    <use data-icon="tabler-outline/award" x="66" y="1198" width="36" height="36" fill="#7E5225"/>
+    <text x="114" y="1228" font-size="38" font-weight="bold" fill="#1F2421">白毫银针 · 白牡丹</text>
+    <text x="66" y="1278" font-size="34" fill="#474D49">福建福鼎/政和主产，毫香清雅、老茶枣药香</text>
+  </g>
+
+  <g id="tea-motif" data-pptx-bounds="892 1010 284 276">
+    <circle cx="1034" cy="1148" r="132" fill="#FAF7F0" fill-opacity="0.80" stroke="#B8A88A" stroke-opacity="0.30" stroke-width="1.5"/>
+    <circle cx="1034" cy="1148" r="122" fill="none" stroke="#C8BDA8" stroke-opacity="0.50" stroke-width="1"/>
+    <image href="../images/motif_02_white_tea.png" x="908" y="1034" width="252" height="228"
+           preserveAspectRatio="xMidYMid meet"/>
+  </g>
+
+  <!-- Quick-Brew 3 Separated Song Indicator Cards (strictly above y=1520 UI safe zone) -->
+  <g id="tea-brew-bar" data-pptx-bounds="66 1310 1110 194">
+    <!-- Card 1: Recommended Water Temp (Hero Card) -->
+    <rect x="66" y="1310" width="354" height="194" rx="8" fill="#FAF6EC" stroke="#D5CCB9" stroke-width="1.5"/>
+    <rect x="66" y="1310" width="354" height="8" rx="3" fill="#B8A88A"/>
+    <use data-icon="tabler-outline/thermometer" x="158" y="1334" width="30" height="30" fill="#5C4E35"/>
+    <text x="196" y="1360" font-size="30" font-weight="bold" fill="#5A5F5B">推荐水温</text>
+    <text x="243" y="1430" font-family="Cambria, Microsoft YaHei" font-size="52" font-weight="bold" fill="#5C4E35" text-anchor="middle">85–90℃</text>
+    <text x="243" y="1480" font-size="28" fill="#474D49" text-anchor="middle">老白茶可90–100℃</text>
+
+    <!-- Card 2: Gongfu Brewing -->
+    <rect x="444" y="1310" width="354" height="194" rx="8" fill="#FAF6EC" stroke="#D5CCB9" stroke-width="1.5"/>
+    <rect x="444" y="1310" width="354" height="8" rx="3" fill="#B89E78"/>
+    <use data-icon="tabler-outline/clock" x="524" y="1334" width="30" height="30" fill="#7E5225"/>
+    <text x="562" y="1360" font-size="30" font-weight="bold" fill="#5A5F5B">新茶工夫泡</text>
+    <text x="621" y="1428" font-family="Cambria, Microsoft YaHei" font-size="44" font-weight="bold" fill="#1F2421" text-anchor="middle">前3泡10秒</text>
+    <text x="621" y="1480" font-size="28" fill="#474D49" text-anchor="middle">第4/5泡20–30秒</text>
+
+    <!-- Card 3: Daily Cup / Simmer -->
+    <rect x="822" y="1310" width="354" height="194" rx="8" fill="#FAF6EC" stroke="#D5CCB9" stroke-width="1.5"/>
+    <rect x="822" y="1310" width="354" height="8" rx="3" fill="#B89E78"/>
+    <use data-icon="tabler-outline/mug" x="902" y="1334" width="30" height="30" fill="#7E5225"/>
+    <text x="940" y="1360" font-size="30" font-weight="bold" fill="#5A5F5B">老茶 / 闷煮</text>
+    <text x="999" y="1428" font-family="Cambria, Microsoft YaHei" font-size="44" font-weight="bold" fill="#1F2421" text-anchor="middle">耐泡可煮饮</text>
+    <text x="999" y="1480" font-size="28" fill="#474D49" text-anchor="middle">每泡顺延3–5秒</text>
+  </g>
+
+  <!-- Bottom Safe-Zone Page Footer -->
+  <text id="page-num" data-pptx-role="page-number" x="1176" y="1592"
+        font-size="30" fill="#5A5F5B" text-anchor="end">04 / 09 · 左滑看黄茶 →</text>
+</svg>
